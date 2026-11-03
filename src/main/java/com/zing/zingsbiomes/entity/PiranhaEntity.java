@@ -14,6 +14,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.monster.Phantom;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.animal.axolotl.Axolotl;
+import net.minecraft.world.entity.animal.fish.WaterAnimal;
 import net.minecraft.world.entity.ai.navigation.WaterBoundPathNavigation;
 import net.minecraft.world.entity.ai.navigation.PathNavigation;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
@@ -35,7 +36,7 @@ import net.minecraft.core.BlockPos;
 import com.zing.zingsbiomes.init.ZingsBiomesModItems;
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 
-public class PiranhaEntity extends PathfinderMob {
+public class PiranhaEntity extends WaterAnimal {
 	public final AnimationState animationState0 = new AnimationState();
 
 	public PiranhaEntity(EntityType<PiranhaEntity> type, Level world) {

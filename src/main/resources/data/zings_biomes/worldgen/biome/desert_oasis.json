@@ -31,7 +31,8 @@
     },
     "minecraft:visual/sky_color": -13395457,
     "minecraft:visual/fog_color": -10040065,
-    "minecraft:visual/water_fog_color": -16750951
+    "minecraft:visual/water_fog_color": -16750951,
+    "minecraft:visual/biome_category": "desert"
   },
   "spawners": {
     "monster": [

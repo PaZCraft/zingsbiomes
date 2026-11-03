@@ -16,6 +16,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.npc.wanderingtrader.WanderingTrader;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.entity.monster.Monster;
+import net.minecraft.world.entity.monster.zombie.Zombie;
 import net.minecraft.world.entity.animal.golem.IronGolem;
 import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
@@ -36,7 +37,7 @@ import com.zing.zingsbiomes.procedures.ZombieAggroPlaybackConditionProcedure;
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 import com.zing.zingsbiomes.init.ZingsBiomesModBlocks;
 
-public class ThawedEntity extends Animal {
+public class ThawedEntity extends Zombie {
 	public final AnimationState animationState0 = new AnimationState();
 	public final AnimationState animationState1 = new AnimationState();
 

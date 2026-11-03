@@ -49,20 +49,39 @@
       }
     },
     "trunk_placer": {
-      "type": "minecraft:giant_trunk_placer",
-      "base_height": 10,
+      "type": "minecraft:cherry_trunk_placer",
+      "base_height": 9,
       "height_rand_a": 2,
-      "height_rand_b": 14
+      "height_rand_b": 1,
+      "branch_count": {
+        "type": "uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      },
+      "branch_horizontal_length": {
+        "type": "uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 4
+      },
+      "branch_end_offset_from_top": {
+        "type": "minecraft:uniform",
+        "min_inclusive": -1,
+        "max_inclusive": 0
+      },
+      "branch_start_offset_from_top": {
+        "min_inclusive": -5,
+        "max_inclusive": -3
+      }
     },
     "foliage_placer": {
-      "type": "minecraft:mega_pine_foliage_placer",
-      "radius": 0,
+      "type": "minecraft:cherry_foliage_placer",
+      "radius": 4,
       "offset": 0,
-      "crown_height": {
-        "type": "uniform",
-        "min_inclusive": 3,
-        "max_inclusive": 7
-      }
+      "height": 5,
+      "corner_hole_chance": 0.25,
+      "hanging_leaves_chance": 0.3,
+      "hanging_leaves_extension_chance": 0.5,
+      "wide_bottom_layer_hole_chance": 0.25
     },
     "decorators": [
       {

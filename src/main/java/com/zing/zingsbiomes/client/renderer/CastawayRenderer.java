@@ -26,6 +26,7 @@ import net.minecraft.client.Minecraft;
 import com.zing.zingsbiomes.entity.CastawayEntity;
 import com.zing.zingsbiomes.client.model.animations.skeletonAnimation;
 import com.zing.zingsbiomes.client.model.Modelskeleton;
+import net.minecraft.client.model.monster.skeleton.SkeletonModel;
 
 import java.util.Map;
 

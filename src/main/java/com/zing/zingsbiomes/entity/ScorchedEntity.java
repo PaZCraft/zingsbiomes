@@ -16,6 +16,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.npc.wanderingtrader.WanderingTrader;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.entity.monster.piglin.PiglinBrute;
+import net.minecraft.world.entity.monster.zombie.Zombie;
 import net.minecraft.world.entity.monster.piglin.Piglin;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.animal.golem.IronGolem;
@@ -40,7 +41,7 @@ import com.zing.zingsbiomes.procedures.ScorchedOnEntityTickUpdateProcedure;
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 import com.zing.zingsbiomes.init.ZingsBiomesModBlocks;
 
-public class ScorchedEntity extends Animal {
+public class ScorchedEntity extends Zombie {
 	public final AnimationState animationState0 = new AnimationState();
 	public final AnimationState animationState1 = new AnimationState();
 
@@ -129,8 +130,8 @@ public class ScorchedEntity extends Animal {
 	}
 
 	@Override
-	public AgeableMob getBreedOffspring(ServerLevel serverWorld, AgeableMob ageable) {
-		return ZingsBiomesModEntities.SCORCHED.get().create(serverWorld, EntitySpawnReason.BREEDING);
+	public AgeableMob getBreedOffspring(ServerLevel serverLevel, AgeableMob ageable) {
+		return ZingsBiomesModEntities.SCORCHED.get().create(serverLevel);
 	}
 
 	@Override

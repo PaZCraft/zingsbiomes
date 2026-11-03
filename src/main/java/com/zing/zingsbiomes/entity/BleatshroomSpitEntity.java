@@ -6,6 +6,7 @@ import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
 import net.minecraft.world.entity.projectile.ItemSupplier;
+import net.minecraft.world.entity.projectile.LlamaSpit;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.EntityType;
@@ -22,7 +23,7 @@ import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 
 import javax.annotation.Nullable;
 
-public class BleatshroomSpitEntity extends AbstractArrow implements ItemSupplier {
+public class BleatshroomSpitEntity extends LlamaSpit implements ItemSupplier {
 	public static final ItemStack PROJECTILE_ITEM = new ItemStack(ZingsBiomesModItems.BLEATSHROOM_SPAWN_EGG.get());
 	private int knockback = 0;
 

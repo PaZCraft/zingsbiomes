@@ -7,6 +7,6 @@ import net.minecraft.core.component.DataComponents;
 
 public class PaleLightBlueDyeItem extends DyeItem {
 	public PaleLightBlueDyeItem(Item.Properties properties) {
-		super(properties.component(DataComponents.DYE, DyeColor.LIGHT_BLUE));
+		super(properties.component(DataComponents.DYE, DyeColor.PALE_LIGHT_BLUE));
 	}
 }

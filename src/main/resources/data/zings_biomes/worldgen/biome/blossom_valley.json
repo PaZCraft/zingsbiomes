@@ -31,7 +31,8 @@
     },
     "minecraft:visual/sky_color": -3355444,
     "minecraft:visual/fog_color": -13210,
-    "minecraft:visual/water_fog_color": -13434778
+    "minecraft:visual/water_fog_color": -13434778,
+    "minecraft:visual/biome_category": "plains"
   },
   "spawners": {
     "monster": [
@@ -68,7 +69,10 @@
     [
       "minecraft:lake_lava_underground"
     ],
-    [],
+    [
+      "minecraft:patch_eyeblossom",
+      "minecraft:pale_moss_patch"
+    ],
     [],
     [],
     [],

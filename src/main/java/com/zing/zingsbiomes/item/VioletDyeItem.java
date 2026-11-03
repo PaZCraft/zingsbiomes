@@ -8,6 +8,6 @@ import net.minecraft.core.component.DataComponents;
 
 public class VioletDyeItem extends DyeItem {
 	public VioletDyeItem(Item.Properties properties) {
-		super(properties.component(DataComponents.DYE, DyeColor.PURPLE));
+		super(properties.component(DataComponents.DYE, DyeColor.VIOLET));
 	}
 }

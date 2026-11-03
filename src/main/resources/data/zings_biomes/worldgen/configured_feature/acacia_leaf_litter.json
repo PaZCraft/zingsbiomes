@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:simple_block",
+  "type": "minecraft:leaf_litter",
   "config": {
     "to_place": {
       "type": "minecraft:simple_state_provider",

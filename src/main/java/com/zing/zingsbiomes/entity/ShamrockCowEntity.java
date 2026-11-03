@@ -8,6 +8,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.animal.cow.Cow;
 import net.minecraft.world.entity.animal.cow.MushroomCow;
 import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.ai.goal.*;
@@ -28,7 +29,7 @@ import com.zing.zingsbiomes.procedures.ShamrockCowMilkingProcedure;
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 import com.zing.zingsbiomes.init.ZingsBiomesModBlocks;
 
-public class ShamrockCowEntity extends Animal {
+public class ShamrockCowEntity extends Cow {
 	public ShamrockCowEntity(EntityType<ShamrockCowEntity> type, Level world) {
 		super(type, world);
 		xpReward = 5;
