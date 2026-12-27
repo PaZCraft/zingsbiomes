@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/palm_shelf",
+                     "all":  "zingsbiomes:block/palm_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_left"
+}

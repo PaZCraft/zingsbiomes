@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modeltermite;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class TermiteRenderer extends MobRenderer<TermiteEntity, LivingEntityRenderState, Modeltermite> {
+public class TermiteRenderer extends BabyMobRenderer<TermiteEntity, LivingEntityRenderState, Modeltermite> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/termite.png");
 
 	public TermiteRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modeltermite(context.bakeLayer(Modeltermite.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modeltermite(context.bakeLayer(Modeltermite.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modeltermite(context.bakeLayer(Modeltermite.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

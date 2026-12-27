@@ -7,6 +7,6 @@ import net.minecraft.world.level.block.FenceGateBlock;
 
 public class GrazedSpruceFenceGateBlock extends FenceGateBlock {
 	public GrazedSpruceFenceGateBlock(BlockBehaviour.Properties properties) {
-		super(WoodType.OAK, properties.sound(SoundType.WOOD).strength(1f, 10f).forceSolidOn());
+		super(WoodType.OAK, properties.sound(SoundType.WOOD).strength(2f, 3f).forceSolidOn());
 	}
 }

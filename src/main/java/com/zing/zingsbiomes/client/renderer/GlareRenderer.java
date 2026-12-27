@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelglare;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class GlareRenderer extends MobRenderer<GlareEntity, LivingEntityRenderState, Modelglare> {
+public class GlareRenderer extends BabyMobRenderer<GlareEntity, LivingEntityRenderState, Modelglare> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/glare_moss.png");
 
 	public GlareRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelglare(context.bakeLayer(Modelglare.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelglare(context.bakeLayer(Modelglare.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelglare(context.bakeLayer(Modelglare.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

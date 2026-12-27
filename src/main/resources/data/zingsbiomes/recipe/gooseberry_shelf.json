@@ -1,0 +1,16 @@
+{
+    "group":  "shelf",
+    "key":  {
+                "#":  "zingsbiomes:stripped_gooseberry_log"
+            },
+    "pattern":  [
+                    "###",
+                    "   ",
+                    "###"
+                ],
+    "result":  {
+                   "count":  6,
+                   "id":  "zingsbiomes:gooseberry_shelf"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

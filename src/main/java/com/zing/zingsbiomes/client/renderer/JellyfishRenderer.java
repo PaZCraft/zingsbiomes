@@ -15,31 +15,32 @@ import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.client.animation.AnimationDefinition;
 
 import com.zing.zingsbiomes.entity.JellyfishEntity;
+import com.zing.zingsbiomes.entity.MobVariantCatalog;
+import com.zing.zingsbiomes.entity.MobVariantData;
 import com.zing.zingsbiomes.client.model.animations.jellyfishAnimation;
 import com.zing.zingsbiomes.client.model.Modeljellyfish;
 
 import java.util.Map;
 
-public class JellyfishRenderer extends MobRenderer<JellyfishEntity, LivingEntityRenderState, Modeljellyfish> {
-	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/jellyfish_blue.png");
-
+public class JellyfishRenderer extends MobRenderer<JellyfishEntity, MobVariantRenderState, Modeljellyfish> {
 	public JellyfishRenderer(EntityRendererProvider.Context context) {
 		super(context, new AnimatedModel(context.bakeLayer(Modeljellyfish.LAYER_LOCATION)), 0.5f);
 	}
 
 	@Override
-	public LivingEntityRenderState createRenderState() {
-		return new LivingEntityRenderState();
+	public MobVariantRenderState createRenderState() {
+		return new MobVariantRenderState();
 	}
 
 	@Override
-	public void extractRenderState(JellyfishEntity entity, LivingEntityRenderState state, float partialTicks) {
+	public void extractRenderState(JellyfishEntity entity, MobVariantRenderState state, float partialTicks) {
 		super.extractRenderState(entity, state, partialTicks);
+		state.variantIndex = MobVariantData.get(entity);
 	}
 
 	@Override
-	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		return entityTexture;
+	public Identifier getTextureLocation(MobVariantRenderState state) {
+		return MobVariantCatalog.texture(JellyfishEntity.class, state.variantIndex, state.isBaby);
 	}
 
 	private static final class AnimatedModel extends Modeljellyfish {

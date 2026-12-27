@@ -14,7 +14,7 @@ public class VultureEggBlock extends Block {
 	private static final VoxelShape SHAPE = box(6, 0, 6, 10, 7, 10);
 
 	public VultureEggBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.FROGSPAWN).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.FROGSPAWN).instabreak().noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override

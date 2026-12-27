@@ -1,0 +1,99 @@
+{
+    "parent":  "minecraft:block/block",
+    "gui_light":  "side",
+    "textures":  {
+                     "particle":  "minecraft:block/big_dripleaf_stem"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      4.5,
+                                      0,
+                                      8
+                                  ],
+                         "to":  [
+                                    11.5,
+                                    16,
+                                    8
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45,
+                                          "rescale":  false
+                                      },
+                         "shade_direction_override":  "up",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                5,
+                                                                0,
+                                                                12,
+                                                                16
+                                                            ],
+                                                     "texture":  "minecraft:block/small_dripleaf_stem_bottom",
+                                                     "tintindex":  0
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                5,
+                                                                0,
+                                                                12,
+                                                                16
+                                                            ],
+                                                     "texture":  "minecraft:block/small_dripleaf_stem_bottom",
+                                                     "tintindex":  0
+                                                 }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      4.5,
+                                      0,
+                                      8
+                                  ],
+                         "to":  [
+                                    11.5,
+                                    16,
+                                    8
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -45,
+                                          "rescale":  false
+                                      },
+                         "shade_direction_override":  "up",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                5,
+                                                                0,
+                                                                12,
+                                                                16
+                                                            ],
+                                                     "texture":  "minecraft:block/small_dripleaf_stem_bottom",
+                                                     "tintindex":  0
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                5,
+                                                                0,
+                                                                12,
+                                                                16
+                                                            ],
+                                                     "texture":  "minecraft:block/small_dripleaf_stem_bottom",
+                                                     "tintindex":  0
+                                                 }
+                                   }
+                     }
+                 ]
+}

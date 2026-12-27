@@ -14,7 +14,7 @@ public class OstrichEggBlock extends Block {
 	private static final VoxelShape SHAPE = box(5, 0, 5, 11, 6, 11);
 
 	public OstrichEggBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.FROGSPAWN).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.FROGSPAWN).instabreak().noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override

@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "zings_biomes:block/amberstone"
+      "model": "zingsbiomes:block/amberstone"
     }
   }
 }

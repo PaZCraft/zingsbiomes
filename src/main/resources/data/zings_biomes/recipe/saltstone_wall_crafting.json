@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "saltstone_wall",
+    "category":  "building",
+    "pattern":  [
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:saltstone"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:saltstone_wall",
+                   "count":  6
+               }
+}

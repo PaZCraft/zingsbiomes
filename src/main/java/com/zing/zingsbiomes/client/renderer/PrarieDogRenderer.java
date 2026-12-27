@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelprarie_dog;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class PrarieDogRenderer extends MobRenderer<PrarieDogEntity, LivingEntityRenderState, Modelprarie_dog> {
+public class PrarieDogRenderer extends BabyMobRenderer<PrarieDogEntity, LivingEntityRenderState, Modelprarie_dog> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/prarie_dog.png");
 
 	public PrarieDogRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelprarie_dog(context.bakeLayer(Modelprarie_dog.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelprarie_dog(context.bakeLayer(Modelprarie_dog.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelprarie_dog(context.bakeLayer(Modelprarie_dog.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

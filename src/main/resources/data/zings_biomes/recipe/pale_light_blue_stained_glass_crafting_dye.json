@@ -9,10 +9,10 @@
   ],
   "key": {
     "a": "minecraft:glass",
-    "b": "zings_biomes:pale_light_blue_dye"
+    "b": "zingsbiomes:pale_light_blue_dye"
   },
   "result": {
-    "id": "zings_biomes:pale_light_blue_stained_glass",
+    "id": "zingsbiomes:pale_light_blue_stained_glass",
     "count": 8
   }
 }

@@ -109,22 +109,12 @@ public class CrimsonWoodenBirdzingEntity extends TamableAnimal {
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {
-		
-		
-		
-		
-		
-		Entity sourceentity = damagesource.getEntity();
-		Entity immediatesourceentity = damagesource.getDirectEntity();
-
-		CrimsonWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
-		if (damagesource.is(DamageTypes.IN_FIRE))
+		if (!WoodenBirdzingDamage.isAxeMeleeDamage(damagesource))
 			return false;
-		if (damagesource.is(DamageTypes.FALL))
-			return false;
-		if (damagesource.is(DamageTypes.WITHER) || damagesource.is(DamageTypes.WITHER_SKULL))
-			return false;
-		return super.hurtServer(level, damagesource, amount);
+		boolean damaged = super.hurtServer(level, damagesource, amount);
+		if (damaged)
+			CrimsonWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
+		return damaged;
 	}
 
 	@Override

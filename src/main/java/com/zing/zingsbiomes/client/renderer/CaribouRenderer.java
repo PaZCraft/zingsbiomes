@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelcaribou;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class CaribouRenderer extends MobRenderer<CaribouEntity, LivingEntityRenderState, Modelcaribou> {
+public class CaribouRenderer extends BabyMobRenderer<CaribouEntity, LivingEntityRenderState, Modelcaribou> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/caribou.png");
 
 	public CaribouRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelcaribou(context.bakeLayer(Modelcaribou.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelcaribou(context.bakeLayer(Modelcaribou.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelcaribou(context.bakeLayer(Modelcaribou.LAYER_LOCATION))), 0.5f);
 		this.addLayer(new CaribouGearRenderLayer<>(this, context.getModelSet()));
 	}
 

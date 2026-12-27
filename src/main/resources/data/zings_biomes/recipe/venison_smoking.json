@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "group": "cooked_venison",
+  "category": "food",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": "zingsbiomes:raw_venison",
+  "result": {
+    "id": "zingsbiomes:cooked_venison"
+  }
+}

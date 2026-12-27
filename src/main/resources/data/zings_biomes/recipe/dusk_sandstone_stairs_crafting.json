@@ -1,0 +1,17 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "dusk_sandstone_stairs",
+    "category":  "building",
+    "pattern":  [
+                    "#  ",
+                    "## ",
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:dusk_sandstone"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:dusk_sandstone_stairs",
+                   "count":  4
+               }
+}

@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "cobble_scree_wall",
+    "category":  "building",
+    "pattern":  [
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:cobble_scree"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:cobble_scree_wall",
+                   "count":  6
+               }
+}

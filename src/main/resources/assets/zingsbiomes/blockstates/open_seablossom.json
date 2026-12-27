@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "zings_biomes:block/open_seablossom"
+      "model": "zingsbiomes:block/open_seablossom"
     }
   }
 }

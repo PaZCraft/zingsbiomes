@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelred_panda;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class RedPandaRenderer extends MobRenderer<RedPandaEntity, LivingEntityRenderState, Modelred_panda> {
+public class RedPandaRenderer extends BabyMobRenderer<RedPandaEntity, LivingEntityRenderState, Modelred_panda> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/red_panda.png");
 
 	public RedPandaRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelred_panda(context.bakeLayer(Modelred_panda.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelred_panda(context.bakeLayer(Modelred_panda.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelred_panda(context.bakeLayer(Modelred_panda.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

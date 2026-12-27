@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/sunshine_shelf",
+                     "all":  "zingsbiomes:block/sunshine_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_right"
+}

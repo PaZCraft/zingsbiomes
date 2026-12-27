@@ -17,11 +17,11 @@ import com.zing.zingsbiomes.client.model.Modelostrich;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class ScorchedOstrichRenderer extends MobRenderer<ScorchedOstrichEntity, LivingEntityRenderState, Modelostrich> {
+public class ScorchedOstrichRenderer extends BabyMobRenderer<ScorchedOstrichEntity, LivingEntityRenderState, Modelostrich> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/scorched_ostrich.png");
 
 	public ScorchedOstrichRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelostrich(context.bakeLayer(Modelostrich.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelostrich(context.bakeLayer(Modelostrich.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelostrich(context.bakeLayer(Modelostrich.LAYER_LOCATION))), 0.5f);
 		this.addLayer(new RenderLayer<>(this) {
 			final Identifier LAYER_TEXTURE = Identifier.parse("zings_biomes:textures/entities/scorched_ostrich_glow.png");
 			final RenderType RENDER_TYPE = RenderTypes.eyes(LAYER_TEXTURE);

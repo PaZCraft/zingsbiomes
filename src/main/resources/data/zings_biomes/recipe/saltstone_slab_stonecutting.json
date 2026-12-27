@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:saltstone",
+    "result":  {
+                   "id":  "zingsbiomes:saltstone_slab",
+                   "count":  2
+               }
+}

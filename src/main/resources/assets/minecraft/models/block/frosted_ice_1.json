@@ -1,0 +1,6 @@
+{
+  "parent": "zingsbiomes:block/tinted_cube",
+  "textures": {
+    "all": "minecraft:block/frosted_ice_1"
+  }
+}

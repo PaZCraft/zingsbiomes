@@ -1,0 +1,16 @@
+{
+    "group":  "shelf",
+    "key":  {
+                "#":  "zingsbiomes:stripped_blackberry_log"
+            },
+    "pattern":  [
+                    "###",
+                    "   ",
+                    "###"
+                ],
+    "result":  {
+                   "count":  6,
+                   "id":  "zingsbiomes:blackberry_shelf"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

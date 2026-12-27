@@ -8,22 +8,9 @@
     "water_color": -16751053
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.underwater.loop",
-      "mood": {
-        "sound": "block.dried_ghast.ambient_water",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "block.pointed_dripstone.drip_water_into_cauldron",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:flooded_caves.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -183,29 +170,14 @@
     [],
     [],
     [
-      "minecraft:forest_flowers",
-      "minecraft:patch_large_fern",
-      "minecraft:patch_tall_grass",
-      "minecraft:patch_grass_taiga_2",
-      "minecraft:brown_mushroom_taiga",
-      "minecraft:red_mushroom_taiga",
-      "minecraft:patch_grass_forest",
-      "minecraft:bamboo_light",
-      "minecraft:trees_jungle",
-      "minecraft:trees_swamp",
-      "minecraft:flower_swamp",
-      "minecraft:patch_grass_normal",
-      "minecraft:patch_dead_bush",
-      "minecraft:patch_waterlily",
-      "minecraft:brown_mushroom_swamp",
-      "minecraft:red_mushroom_swamp",
-      "minecraft:patch_grass_jungle",
-      "minecraft:patch_grass_plain",
-      "minecraft:flower_meadow",
-      "minecraft:trees_meadow",
-      "minecraft:patch_pumpkin",
-      "minecraft:patch_sugar_cane",
-      "minecraft:seagrass_deep"
+      "minecraft:glow_lichen",
+      "zings_biomes:algae_sheet",
+      "zings_biomes:blue_glowshroom",
+      "zings_biomes:green_glowshroom",
+      "zings_biomes:red_glowshroom",
+      "zings_biomes:ice_kelp",
+      "zings_biomes:spore_daisy",
+      "zings_biomes:small_pale_dripleaf"
     ],
     []
   ]

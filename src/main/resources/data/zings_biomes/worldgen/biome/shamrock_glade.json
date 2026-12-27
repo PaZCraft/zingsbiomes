@@ -8,22 +8,9 @@
     "water_color": -16737921
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "block.dry_grass.ambient",
-      "mood": {
-        "sound": "entity.player.levelup",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "ambient.underwater.loop.additions",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:shamrock_glade.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -144,7 +131,16 @@
     [],
     [],
     [
-      "zings_biomes:shamrock_glade_tree"
+      "zings_biomes:shamrock_glade_tree",
+      "zings_biomes:shamrock_willow_leaf_litter",
+      "zings_biomes:clover_patch",
+      "zings_biomes:clover",
+      "zings_biomes:clover_lisptrap",
+      "zings_biomes:poppilion",
+      "zings_biomes:white_paeonia",
+      "zings_biomes:pink_cornflower",
+      "minecraft:flower_flower_forest",
+      "minecraft:patch_grass_forest"
     ],
     [
       "minecraft:freeze_top_layer"

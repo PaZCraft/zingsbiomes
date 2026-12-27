@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "zingsbiomes:block/layers/vanilla/rose_bush_bottom"
+    },
+    "half=upper": {
+      "model": "zingsbiomes:block/layers/vanilla/rose_bush_top"
+    }
+  }
+}

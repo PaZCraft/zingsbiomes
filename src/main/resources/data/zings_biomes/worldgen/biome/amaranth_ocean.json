@@ -8,22 +8,9 @@
     "water_color": -3381505
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.underwater.loop",
-      "mood": {
-        "sound": "ambient.underwater.loop.additions.ultra_rare",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "ambient.underwater.loop.additions.rare",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "music.under_water",
+        "sound": "zingsbiomes:amaranth_ocean.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -101,7 +88,12 @@
     [],
     [],
     [
-      "minecraft:seagrass_deep"
+      "minecraft:seagrass_deep",
+      "zings_biomes:algae_sheet",
+      "zings_biomes:bubble_reefstone",
+      "zings_biomes:horn_reefstone",
+      "zings_biomes:plate_coral",
+      "zings_biomes:tube_reefstone"
     ],
     []
   ]

@@ -1,12 +1,12 @@
 {
   "replace": false,
   "values": [
-    "zings_biomes:mint_bundle",
-    "zings_biomes:pale_light_blue_bundle",
-    "zings_biomes:neon_yellow_bundle",
-    "zings_biomes:neon_orange_bundle",
-    "zings_biomes:crimson_bundle",
-    "zings_biomes:violet_bundle",
-    "zings_biomes:pale_orange_bundle"
+    "zingsbiomes:mint_bundle",
+    "zingsbiomes:pale_light_blue_bundle",
+    "zingsbiomes:neon_yellow_bundle",
+    "zingsbiomes:neon_orange_bundle",
+    "zingsbiomes:crimson_bundle",
+    "zingsbiomes:violet_bundle",
+    "zingsbiomes:pale_orange_bundle"
   ]
 }

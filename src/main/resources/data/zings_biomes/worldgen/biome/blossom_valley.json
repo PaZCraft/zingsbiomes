@@ -1,34 +1,15 @@
 {
   "has_precipitation": true,
-  "temperature": 0.5,
-  "downfall": 0.5,
+  "temperature": 0.7,
+  "downfall": 0.8,
   "effects": {
     "foliage_color": -10066330,
     "grass_color": -6710887,
     "water_color": -10092391
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "block.eyeblossom.idle",
-      "mood": {
-        "sound": "block.creaking_heart.idle",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "block.pale_hanging_moss.idle",
-        "tick_chance": 0.0111
-      }
-    },
-    "minecraft:audio/background_music": {
-      "default": {
-        "sound": "zings_biomes:music.zings_biomes",
-        "min_delay": 12000,
-        "max_delay": 24000,
-        "replace_current_music": true
-      }
-    },
+    "minecraft:audio/background_music": {},
+    "minecraft:audio/music_volume": 0.0,
     "minecraft:visual/sky_color": -3355444,
     "minecraft:visual/fog_color": -13210,
     "minecraft:visual/water_fog_color": -13434778,
@@ -70,7 +51,6 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:patch_eyeblossom",
       "minecraft:pale_moss_patch"
     ],
     [],
@@ -99,7 +79,12 @@
     [],
     [
       "minecraft:patch_tall_grass",
-      "minecraft:patch_grass_forest"
+      "minecraft:patch_grass_forest",
+      "zings_biomes:flowering_bush",
+      "zings_biomes:poppilion",
+      "zings_biomes:blue_petals",
+      "zings_biomes:tall_white_wildflowers",
+      "zings_biomes:tall_yellow_wildflowers"
     ],
     []
   ]

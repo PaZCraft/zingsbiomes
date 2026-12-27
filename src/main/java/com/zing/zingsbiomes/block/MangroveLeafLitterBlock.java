@@ -7,11 +7,11 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.SoundType;
-import net.minecraft.world.level.block.FlowerBlock;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.LeafLitterBlock;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.BlockGetter;
-import net.minecraft.world.effect.MobEffects;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.Direction;
@@ -22,9 +22,9 @@ import com.zing.zingsbiomes.init.ZingsBiomesModBlocks;
 
 import java.util.List;
 
-public class MangroveLeafLitterBlock extends FlowerBlock {
+public class MangroveLeafLitterBlock extends LeafLitterBlock {
 	public MangroveLeafLitterBlock(BlockBehaviour.Properties properties) {
-		super(MobEffects.SPEED, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.LEAF_LITTER).instabreak().noCollision().offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.POPPED));
+		super(BlockBehaviour.Properties.ofFullCopy(Blocks.LEAF_LITTER));
 	}
 
 	@Override

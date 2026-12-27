@@ -4,7 +4,10 @@
     "to_place": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "zings_biomes:open_seablossom"
+        "Name": "zings_biomes:open_seablossom",
+        "Properties": {
+          "waterlogged": "true"
+        }
       }
     }
   }

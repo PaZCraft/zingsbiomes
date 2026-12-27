@@ -1,0 +1,53 @@
+{
+    "parent":  "minecraft:block/block",
+    "gui_light":  "side",
+    "textures":  {
+                     "particle":  "minecraft:block/snow"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    16
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "minecraft:block/snow",
+                                                    "cullface":  "down",
+                                                    "tintindex":  0
+                                                },
+                                       "up":  {
+                                                  "texture":  "minecraft:block/snow",
+                                                  "cullface":  "up",
+                                                  "tintindex":  0
+                                              },
+                                       "north":  {
+                                                     "texture":  "minecraft:block/snow",
+                                                     "cullface":  "north",
+                                                     "tintindex":  0
+                                                 },
+                                       "south":  {
+                                                     "texture":  "minecraft:block/snow",
+                                                     "cullface":  "south",
+                                                     "tintindex":  0
+                                                 },
+                                       "west":  {
+                                                    "texture":  "minecraft:block/snow",
+                                                    "cullface":  "west",
+                                                    "tintindex":  0
+                                                },
+                                       "east":  {
+                                                    "texture":  "minecraft:block/snow",
+                                                    "cullface":  "east",
+                                                    "tintindex":  0
+                                                }
+                                   }
+                     }
+                 ]
+}

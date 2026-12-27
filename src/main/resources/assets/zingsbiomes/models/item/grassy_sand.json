@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/grassy_sand",
+  "parent": "zingsbiomes:block/grassy_sand",
   "display": {
     "thirdperson": {
       "rotation": [

@@ -7,10 +7,10 @@
   ],
   "key": {
     "a": "#zings_biomes:beds",
-    "b": "zings_biomes:mint_dye"
+    "b": "zingsbiomes:mint_dye"
   },
   "result": {
-    "id": "zings_biomes:mint_bed",
+    "id": "zingsbiomes:mint_bed",
     "count": 1
   }
 }

@@ -5,6 +5,6 @@ import net.minecraft.world.level.block.WallBlock;
 
 public class BlueberryMossyStoneBrickWallBlock extends WallBlock {
 	public BlueberryMossyStoneBrickWallBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(1f, 10f).requiresCorrectToolForDrops().forceSolidOn());
+		super(properties.strength(1.5f, 6f).requiresCorrectToolForDrops().forceSolidOn());
 	}
 }

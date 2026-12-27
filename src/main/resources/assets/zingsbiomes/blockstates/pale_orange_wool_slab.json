@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/pale_orange_wool_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/pale_orange_wool_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/pale_orange_wool"
+                                     }
+                 }
+}

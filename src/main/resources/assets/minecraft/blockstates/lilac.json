@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "zingsbiomes:block/layers/vanilla/lilac_bottom"
+    },
+    "half=upper": {
+      "model": "zingsbiomes:block/layers/vanilla/lilac_top"
+    }
+  }
+}

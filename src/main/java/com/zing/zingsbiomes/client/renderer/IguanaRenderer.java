@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modeliguana;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class IguanaRenderer extends MobRenderer<IguanaEntity, LivingEntityRenderState, Modeliguana> {
+public class IguanaRenderer extends BabyMobRenderer<IguanaEntity, LivingEntityRenderState, Modeliguana> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/iguana.png");
 
 	public IguanaRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modeliguana(context.bakeLayer(Modeliguana.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modeliguana(context.bakeLayer(Modeliguana.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modeliguana(context.bakeLayer(Modeliguana.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

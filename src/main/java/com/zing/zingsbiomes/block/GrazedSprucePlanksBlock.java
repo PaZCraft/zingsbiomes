@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.Block;
 
 public class GrazedSprucePlanksBlock extends Block {
 	public GrazedSprucePlanksBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOD).strength(1f, 10f));
+		super(properties.sound(SoundType.WOOD).strength(2f, 3f));
 	}
 }

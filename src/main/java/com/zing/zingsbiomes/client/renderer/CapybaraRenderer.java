@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelcapybara;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class CapybaraRenderer extends MobRenderer<CapybaraEntity, LivingEntityRenderState, Modelcapybara> {
+public class CapybaraRenderer extends BabyMobRenderer<CapybaraEntity, LivingEntityRenderState, Modelcapybara> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/capybara.png");
 
 	public CapybaraRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelcapybara(context.bakeLayer(Modelcapybara.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelcapybara(context.bakeLayer(Modelcapybara.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelcapybara(context.bakeLayer(Modelcapybara.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

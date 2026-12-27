@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/kapok_shelf",
+                     "all":  "zingsbiomes:block/kapok_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_unconnected"
+}

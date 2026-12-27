@@ -623,82 +623,316 @@
       }
     ]
   },
+  "amaranth_ocean.music": {
+    "sounds": [
+      { "name": "zingsbiomes:mysticalic", "stream": true },
+      { "name": "minecraft:music.game", "type": "event" }
+    ]
+  },
+  "berry_grove.music": {
+    "sounds": [
+      { "name": "zingsbiomes:story_time", "stream": true },
+      { "name": "minecraft:music.overworld.forest", "type": "event" },
+      { "name": "minecraft:music.overworld.forest", "type": "event" }
+    ]
+  },
+  "blossom_valley.music": {
+    "sounds": [
+      { "name": "zingsbiomes:playful_chamber", "stream": true },
+      { "name": "minecraft:music.overworld.flower_forest", "type": "event" },
+      { "name": "minecraft:music.overworld.meadow", "type": "event" }
+    ]
+  },
+  "bogland.music": {
+    "sounds": [
+      { "name": "zingsbiomes:dark_sadness", "stream": true },
+      { "name": "minecraft:music.overworld.swamp", "type": "event" }
+    ]
+  },
+  "deep_amaranth_ocean.music": {
+    "sounds": [
+      { "name": "zingsbiomes:aurora", "stream": true },
+      { "name": "minecraft:music.game", "type": "event" }
+    ]
+  },
+  "desert_oasis.music": {
+    "sounds": [
+      { "name": "zingsbiomes:sunset_chill", "stream": true },
+      { "name": "minecraft:music.overworld.desert", "type": "event" }
+    ]
+  },
+  "dusk_desert.music": {
+    "sounds": [
+      { "name": "zingsbiomes:gregorian", "stream": true },
+      { "name": "minecraft:music.overworld.badlands", "type": "event" }
+    ]
+  },
+  "dusty_peaks.music": {
+    "sounds": [
+      { "name": "zingsbiomes:epic_fantasy", "stream": true },
+      { "name": "minecraft:music.overworld.stony_peaks", "type": "event" }
+    ]
+  },
+  "end_wilds.music": {
+    "sounds": [
+      { "name": "zingsbiomes:synthwave", "stream": true },
+      { "name": "minecraft:music.overworld.deep_dark", "type": "event" }
+    ]
+  },
+  "fire_sand_valley.music": {
+    "sounds": [
+      { "name": "zingsbiomes:embers_to_thunder", "stream": true },
+      { "name": "minecraft:music.nether.basalt_deltas", "type": "event" }
+    ]
+  },
+  "flooded_caves.music": {
+    "sounds": [
+      { "name": "zingsbiomes:peaceful", "stream": true },
+      { "name": "minecraft:music.overworld.lush_caves", "type": "event" }
+    ]
+  },
+  "frozegrove_swamp.music": {
+    "sounds": [
+      { "name": "zingsbiomes:aurora", "stream": true },
+      { "name": "minecraft:music.overworld.forest", "type": "event" },
+      { "name": "minecraft:music.overworld.swamp", "type": "event" }
+    ]
+  },
+  "fungi_caves.music": {
+    "sounds": [
+      { "name": "zingsbiomes:dots", "stream": true },
+      { "name": "minecraft:music.overworld.lush_caves", "type": "event" },
+      { "name": "minecraft:music.overworld.deep_dark", "type": "event" }
+    ]
+  },
+  "geode_clusters.music": {
+    "sounds": [
+      { "name": "zingsbiomes:tape_echo", "stream": true },
+      { "name": "minecraft:music.overworld.dripstone_caves", "type": "event" }
+    ]
+  },
+  "grazed_taiga.music": {
+    "sounds": [
+      { "name": "zingsbiomes:calm_flute", "stream": true },
+      { "name": "minecraft:music.overworld.forest", "type": "event" }
+    ]
+  },
+  "hoarfrost_timber.music": {
+    "sounds": [
+      { "name": "zingsbiomes:aurora", "stream": true },
+      { "name": "minecraft:music.overworld.snowy_slopes", "type": "event" },
+      { "name": "minecraft:music.overworld.snowy_slopes", "type": "event" }
+    ]
+  },
+  "icicle_caves.music": {
+    "sounds": [
+      { "name": "zingsbiomes:dark_sadness", "stream": true },
+      { "name": "minecraft:music.overworld.deep_dark", "type": "event" }
+    ]
+  },
+  "kelp_forest.music": {
+    "sounds": [
+      { "name": "zingsbiomes:peaceful", "stream": true },
+      { "name": "minecraft:music.game", "type": "event" }
+    ]
+  },
+  "lush_peaks.music": {
+    "sounds": [
+      { "name": "zingsbiomes:epic_fantasy", "stream": true },
+      { "name": "minecraft:music.overworld.meadow", "type": "event" },
+      { "name": "minecraft:music.overworld.stony_peaks", "type": "event" }
+    ]
+  },
+  "mossbark_forest.music": {
+    "sounds": [
+      { "name": "zingsbiomes:calm_flute", "stream": true },
+      { "name": "minecraft:music.overworld.forest", "type": "event" }
+    ]
+  },
+  "old_growth_baobab_savanna.music": {
+    "sounds": [
+      { "name": "zingsbiomes:zouk_amp", "stream": true },
+      { "name": "minecraft:music.overworld.badlands", "type": "event" }
+    ]
+  },
+  "quartz_sand_valley.music": {
+    "sounds": [
+      { "name": "zingsbiomes:synthwave", "stream": true },
+      { "name": "minecraft:music.overworld.badlands", "type": "event" }
+    ]
+  },
+  "rangelands.music": {
+    "sounds": [
+      { "name": "zingsbiomes:sunset_chill", "stream": true },
+      { "name": "minecraft:music.overworld.meadow", "type": "event" }
+    ]
+  },
+  "red_beach.music": {
+    "sounds": [
+      { "name": "zingsbiomes:beats", "stream": true },
+      { "name": "minecraft:music.game", "type": "event" }
+    ]
+  },
+  "redstone_mines.music": {
+    "sounds": [
+      { "name": "zingsbiomes:tape_echo", "stream": true },
+      { "name": "minecraft:music.overworld.deep_dark", "type": "event" }
+    ]
+  },
+  "shamrock_glade.music": {
+    "sounds": [
+      { "name": "zingsbiomes:playful_chamber", "stream": true },
+      { "name": "minecraft:music.overworld.forest", "type": "event" },
+      { "name": "minecraft:music.overworld.meadow", "type": "event" }
+    ]
+  },
+  "starlight_ocean.music": {
+    "sounds": [
+      { "name": "zingsbiomes:aurora", "stream": true },
+      { "name": "minecraft:music.game", "type": "event" }
+    ]
+  },
+  "sulfur_ocean.music": {
+    "sounds": [
+      { "name": "zingsbiomes:embers_to_thunder", "stream": true },
+      { "name": "minecraft:music.game", "type": "event" }
+    ]
+  },
+  "sulfur_peaks.music": {
+    "sounds": [
+      { "name": "zingsbiomes:embers_to_thunder", "stream": true },
+      { "name": "minecraft:music.overworld.stony_peaks", "type": "event" }
+    ]
+  },
+  "sunshine_woods.music": {
+    "sounds": [
+      { "name": "zingsbiomes:beats", "stream": true },
+      { "name": "minecraft:music.overworld.flower_forest", "type": "event" },
+      { "name": "minecraft:music.overworld.meadow", "type": "event" }
+    ]
+  },
+  "sweet_ocean.music": {
+    "sounds": [
+      { "name": "zingsbiomes:zouk_amp", "stream": true },
+      { "name": "minecraft:music.game", "type": "event" }
+    ]
+  },
+  "tear_sand_valley.music": {
+    "sounds": [
+      { "name": "zingsbiomes:gregorian", "stream": true },
+      { "name": "minecraft:music.overworld.badlands", "type": "event" },
+      { "name": "minecraft:music.overworld.desert", "type": "event" }
+    ]
+  },
+  "ultraviolet_garden.music": {
+    "sounds": [
+      { "name": "zingsbiomes:synthwave", "stream": true },
+      { "name": "minecraft:music.overworld.lush_caves", "type": "event" },
+      { "name": "minecraft:music.overworld.forest", "type": "event" }
+    ]
+  },
+  "volcanic_caves.music": {
+    "sounds": [
+      { "name": "zingsbiomes:embers_to_thunder", "stream": true },
+      { "name": "minecraft:music.overworld.sulfur_caves", "type": "event" },
+      { "name": "minecraft:music.nether.basalt_deltas", "type": "event" }
+    ]
+  },
+  "volcanic_peaks.music": {
+    "sounds": [
+      { "name": "zingsbiomes:epic_fantasy", "stream": true },
+      { "name": "minecraft:music.overworld.stony_peaks", "type": "event" },
+      { "name": "minecraft:music.nether.basalt_deltas", "type": "event" }
+    ]
+  },
+  "wither_forest.music": {
+    "sounds": [
+      { "name": "zingsbiomes:dark_sadness", "stream": true },
+      { "name": "minecraft:music.nether.basalt_deltas", "type": "event" }
+    ]
+  },
+  "yolked_forest.music": {
+    "sounds": [
+      { "name": "zingsbiomes:zouk_amp", "stream": true },
+      { "name": "minecraft:music.overworld.forest", "type": "event" }
+    ]
+  },
   "music.zings_biomes": {
     "sounds": [
       {
-        "name": "zings_biomes:mysticalic",
+        "name": "zingsbiomes:mysticalic",
         "stream": true
       },
       {
-        "name": "zings_biomes:playful_chamber",
+        "name": "zingsbiomes:playful_chamber",
         "stream": true
       },
       {
-        "name": "zings_biomes:aurora",
+        "name": "zingsbiomes:aurora",
         "stream": true
       },
       {
-        "name": "zings_biomes:battle_of_the_dragons",
+        "name": "zingsbiomes:battle_of_the_dragons",
         "stream": true
       },
       {
-        "name": "zings_biomes:calm_flute",
+        "name": "zingsbiomes:calm_flute",
         "stream": true
       },
       {
-        "name": "zings_biomes:cinematic",
+        "name": "zingsbiomes:cinematic",
         "stream": true
       },
       {
-        "name": "zings_biomes:embers_to_thunder",
+        "name": "zingsbiomes:embers_to_thunder",
         "stream": true
       },
       {
-        "name": "zings_biomes:gregorian",
+        "name": "zingsbiomes:gregorian",
         "stream": true
       },
       {
-        "name": "zings_biomes:sunset_chill",
+        "name": "zingsbiomes:sunset_chill",
         "stream": true
       },
       {
-        "name": "zings_biomes:tape_echo",
+        "name": "zingsbiomes:tape_echo",
         "stream": true
       },
       {
-        "name": "zings_biomes:zouk_amp",
+        "name": "zingsbiomes:zouk_amp",
         "stream": true
       },
       {
-        "name": "zings_biomes:beats",
+        "name": "zingsbiomes:beats",
         "stream": true
       },
       {
-        "name": "zings_biomes:dark_sadness",
+        "name": "zingsbiomes:dark_sadness",
         "stream": true
       },
       {
-        "name": "zings_biomes:dots",
+        "name": "zingsbiomes:dots",
         "stream": true
       },
       {
-        "name": "zings_biomes:epic_fantasy",
+        "name": "zingsbiomes:epic_fantasy",
         "stream": true
       },
       {
-        "name": "zings_biomes:future_bass",
+        "name": "zingsbiomes:future_bass",
         "stream": true
       },
       {
-        "name": "zings_biomes:peaceful",
+        "name": "zingsbiomes:peaceful",
         "stream": true
       },
       {
-        "name": "zings_biomes:story_time",
+        "name": "zingsbiomes:story_time",
         "stream": true
       },
       {
-        "name": "zings_biomes:synthwave",
+        "name": "zingsbiomes:synthwave",
         "stream": true
       }
     ]
@@ -1076,16 +1310,24 @@
     "subtitle": "subtitles.block.palm.break",
     "sounds": [
       {
-        "name": "zings_biomes:palm_wood_set_break",
+        "name": "zingsbiomes:palm_wood_set_break",
         "stream": false
       }
+    ]
+  },
+  "block.palm.ambient": {
+    "subtitle": "subtitles.block.palm.ambient",
+    "sounds": [
+      { "name": "zingsbiomes:palm_wood_set_hit_1", "stream": false },
+      { "name": "zingsbiomes:palm_wood_set_hit_2", "stream": false },
+      { "name": "zingsbiomes:palm_wood_set_hit_3", "stream": false }
     ]
   },
   "block.palm.place": {
     "subtitle": "subtitles.block.palm.place",
     "sounds": [
       {
-        "name": "zings_biomes:palm_wood_set_place",
+        "name": "zingsbiomes:palm_wood_set_place",
         "stream": false
       }
     ]
@@ -1094,19 +1336,19 @@
     "subtitle": "subtitles.block.palm.step",
     "sounds": [
       {
-        "name": "zings_biomes:palm_wood_set_step_4",
+        "name": "zingsbiomes:palm_wood_set_step_4",
         "stream": false
       },
       {
-        "name": "zings_biomes:palm_wood_set_step_3",
+        "name": "zingsbiomes:palm_wood_set_step_3",
         "stream": false
       },
       {
-        "name": "zings_biomes:palm_wood_set_step_2",
+        "name": "zingsbiomes:palm_wood_set_step_2",
         "stream": false
       },
       {
-        "name": "zings_biomes:palm_wood_set_step_1",
+        "name": "zingsbiomes:palm_wood_set_step_1",
         "stream": false
       }
     ]
@@ -1115,15 +1357,15 @@
     "subtitle": "subtitles.block.palm.hit",
     "sounds": [
       {
-        "name": "zings_biomes:palm_wood_set_hit_3",
+        "name": "zingsbiomes:palm_wood_set_hit_3",
         "stream": false
       },
       {
-        "name": "zings_biomes:palm_wood_set_hit_2",
+        "name": "zingsbiomes:palm_wood_set_hit_2",
         "stream": false
       },
       {
-        "name": "zings_biomes:palm_wood_set_hit_1",
+        "name": "zingsbiomes:palm_wood_set_hit_1",
         "stream": false
       }
     ]
@@ -1132,28 +1374,37 @@
     "subtitle": "subtitles.block.driftwood.place",
     "sounds": [
       {
-        "name": "zings_biomes:driftwood_wood_set_place",
+        "name": "zingsbiomes:driftwood_wood_set_place",
         "stream": false
       }
+    ]
+  },
+  "block.driftwood.ambient": {
+    "subtitle": "subtitles.block.driftwood.ambient",
+    "sounds": [
+      { "name": "zingsbiomes:driftwood_wood_set_hit_1", "stream": false },
+      { "name": "zingsbiomes:driftwood_wood_set_hit_2", "stream": false },
+      { "name": "zingsbiomes:driftwood_wood_set_hit_3", "stream": false },
+      { "name": "zingsbiomes:driftwood_wood_set_hit_4", "stream": false }
     ]
   },
   "block.driftwood.step": {
     "subtitle": "subtitles.block.driftwood.step",
     "sounds": [
       {
-        "name": "zings_biomes:driftwood_wood_set_step_4",
+        "name": "zingsbiomes:driftwood_wood_set_step_4",
         "stream": false
       },
       {
-        "name": "zings_biomes:driftwood_wood_set_step_3",
+        "name": "zingsbiomes:driftwood_wood_set_step_3",
         "stream": false
       },
       {
-        "name": "zings_biomes:driftwood_wood_set_step_2",
+        "name": "zingsbiomes:driftwood_wood_set_step_2",
         "stream": false
       },
       {
-        "name": "zings_biomes:driftwood_wood_set_step_1",
+        "name": "zingsbiomes:driftwood_wood_set_step_1",
         "stream": false
       }
     ]
@@ -1162,11 +1413,11 @@
     "subtitle": "subtitles.block.driftwood.break",
     "sounds": [
       {
-        "name": "zings_biomes:driftwood_wood_set_break_2",
+        "name": "zingsbiomes:driftwood_wood_set_break_2",
         "stream": false
       },
       {
-        "name": "zings_biomes:driftwood_wood_set_break_1",
+        "name": "zingsbiomes:driftwood_wood_set_break_1",
         "stream": false
       }
     ]
@@ -1175,19 +1426,19 @@
     "subtitle": "subtitles.block.driftwood.hit",
     "sounds": [
       {
-        "name": "zings_biomes:driftwood_wood_set_hit_4",
+        "name": "zingsbiomes:driftwood_wood_set_hit_4",
         "stream": false
       },
       {
-        "name": "zings_biomes:driftwood_wood_set_hit_3",
+        "name": "zingsbiomes:driftwood_wood_set_hit_3",
         "stream": false
       },
       {
-        "name": "zings_biomes:driftwood_wood_set_hit_2",
+        "name": "zingsbiomes:driftwood_wood_set_hit_2",
         "stream": false
       },
       {
-        "name": "zings_biomes:driftwood_wood_set_hit_1",
+        "name": "zingsbiomes:driftwood_wood_set_hit_1",
         "stream": false
       }
     ]

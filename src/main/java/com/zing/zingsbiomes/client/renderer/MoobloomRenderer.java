@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelmooshroom;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class MoobloomRenderer extends MobRenderer<MoobloomEntity, LivingEntityRenderState, Modelmooshroom> {
+public class MoobloomRenderer extends BabyMobRenderer<MoobloomEntity, LivingEntityRenderState, Modelmooshroom> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/moobloom_buttercup.png");
 
 	public MoobloomRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelmooshroom(context.bakeLayer(Modelmooshroom.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelmooshroom(context.bakeLayer(Modelmooshroom.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelmooshroom(context.bakeLayer(Modelmooshroom.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

@@ -48,77 +48,77 @@ public class ZingsBiomesModBiomes {
 		List<Pair<Climate.ParameterPoint, T>> parameters = new ArrayList<>(originalList.values());
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-1f, -0.7f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(0.3f, 0.8f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "dusty_peaks")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-1f, -0.7f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-1f, -0.7f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(0.3f, 0.8f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "dusty_peaks")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.1f, 0.4f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(-0.2f, 0.2f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(0.3f, 0.7f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "mossbark_forest")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.1f, 0.4f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(-0.2f, 0.2f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.1f, 0.4f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(-0.2f, 0.2f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(0.3f, 0.7f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "mossbark_forest")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4f, 0f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(0.5f, 0.9f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.4f, 0.1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "grazed_taiga")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4f, 0f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(0.5f, 0.9f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4f, 0f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.span(0.5f, 0.9f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.4f, 0.1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "grazed_taiga")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.2f, 0.5f), Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.span(-0.3f, 0.1f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(0.4f, 0.8f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "ultraviolet_garden")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.2f, 0.5f), Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.span(-0.3f, 0.1f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.2f, 0.5f), Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.span(-0.3f, 0.1f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(0.4f, 0.8f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "ultraviolet_garden")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.7f, 1f), Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(-0.2f, 0f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.2f, 0.2f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "red_beach")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.7f, 1f), Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(-0.2f, 0f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.7f, 1f), Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(-0.2f, 0f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.2f, 0.2f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "red_beach")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.2f, 0.1f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-0.1f, 0.3f), Climate.Parameter.span(0.55f, 0.95f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.3f, 0.3f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "frozegrove_swamp")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.2f, 0.1f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-0.1f, 0.3f), Climate.Parameter.span(0.55f, 0.95f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.2f, 0.1f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-0.1f, 0.3f), Climate.Parameter.span(0.55f, 0.95f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.3f, 0.3f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "frozegrove_swamp")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.5f, 0.9f), Climate.Parameter.span(-0.4f, 0.1f), Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(0.4f, 0.8f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "old_growth_baobab_savanna")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.5f, 0.9f), Climate.Parameter.span(-0.4f, 0.1f), Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.5f, 0.9f), Climate.Parameter.span(-0.4f, 0.1f), Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(0.4f, 0.8f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "old_growth_baobab_savanna")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.7f, 1f), Climate.Parameter.span(-0.2f, 0.3f), Climate.Parameter.span(-0.1f, 0.2f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.8f, -0.4f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "desert_oasis")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.7f, 1f), Climate.Parameter.span(-0.2f, 0.3f), Climate.Parameter.span(-0.1f, 0.2f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.7f, 1f), Climate.Parameter.span(-0.2f, 0.3f), Climate.Parameter.span(-0.1f, 0.2f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.8f, -0.4f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "desert_oasis")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(-1f, -0.7f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.3f, 0.2f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "dusk_desert")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(-1f, -0.7f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-1f, -0.6f), Climate.Parameter.span(-1f, -0.7f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.3f, 0.2f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "dusk_desert")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0f, 0.8f), Climate.Parameter.span(-1f, -0.5f), Climate.Parameter.span(0.3f, 0.8f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.4f, 0.4f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "sweet_ocean")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0f, 0.8f), Climate.Parameter.span(-1f, -0.5f), Climate.Parameter.span(0.3f, 0.8f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0f, 0.8f), Climate.Parameter.span(-1f, -0.5f), Climate.Parameter.span(0.3f, 0.8f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.4f, 0.4f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "sweet_ocean")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0f, 0.4f), Climate.Parameter.span(0f, 0.8f), Climate.Parameter.span(-1f, -0.8f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.5f, 0.5f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "starlight_ocean")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0f, 0.4f), Climate.Parameter.span(0f, 0.8f), Climate.Parameter.span(-1f, -0.8f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0f, 0.4f), Climate.Parameter.span(0f, 0.8f), Climate.Parameter.span(-1f, -0.8f), Climate.Parameter.span(0.1f, 0.5f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.5f, 0.5f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "starlight_ocean")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.1f, 0.4f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.span(0.4f, 1.0002f), Climate.Parameter.span(-0.6f, -0.2f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.2f, 0.2f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "shamrock_glade")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.1f, 0.4f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.span(0.4f, 1.0002f), Climate.Parameter.span(-0.6f, -0.2f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.1f, 0.4f), Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.span(0.4f, 1.0002f), Climate.Parameter.span(-0.6f, -0.2f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-0.2f, 0.2f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "shamrock_glade")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4554f, 0.5f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.point(0.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4554f, 0.5f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(-1f, -0.4554f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-1f, 1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "amaranth_ocean")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4554f, 0.5f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4554f, 0.5f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(-1f, -0.4554f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-1f, 1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "amaranth_ocean")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4554f, 0.5f), Climate.Parameter.span(-0.5f, 0.5024f), Climate.Parameter.span(0.2999f, 1.0001f), Climate.Parameter.span(-0.5f, 0.4999f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4554f, 0.5f), Climate.Parameter.span(-0.5f, 0.5024f), Climate.Parameter.span(-1f, -0.4554f), Climate.Parameter.span(-0.5f, 0.4999f),
 				Climate.Parameter.point(0.0f), Climate.Parameter.span(-1f, 0.9999f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "deep_amaranth_ocean")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4554f, 0.5f), Climate.Parameter.span(-0.5f, 0.5024f), Climate.Parameter.span(0.2999f, 1.0001f), Climate.Parameter.span(-0.5f, 0.4999f),
-				Climate.Parameter.point(1.0f), Climate.Parameter.span(-1f, 0.9999f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "deep_amaranth_ocean")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4554f, 0.5f), Climate.Parameter.span(-0.5f, 0.5024f), Climate.Parameter.span(-1f, -0.4554f), Climate.Parameter.span(-0.5f, 0.4999f),
+				Climate.Parameter.point(0.0f), Climate.Parameter.span(-1f, 0.9999f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "deep_amaranth_ocean")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.5f, 1f), Climate.Parameter.span(0f, 1f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 0.5028f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-1f, 1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "blossom_valley")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.5f, 1f), Climate.Parameter.span(0f, 1f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 0.5028f), Climate.Parameter.point(1.0f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.5f, 1f), Climate.Parameter.span(0f, 1f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 0.5028f), Climate.Parameter.point(0.0f),
 				Climate.Parameter.span(-1f, 1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "blossom_valley")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.0989f, 0.4f), Climate.Parameter.span(0.3993f, 0.8003f), Climate.Parameter.span(0.3997f, 1.0007f), Climate.Parameter.span(-0.6013f, -0.2f),
 				Climate.Parameter.point(0.0f), Climate.Parameter.span(-0.2007f, 0.2003f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "sunshine_woods")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.0989f, 0.4f), Climate.Parameter.span(0.3993f, 0.8003f), Climate.Parameter.span(0.3997f, 1.0007f), Climate.Parameter.span(-0.6013f, -0.2f),
-				Climate.Parameter.point(1.0f), Climate.Parameter.span(-0.2007f, 0.2003f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "sunshine_woods")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.1039f, 0.4046f), Climate.Parameter.span(0.3993f, 0.8025f), Climate.Parameter.span(0.3997f, 1.001f), Climate.Parameter.span(-0.6013f, -0.2f),
+				Climate.Parameter.point(0.0f), Climate.Parameter.span(-0.2007f, 0.2003f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "sunshine_woods")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.8f, -0.35f), Climate.Parameter.span(0.3993f, 0.8025f), Climate.Parameter.span(0.3997f, 1.001f), Climate.Parameter.span(-0.6013f, -0.2f),
 				Climate.Parameter.point(0.0f), Climate.Parameter.span(-0.2007f, 0.2003f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "hoarfrost_timber")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.1039f, 0.4046f), Climate.Parameter.span(0.3993f, 0.8025f), Climate.Parameter.span(0.3997f, 1.001f), Climate.Parameter.span(-0.6013f, -0.2f),
-				Climate.Parameter.point(1.0f), Climate.Parameter.span(-0.2007f, 0.2003f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "hoarfrost_timber")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.8f, -0.35f), Climate.Parameter.span(0.3993f, 0.8025f), Climate.Parameter.span(0.3997f, 1.001f), Climate.Parameter.span(-0.6013f, -0.2f),
+				Climate.Parameter.point(0.0f), Climate.Parameter.span(-0.2007f, 0.2003f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "hoarfrost_timber")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.5021f, 0.5012f), Climate.Parameter.span(-0.5006f, 0.496f), Climate.Parameter.span(0.3f, 0.9686f), Climate.Parameter.span(-0.5f, 0.4956f),
 				Climate.Parameter.span(0.2f, 1f), Climate.Parameter.span(-1f, 1.0045f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "fungi_caves")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.505f, 0.5013f), Climate.Parameter.span(-0.498f, 0.5f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 0.5007f),
 				Climate.Parameter.span(0.1999f, 0.902f), Climate.Parameter.span(-1f, 0.9951f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "volcanic_caves")))));
-		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.5027f, 0.4922f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(0.2f, 0.902f),
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.5027f, 0.4922f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.point(1.1f),
 				Climate.Parameter.span(-1f, 1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "icicle_caves")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.4986f, 0.5006f), Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(0.3f, 1.0011f), Climate.Parameter.span(-0.5f, 0.5005f),
 				Climate.Parameter.span(0.2f, 0.9f), Climate.Parameter.span(-1f, 1.0005f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "flooded_caves")))));
@@ -126,6 +126,20 @@ public class ZingsBiomesModBiomes {
 				Climate.Parameter.span(-1f, 1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "redstone_mines")))));
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.5f, 0.4983f), Climate.Parameter.span(-0.5f, 0.4961f), Climate.Parameter.span(0.3f, 1.0012f), Climate.Parameter.span(-0.4928f, 0.5f),
 				Climate.Parameter.span(0.205f, 0.9f), Climate.Parameter.span(-1.0025f, 1f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "geode_clusters")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0f, 0.5f), Climate.Parameter.span(0.1f, 0.8f), Climate.Parameter.span(-1f, -0.65f), Climate.Parameter.span(0.1f, 0.5f),
+				Climate.Parameter.point(0f), Climate.Parameter.span(-0.5f, 0.5f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "kelp_forest")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.2f, 0.7f), Climate.Parameter.span(0f, 0.3f), Climate.Parameter.span(0.1f, 0.4f), Climate.Parameter.span(0.3f, 0.7f),
+				Climate.Parameter.point(0f), Climate.Parameter.span(-0.4f, 0.4f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "rangelands")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.3f, 0.6f), Climate.Parameter.span(0.7f, 1f), Climate.Parameter.span(0.2f, 0.4f), Climate.Parameter.span(0.4f, 1f),
+				Climate.Parameter.point(0f), Climate.Parameter.span(-0.4f, 0.4f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "bogland")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-0.2f, 0.4f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(-1f, -0.6f),
+				Climate.Parameter.point(0f), Climate.Parameter.span(0.3f, 0.8f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "volcanic_peaks")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.3f, 0.7f), Climate.Parameter.span(0f, 0.8f), Climate.Parameter.span(-1f, -0.65f), Climate.Parameter.span(0.1f, 0.5f),
+				Climate.Parameter.point(0f), Climate.Parameter.span(-0.5f, 0.5f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "sulfur_ocean")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0.4f, 0.8f), Climate.Parameter.span(0.2f, 0.6f), Climate.Parameter.span(0.5f, 1f), Climate.Parameter.span(-1f, -0.6f),
+				Climate.Parameter.point(0f), Climate.Parameter.span(0.3f, 0.8f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "sulfur_peaks")))));
+		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(0f, 0.4f), Climate.Parameter.span(0.6f, 1f), Climate.Parameter.span(0.5f, 1f), Climate.Parameter.span(-1f, -0.6f),
+				Climate.Parameter.point(0f), Climate.Parameter.span(-0.4f, 0.4f), 0), lookup.apply(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("zings_biomes", "lush_peaks")))));
 		return new Climate.ParameterList<>(parameters);
 	}
 

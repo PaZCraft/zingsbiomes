@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "zings_biomes:item/floodstone"
+    "model": "zingsbiomes:item/floodstone"
   }
 }

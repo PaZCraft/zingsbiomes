@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelmuskox;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class MuskoxRenderer extends MobRenderer<MuskoxEntity, LivingEntityRenderState, Modelmuskox> {
+public class MuskoxRenderer extends BabyMobRenderer<MuskoxEntity, LivingEntityRenderState, Modelmuskox> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/muskox.png");
 
 	public MuskoxRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelmuskox(context.bakeLayer(Modelmuskox.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelmuskox(context.bakeLayer(Modelmuskox.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelmuskox(context.bakeLayer(Modelmuskox.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

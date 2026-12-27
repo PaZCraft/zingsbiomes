@@ -1,0 +1,16 @@
+{
+    "group":  "shelf",
+    "key":  {
+                "#":  "zingsbiomes:stripped_shamrock_willow_log"
+            },
+    "pattern":  [
+                    "###",
+                    "   ",
+                    "###"
+                ],
+    "result":  {
+                   "count":  6,
+                   "id":  "zingsbiomes:shamrock_willow_shelf"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

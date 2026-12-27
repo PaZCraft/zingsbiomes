@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelbadger;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class BadgerRenderer extends MobRenderer<BadgerEntity, LivingEntityRenderState, Modelbadger> {
+public class BadgerRenderer extends BabyMobRenderer<BadgerEntity, LivingEntityRenderState, Modelbadger> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/badger.png");
 
 	public BadgerRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelbadger(context.bakeLayer(Modelbadger.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelbadger(context.bakeLayer(Modelbadger.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelbadger(context.bakeLayer(Modelbadger.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

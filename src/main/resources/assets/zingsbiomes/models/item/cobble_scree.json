@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/cobble_scree",
+  "parent": "zingsbiomes:block/cobble_scree",
   "display": {
     "thirdperson": {
       "rotation": [

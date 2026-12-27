@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelelk;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class ElkRenderer extends MobRenderer<ElkEntity, LivingEntityRenderState, Modelelk> {
+public class ElkRenderer extends BabyMobRenderer<ElkEntity, LivingEntityRenderState, Modelelk> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/elk.png");
 
 	public ElkRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelelk(context.bakeLayer(Modelelk.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelelk(context.bakeLayer(Modelelk.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelelk(context.bakeLayer(Modelelk.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

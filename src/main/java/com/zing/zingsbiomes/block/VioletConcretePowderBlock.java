@@ -16,6 +16,6 @@ public class VioletConcretePowderBlock extends FallingBlock {
 	}
 
 	public VioletConcretePowderBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.SAND).strength(1f, 10f));
+		super(properties.sound(SoundType.SAND).strength(0.5f, 0.5f));
 	}
 }

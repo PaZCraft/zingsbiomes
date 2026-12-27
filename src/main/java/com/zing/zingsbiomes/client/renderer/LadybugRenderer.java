@@ -1,6 +1,7 @@
 package com.zing.zingsbiomes.client.renderer;
 
 import net.minecraft.resources.Identifier;
+import com.zing.zingsbiomes.client.renderer.BabyMobRenderer;
 import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
@@ -9,6 +10,8 @@ import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.client.animation.AnimationDefinition;
 
 import com.zing.zingsbiomes.entity.LadybugEntity;
+import com.zing.zingsbiomes.entity.MobVariantCatalog;
+import com.zing.zingsbiomes.entity.MobVariantData;
 import com.zing.zingsbiomes.client.model.animations.ladybugAnimation;
 import com.zing.zingsbiomes.client.model.Modelladybug;
 
@@ -16,30 +19,29 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class LadybugRenderer extends MobRenderer<LadybugEntity, LivingEntityRenderState, Modelladybug> {
-	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/ladybug.png");
-
+public class LadybugRenderer extends BabyMobRenderer<LadybugEntity, MobVariantRenderState, Modelladybug> {
 	public LadybugRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelladybug.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelladybug.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelladybug.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override
-	public LivingEntityRenderState createRenderState() {
-		return new LivingEntityRenderState();
+	public MobVariantRenderState createRenderState() {
+		return new MobVariantRenderState();
 	}
 
 	@Override
-	public void extractRenderState(LadybugEntity entity, LivingEntityRenderState state, float partialTicks) {
+	public void extractRenderState(LadybugEntity entity, MobVariantRenderState state, float partialTicks) {
 		super.extractRenderState(entity, state, partialTicks);
+		state.variantIndex = MobVariantData.get(entity);
 	}
 
 	@Override
-	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		return entityTexture;
+	public Identifier getTextureLocation(MobVariantRenderState state) {
+		return MobVariantCatalog.texture(LadybugEntity.class, state.variantIndex, state.isBaby);
 	}
 
 	@Override
-	protected void scale(LivingEntityRenderState state, PoseStack poseStack) {
+	protected void scale(MobVariantRenderState state, PoseStack poseStack) {
 		poseStack.scale(0.9f, 0.9f, 0.9f);
 		poseStack.scale(state.ageScale, state.ageScale, state.ageScale);
 	}

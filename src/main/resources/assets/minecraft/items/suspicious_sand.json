@@ -1,0 +1,12 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "zingsbiomes:block/tinted/vanilla/suspicious_sand_0",
+                  "tints":  [
+                                {
+                                    "value":  16247203,
+                                    "type":  "minecraft:constant"
+                                }
+                            ]
+              }
+}

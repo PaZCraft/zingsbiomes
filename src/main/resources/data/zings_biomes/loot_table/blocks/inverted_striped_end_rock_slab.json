@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:block",
+    "pools":  [
+                  {
+                      "rolls":  1,
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "zingsbiomes:inverted_striped_end_rock_slab"
+                                      }
+                                  ]
+                  }
+              ]
+}

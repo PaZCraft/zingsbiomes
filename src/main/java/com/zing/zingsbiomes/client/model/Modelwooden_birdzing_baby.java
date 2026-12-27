@@ -12,11 +12,12 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.model.EntityModel;
+import com.zing.zingsbiomes.client.renderer.WoodenBirdzingRenderState;
 
 // Made with Blockbench 5.1.4
 // Exported for Minecraft version 1.17 or later with Mojang mappings
 // Paste this class into your mod and generate all required imports
-public class Modelwooden_birdzing_baby extends EntityModel<LivingEntityRenderState> {
+public class Modelwooden_birdzing_baby extends EntityModel<WoodenBirdzingRenderState> implements WoodenBirdzingModel {
 	// This layer location should be baked with EntityRendererProvider.Context in
 	// the entity renderer and passed into this model's constructor
 	public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(Identifier.fromNamespaceAndPath("zings_biomes", "modelwooden_birdzing_baby"), "main");
@@ -29,6 +30,7 @@ public class Modelwooden_birdzing_baby extends EntityModel<LivingEntityRenderSta
 	public final ModelPart left_lower_wing;
 	public final ModelPart right_lower_wing;
 	public final ModelPart lower_tail;
+	public final ModelPart sapling;
 
 	public Modelwooden_birdzing_baby(ModelPart root) {
 		super(root);
@@ -41,6 +43,12 @@ public class Modelwooden_birdzing_baby extends EntityModel<LivingEntityRenderSta
 		this.left_lower_wing = this.body.getChild("left_lower_wing");
 		this.right_lower_wing = this.body.getChild("right_lower_wing");
 		this.lower_tail = this.body.getChild("lower_tail");
+		this.sapling = this.body.getChild("sapling");
+	}
+
+	@Override
+	public ModelPart saplingPart() {
+		return this.sapling;
 	}
 
 	public static LayerDefinition createBodyLayer() {
@@ -55,10 +63,11 @@ public class Modelwooden_birdzing_baby extends EntityModel<LivingEntityRenderSta
 		PartDefinition left_lower_wing = body.addOrReplaceChild("left_lower_wing", CubeListBuilder.create().texOffs(10, 15).addBox(0.5F, -4.0F, -1.0F, 0.0F, 4.0F, 2.0F, new CubeDeformation(0.0F)), PartPose.offset(-1.0F, -1.1667F, 0.0556F));
 		PartDefinition right_lower_wing = body.addOrReplaceChild("right_lower_wing", CubeListBuilder.create().texOffs(10, 15).addBox(-0.5F, -4.0F, -1.0F, 0.0F, 4.0F, 2.0F, new CubeDeformation(0.0F)), PartPose.offset(1.0F, -1.1667F, 0.0556F));
 		PartDefinition lower_tail = body.addOrReplaceChild("lower_tail", CubeListBuilder.create().texOffs(0, 15).addBox(-1.0F, -0.5F, 0.5F, 2.0F, 1.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, -0.6667F, 2.5556F));
+		body.addOrReplaceChild("sapling", CubeListBuilder.create(), PartPose.offset(0.0F, -2.1667F, -2.9444F));
 		return LayerDefinition.create(meshdefinition, 32, 32);
 	}
 
-	public void setupAnim(LivingEntityRenderState state) {
+	public void setupAnim(WoodenBirdzingRenderState state) {
 		float limbSwing = state.walkAnimationPos;
 		float limbSwingAmount = state.walkAnimationSpeed;
 		float ageInTicks = state.ageInTicks;

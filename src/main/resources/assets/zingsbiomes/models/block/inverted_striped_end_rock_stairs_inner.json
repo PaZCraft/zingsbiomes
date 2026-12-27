@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/inner_stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/inverted_striped_end_rock",
+                     "side":  "zingsbiomes:block/inverted_striped_end_rock",
+                     "top":  "zingsbiomes:block/inverted_striped_end_rock"
+                 }
+}

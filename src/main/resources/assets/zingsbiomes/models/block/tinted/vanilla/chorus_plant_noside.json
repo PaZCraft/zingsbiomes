@@ -1,0 +1,27 @@
+{
+    "parent":  "minecraft:block/block",
+    "ambientocclusion":  false,
+    "textures":  {
+                     "particle":  "minecraft:block/chorus_plant"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      4,
+                                      4,
+                                      4
+                                  ],
+                         "to":  [
+                                    12,
+                                    12,
+                                    12
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "minecraft:block/chorus_plant",
+                                                     "tintindex":  0
+                                                 }
+                                   }
+                     }
+                 ]
+}

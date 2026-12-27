@@ -22,11 +22,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class HippoRenderer extends MobRenderer<HippoEntity, LivingEntityRenderState, Modelhippo> {
+public class HippoRenderer extends BabyMobRenderer<HippoEntity, LivingEntityRenderState, Modelhippo> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/hippo.png");
 
 	public HippoRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelhippo.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelhippo.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelhippo.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

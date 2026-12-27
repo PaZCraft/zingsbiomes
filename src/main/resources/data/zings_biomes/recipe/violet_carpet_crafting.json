@@ -6,10 +6,10 @@
     "aa"
   ],
   "key": {
-    "a": "zings_biomes:violet_wool"
+    "a": "zingsbiomes:violet_wool"
   },
   "result": {
-    "id": "zings_biomes:violet_carpet",
+    "id": "zingsbiomes:violet_carpet",
     "count": 3
   }
 }

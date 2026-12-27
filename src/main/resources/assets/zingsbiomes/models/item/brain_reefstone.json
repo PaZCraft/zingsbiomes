@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/brain_reefstone",
+  "parent": "zingsbiomes:block/brain_reefstone",
   "display": {
     "thirdperson": {
       "rotation": [

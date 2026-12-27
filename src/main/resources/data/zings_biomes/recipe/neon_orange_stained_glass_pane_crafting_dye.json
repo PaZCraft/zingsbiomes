@@ -9,10 +9,10 @@
   ],
   "key": {
     "a": "minecraft:glass_pane",
-    "b": "zings_biomes:neon_orange_dye"
+    "b": "zingsbiomes:neon_orange_dye"
   },
   "result": {
-    "id": "zings_biomes:neon_orange_stained_glass_pane",
+    "id": "zingsbiomes:neon_orange_stained_glass_pane",
     "count": 8
   }
 }

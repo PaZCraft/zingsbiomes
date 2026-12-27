@@ -1,0 +1,114 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.3,
+  "downfall": 0.1,
+  "effects": {
+    "foliage_color": 6724056,
+    "grass_color": 8476207,
+    "water_color": 4159204
+  },
+  "attributes": {
+    "minecraft:audio/background_music": {
+      "default": {
+        "sound": "zingsbiomes:volcanic_peaks.music",
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "replace_current_music": true
+      }
+    },
+    "minecraft:visual/sky_color": 7504127,
+    "minecraft:visual/fog_color": 9474192,
+    "minecraft:visual/water_fog_color": 329011,
+    "minecraft:visual/biome_category": "mountain"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "magma_cube",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "skeleton",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "goat",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "ambient": [
+      {
+        "type": "bat",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "features": [
+    [],
+    [
+      "minecraft:lake_lava_underground",
+      "minecraft:lake_lava_surface"
+    ],
+    [
+      "minecraft:amethyst_geode"
+    ],
+    [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep"
+    ],
+    [],
+    [],
+    [
+      "zings_biomes:obsidian_ore",
+      "minecraft:ore_andesite_upper",
+      "minecraft:ore_andesite_lower",
+      "minecraft:ore_tuff",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_gold",
+      "minecraft:ore_redstone",
+      "minecraft:ore_diamond",
+      "minecraft:ore_lapis",
+      "minecraft:ore_copper"
+    ],
+    [],
+    [
+      "minecraft:spring_lava"
+    ],
+    [
+      "zings_biomes:volcanic_delta",
+      "zings_biomes:basalt_columns",
+      "zings_biomes:cobble_scree",
+      "zings_biomes:fire_patch",
+      "zings_biomes:short_red_dry_grass",
+      "zings_biomes:dried_grass_block",
+      "zings_biomes:flowering_dead_bush",
+      "minecraft:sulfur_spike",
+      "zings_biomes:quartz_magma_block"
+    ],
+    []
+  ]
+}

@@ -1,0 +1,53 @@
+{
+    "parent":  "minecraft:block/block",
+    "gui_light":  "side",
+    "textures":  {
+                     "particle":  "minecraft:block/sand"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    16
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "minecraft:block/sand",
+                                                    "cullface":  "down",
+                                                    "tintindex":  0
+                                                },
+                                       "up":  {
+                                                  "texture":  "minecraft:block/sand",
+                                                  "cullface":  "up",
+                                                  "tintindex":  0
+                                              },
+                                       "north":  {
+                                                     "texture":  "minecraft:block/sand",
+                                                     "cullface":  "north",
+                                                     "tintindex":  0
+                                                 },
+                                       "south":  {
+                                                     "texture":  "minecraft:block/sand",
+                                                     "cullface":  "south",
+                                                     "tintindex":  0
+                                                 },
+                                       "west":  {
+                                                    "texture":  "minecraft:block/sand",
+                                                    "cullface":  "west",
+                                                    "tintindex":  0
+                                                },
+                                       "east":  {
+                                                    "texture":  "minecraft:block/sand",
+                                                    "cullface":  "east",
+                                                    "tintindex":  0
+                                                }
+                                   }
+                     }
+                 ]
+}

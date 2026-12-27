@@ -108,18 +108,12 @@ public class OakWoodenBirdzingEntity extends TamableAnimal {
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {
-		
-		
-		
-		
-		
-		Entity sourceentity = damagesource.getEntity();
-		Entity immediatesourceentity = damagesource.getDirectEntity();
-
-		OakWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
-		if (damagesource.is(DamageTypes.FALL))
+		if (!WoodenBirdzingDamage.isAxeMeleeDamage(damagesource))
 			return false;
-		return super.hurtServer(level, damagesource, amount);
+		boolean damaged = super.hurtServer(level, damagesource, amount);
+		if (damaged)
+			OakWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
+		return damaged;
 	}
 
 	@Override

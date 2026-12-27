@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/slab",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/polished_amberstone",
+                     "side":  "zingsbiomes:block/polished_amberstone",
+                     "top":  "zingsbiomes:block/polished_amberstone"
+                 }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "cushion_dye",
+  "ingredients": ["zingsbiomes:crimson_dye", "#minecraft:cushions"],
+  "result": { "id": "zingsbiomes:crimson_cushion" }
+}

@@ -7,6 +7,6 @@ import net.minecraft.world.level.block.PressurePlateBlock;
 
 public class ShamrockWillowPressurePlateBlock extends PressurePlateBlock {
 	public ShamrockWillowPressurePlateBlock(BlockBehaviour.Properties properties) {
-		super(BlockSetType.OAK, properties.sound(SoundType.WOOD).strength(1f, 10f).forceSolidOn());
+		super(BlockSetType.OAK, properties.sound(SoundType.WOOD).strength(0.5f, 0.5f).forceSolidOn());
 	}
 }

@@ -7,10 +7,10 @@
   ],
   "key": {
     "a": "#zings_biomes:harnesses",
-    "b": "zings_biomes:violet_dye"
+    "b": "zingsbiomes:violet_dye"
   },
   "result": {
-    "id": "zings_biomes:violet_harness",
+    "id": "zingsbiomes:violet_harness",
     "count": 1
   }
 }

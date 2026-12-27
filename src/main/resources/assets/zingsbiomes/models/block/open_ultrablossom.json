@@ -1,7 +1,7 @@
 {
-  "parent": "block/cross",
+  "parent": "minecraft:block/cross_emissive",
   "textures": {
-    "cross": "zings_biomes:block/open_ultrablossom",
-    "particle": "zings_biomes:block/open_ultrablossom"
+    "cross": "zingsbiomes:block/open_ultrablossom",
+    "cross_emissive": "zingsbiomes:block/open_ultrablossom_emissive"
   }
 }

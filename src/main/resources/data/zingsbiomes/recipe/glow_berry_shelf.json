@@ -1,0 +1,16 @@
+{
+    "group":  "shelf",
+    "key":  {
+                "#":  "zingsbiomes:stripped_glow_berry_log"
+            },
+    "pattern":  [
+                    "###",
+                    "   ",
+                    "###"
+                ],
+    "result":  {
+                   "count":  6,
+                   "id":  "zingsbiomes:glow_berry_shelf"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

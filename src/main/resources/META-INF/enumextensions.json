@@ -17,6 +17,69 @@
         "class": "net/mcreator/zingsbiomes/entity/SandWitchEntity",
         "field": "RAIDER_TYPE"
       }
+    },
+    {
+      "enum": "net/minecraft/world/item/DyeColor",
+      "name": "ZINGS_BIOMES_CRIMSON",
+      "constructor": "(ILjava/lang/String;ILnet/minecraft/world/level/material/MapColor;Lnet/minecraft/world/level/material/MapColor;II)V",
+      "parameters": {
+        "class": "com/zing/zingsbiomes/util/ModEnumParams",
+        "method": "getCrimsonDyeParams"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/DyeColor",
+      "name": "ZINGS_BIOMES_VIOLET",
+      "constructor": "(ILjava/lang/String;ILnet/minecraft/world/level/material/MapColor;Lnet/minecraft/world/level/material/MapColor;II)V",
+      "parameters": {
+        "class": "com/zing/zingsbiomes/util/ModEnumParams",
+        "method": "getVioletDyeParams"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/DyeColor",
+      "name": "ZINGS_BIOMES_MINT",
+      "constructor": "(ILjava/lang/String;ILnet/minecraft/world/level/material/MapColor;Lnet/minecraft/world/level/material/MapColor;II)V",
+      "parameters": {
+        "class": "com/zing/zingsbiomes/util/ModEnumParams",
+        "method": "getMintDyeParams"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/DyeColor",
+      "name": "ZINGS_BIOMES_PALE_ORANGE",
+      "constructor": "(ILjava/lang/String;ILnet/minecraft/world/level/material/MapColor;Lnet/minecraft/world/level/material/MapColor;II)V",
+      "parameters": {
+        "class": "com/zing/zingsbiomes/util/ModEnumParams",
+        "method": "getPaleOrangeDyeParams"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/DyeColor",
+      "name": "ZINGS_BIOMES_PALE_LIGHT_BLUE",
+      "constructor": "(ILjava/lang/String;ILnet/minecraft/world/level/material/MapColor;Lnet/minecraft/world/level/material/MapColor;II)V",
+      "parameters": {
+        "class": "com/zing/zingsbiomes/util/ModEnumParams",
+        "method": "getPaleLightBlueDyeParams"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/DyeColor",
+      "name": "ZINGS_BIOMES_NEON_YELLOW",
+      "constructor": "(ILjava/lang/String;ILnet/minecraft/world/level/material/MapColor;Lnet/minecraft/world/level/material/MapColor;II)V",
+      "parameters": {
+        "class": "com/zing/zingsbiomes/util/ModEnumParams",
+        "method": "getNeonYellowDyeParams"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/DyeColor",
+      "name": "ZINGS_BIOMES_NEON_ORANGE",
+      "constructor": "(ILjava/lang/String;ILnet/minecraft/world/level/material/MapColor;Lnet/minecraft/world/level/material/MapColor;II)V",
+      "parameters": {
+        "class": "com/zing/zingsbiomes/util/ModEnumParams",
+        "method": "getNeonOrangeDyeParams"
+      }
     }
   ]
 }

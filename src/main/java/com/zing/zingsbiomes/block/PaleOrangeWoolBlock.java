@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.Block;
 
 public class PaleOrangeWoolBlock extends Block {
 	public PaleOrangeWoolBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOL).strength(1f, 10f));
+		super(properties.sound(SoundType.WOOL).strength(0.8f, 0.8f));
 	}
 }

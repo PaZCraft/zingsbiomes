@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modellynx;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class LynxRenderer extends MobRenderer<LynxEntity, LivingEntityRenderState, Modellynx> {
+public class LynxRenderer extends BabyMobRenderer<LynxEntity, LivingEntityRenderState, Modellynx> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/lynx.png");
 
 	public LynxRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modellynx(context.bakeLayer(Modellynx.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modellynx(context.bakeLayer(Modellynx.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modellynx(context.bakeLayer(Modellynx.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

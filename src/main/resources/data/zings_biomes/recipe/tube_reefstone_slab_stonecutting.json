@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:tube_reefstone",
+    "result":  {
+                   "id":  "zingsbiomes:tube_reefstone_slab",
+                   "count":  2
+               }
+}

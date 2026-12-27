@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.Block;
 
 public class UltravioletResinBricksBlock extends Block {
 	public UltravioletResinBricksBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.RESIN_BRICKS).strength(1f, 10f));
+		super(properties.sound(SoundType.RESIN_BRICKS).strength(1.5f, 6f));
 	}
 }

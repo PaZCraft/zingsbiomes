@@ -1,0 +1,16 @@
+{
+    "group":  "shelf",
+    "key":  {
+                "#":  "zingsbiomes:stripped_blue_driftwood_log"
+            },
+    "pattern":  [
+                    "###",
+                    "   ",
+                    "###"
+                ],
+    "result":  {
+                   "count":  6,
+                   "id":  "zingsbiomes:blue_driftwood_shelf"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

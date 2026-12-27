@@ -6,27 +6,28 @@ import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 
 import com.zing.zingsbiomes.entity.StarfishEntity;
+import com.zing.zingsbiomes.entity.MobVariantCatalog;
+import com.zing.zingsbiomes.entity.MobVariantData;
 import com.zing.zingsbiomes.client.model.Modelstarfish;
 
-public class StarfishRenderer extends MobRenderer<StarfishEntity, LivingEntityRenderState, Modelstarfish> {
-	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/starfish_orange.png");
-
+public class StarfishRenderer extends MobRenderer<StarfishEntity, MobVariantRenderState, Modelstarfish> {
 	public StarfishRenderer(EntityRendererProvider.Context context) {
 		super(context, new Modelstarfish(context.bakeLayer(Modelstarfish.LAYER_LOCATION)), 0.5f);
 	}
 
 	@Override
-	public LivingEntityRenderState createRenderState() {
-		return new LivingEntityRenderState();
+	public MobVariantRenderState createRenderState() {
+		return new MobVariantRenderState();
 	}
 
 	@Override
-	public void extractRenderState(StarfishEntity entity, LivingEntityRenderState state, float partialTicks) {
+	public void extractRenderState(StarfishEntity entity, MobVariantRenderState state, float partialTicks) {
 		super.extractRenderState(entity, state, partialTicks);
+		state.variantIndex = MobVariantData.get(entity);
 	}
 
 	@Override
-	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		return entityTexture;
+	public Identifier getTextureLocation(MobVariantRenderState state) {
+		return MobVariantCatalog.texture(StarfishEntity.class, state.variantIndex, state.isBaby);
 	}
 }

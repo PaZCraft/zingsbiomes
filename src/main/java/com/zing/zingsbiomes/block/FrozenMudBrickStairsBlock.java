@@ -8,7 +8,7 @@ import net.minecraft.world.level.block.Blocks;
 
 public class FrozenMudBrickStairsBlock extends StairBlock {
 	public FrozenMudBrickStairsBlock(BlockBehaviour.Properties properties) {
-		super(Blocks.AIR.defaultBlockState(), properties.mapColor(MapColor.COLOR_LIGHT_BLUE).sound(SoundType.MUD_BRICKS).strength(1f, 10f));
+		super(Blocks.AIR.defaultBlockState(), properties.mapColor(MapColor.COLOR_LIGHT_BLUE).sound(SoundType.MUD_BRICKS).strength(1.5f, 3f));
 	}
 
 	@Override

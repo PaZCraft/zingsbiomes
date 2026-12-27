@@ -7,10 +7,10 @@
   ],
   "key": {
     "a": "#zings_biomes:carpet_wool",
-    "b": "zings_biomes:neon_orange_dye"
+    "b": "zingsbiomes:neon_orange_dye"
   },
   "result": {
-    "id": "zings_biomes:neon_orange_carpet",
+    "id": "zingsbiomes:neon_orange_carpet",
     "count": 1
   }
 }

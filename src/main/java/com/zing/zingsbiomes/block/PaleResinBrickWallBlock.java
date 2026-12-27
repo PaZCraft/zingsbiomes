@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.SoundType;
 
 public class PaleResinBrickWallBlock extends WallBlock {
 	public PaleResinBrickWallBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.RESIN_BRICKS).strength(1f, 10f).forceSolidOn());
+		super(properties.sound(SoundType.RESIN_BRICKS).strength(1.5f, 6f).forceSolidOn());
 	}
 }

@@ -15,6 +15,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.ai.goal.target.OwnerHurtTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.OwnerHurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
@@ -67,7 +68,8 @@ public class PaleWoodenBirdzingEntity extends TamableAnimal {
 				return this.isTimeToAttack() && this.mob.distanceToSqr(entity) < (this.mob.getBbWidth() * this.mob.getBbWidth() + entity.getBbWidth()) && this.mob.getSensing().hasLineOfSight(entity);
 			}
 		});
-		this.goalSelector.addGoal(2, new RandomStrollGoal(this, 1));
+		this.goalSelector.addGoal(2, new AvoidEntityGoal<>(this, Monster.class, 8.0F, 1.0, 1.2));
+		this.goalSelector.addGoal(3, new RandomStrollGoal(this, 1));
 		this.targetSelector.addGoal(3, new HurtByTargetGoal(this).setAlertOthers());
 		this.goalSelector.addGoal(4, new RandomLookAroundGoal(this));
 		this.goalSelector.addGoal(5, new FloatGoal(this));
@@ -109,18 +111,12 @@ public class PaleWoodenBirdzingEntity extends TamableAnimal {
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {
-		
-		
-		
-		
-		
-		Entity sourceentity = damagesource.getEntity();
-		Entity immediatesourceentity = damagesource.getDirectEntity();
-
-		PaleOakWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
-		if (damagesource.is(DamageTypes.FALL))
+		if (!WoodenBirdzingDamage.isAxeMeleeDamage(damagesource))
 			return false;
-		return super.hurtServer(level, damagesource, amount);
+		boolean damaged = super.hurtServer(level, damagesource, amount);
+		if (damaged)
+			PaleOakWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
+		return damaged;
 	}
 
 	@Override
@@ -197,7 +193,8 @@ public class PaleWoodenBirdzingEntity extends TamableAnimal {
 	public void tick() {
 		super.tick();
 		if (this.level().isClientSide()) {
-			this.animationState0.animateWhen(true, this.tickCount);
+			boolean monsterNearby = !this.level().getEntitiesOfClass(Monster.class, this.getBoundingBox().inflate(8.0D), Monster::isAlive).isEmpty();
+			this.animationState0.animateWhen(monsterNearby, this.tickCount);
 		}
 	}
 

@@ -10,6 +10,8 @@ import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraft.client.renderer.entity.BoatRenderer;
+import net.minecraft.client.renderer.blockentity.ShulkerBoxRenderer;
+import net.minecraft.client.renderer.blockentity.ShelfRenderer;
 
 import com.zing.zingsbiomes.client.renderer.*;
 
@@ -17,6 +19,9 @@ import com.zing.zingsbiomes.client.renderer.*;
 public class ZingsBiomesModEntityRenderers {
 	@SubscribeEvent
 	public static void registerEntityRenderers(EntityRenderersEvent.RegisterRenderers event) {
+		event.registerBlockEntityRenderer(ZingsBiomesModBlockEntities.COLORED_SHULKER_BOX.get(), ShulkerBoxRenderer::new);
+		event.registerBlockEntityRenderer(ZingsBiomesModBlockEntities.WOODEN_SHELF.get(), ShelfRenderer::new);
+		event.registerEntityRenderer(ZingsBiomesModEntities.CUSTOM_CUSHION.get(), ColoredCushionRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.SCORCHED.get(), ScorchedRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.TANGLED.get(), TangledRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.THAWED.get(), ThawedRenderer::new);
@@ -111,13 +116,16 @@ public class ZingsBiomesModEntityRenderers {
 		event.registerEntityRenderer(ZingsBiomesModEntities.CASTAWAY.get(), CastawayRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.DRIFTWOOD_SURFBOARD.get(), DriftwoodSurfboardRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.BLOWDART.get(), BlowdartRenderer::new);
+		event.registerEntityRenderer(ZingsBiomesModEntities.SULFUR_TNT_PRIMED.get(), SulfurTNTPrimedRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.RED_PANDA.get(), RedPandaRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.LEMUR.get(), LemurRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.CAPYBARA.get(), CapybaraRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.MOTH.get(), MothRenderer::new);
+		event.registerEntityRenderer(ZingsBiomesModEntities.SILKWORM_LARVA.get(), SilkwormLarvaRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.BOAR.get(), BoarRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.MOOBLOOM.get(), MoobloomRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.BUTTERFLY.get(), ButterflyRenderer::new);
+		event.registerEntityRenderer(ZingsBiomesModEntities.CATERPILLAR.get(), CaterpillarRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.DEER.get(), DeerRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.ULTRAVIOLET_CREAKING.get(), UltravioletCreakingRenderer::new);
 		event.registerEntityRenderer(ZingsBiomesModEntities.BLACKBERRY_BOAT.get(), context -> new BoatRenderer(context, ZingsBiomesModModels.BLACKBERRY_BOAT_LAYER_LOCATION));

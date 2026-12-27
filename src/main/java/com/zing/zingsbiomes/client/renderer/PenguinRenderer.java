@@ -22,11 +22,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class PenguinRenderer extends MobRenderer<PenguinEntity, LivingEntityRenderState, Modelemperor_penguin> {
+public class PenguinRenderer extends BabyMobRenderer<PenguinEntity, LivingEntityRenderState, Modelemperor_penguin> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/penguin_emperor.png");
 
 	public PenguinRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelemperor_penguin.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelemperor_penguin.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelemperor_penguin.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

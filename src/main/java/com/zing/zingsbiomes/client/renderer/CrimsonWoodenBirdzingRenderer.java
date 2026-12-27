@@ -7,45 +7,35 @@ import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.util.context.ContextKey;
 import net.minecraft.resources.Identifier;
-import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
-import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.client.animation.AnimationDefinition;
 
 import com.zing.zingsbiomes.entity.CrimsonWoodenBirdzingEntity;
+import com.zing.zingsbiomes.entity.MobVariantCatalog;
 import com.zing.zingsbiomes.client.model.animations.wooden_birdzing_entity_modelAnimation;
 import com.zing.zingsbiomes.client.model.Modelwooden_birdzing_nether;
+import com.zing.zingsbiomes.client.model.Modelwooden_birdzing_baby;
 
 import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class CrimsonWoodenBirdzingRenderer extends MobRenderer<CrimsonWoodenBirdzingEntity, LivingEntityRenderState, Modelwooden_birdzing_nether> {
-	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/wooden_birdzing_crimson.png");
-
+public class CrimsonWoodenBirdzingRenderer extends WoodenBirdzingRenderer<CrimsonWoodenBirdzingEntity, Modelwooden_birdzing_nether> {
 	public CrimsonWoodenBirdzingRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelwooden_birdzing_nether.LAYER_LOCATION)), 0.5f);
+		super(context, new AnimatedModel(context.bakeLayer(Modelwooden_birdzing_nether.LAYER_LOCATION)),
+				new Modelwooden_birdzing_baby(context.bakeLayer(Modelwooden_birdzing_baby.LAYER_LOCATION)), Blocks.CRIMSON_FUNGUS.defaultBlockState());
 	}
 
 	@Override
-	public LivingEntityRenderState createRenderState() {
-		return new LivingEntityRenderState();
+	public Identifier getTextureLocation(WoodenBirdzingRenderState state) {
+		return MobVariantCatalog.texture(state.variantClass, state.variantIndex, state.isBaby);
 	}
 
 	@Override
-	public void extractRenderState(CrimsonWoodenBirdzingEntity entity, LivingEntityRenderState state, float partialTicks) {
-		super.extractRenderState(entity, state, partialTicks);
-	}
-
-	@Override
-	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		return entityTexture;
-	}
-
-	@Override
-	protected void scale(LivingEntityRenderState state, PoseStack poseStack) {
+	protected void scale(WoodenBirdzingRenderState state, PoseStack poseStack) {
 		poseStack.scale(state.ageScale, state.ageScale, state.ageScale);
 	}
 
@@ -68,7 +58,7 @@ public class CrimsonWoodenBirdzingRenderer extends MobRenderer<CrimsonWoodenBird
 		}
 
 		@Override
-		public void setupAnim(LivingEntityRenderState state) {
+		public void setupAnim(WoodenBirdzingRenderState state) {
 			this.root().getAllParts().forEach(ModelPart::resetPose);
 			CrimsonWoodenBirdzingEntity entity = state.getRenderData(ENTITY_KEY);
 			this.keyframeAnimation0.apply(entity.animationState0, state.ageInTicks, 1f);

@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelzebra;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class ZebraRenderer extends MobRenderer<ZebraEntity, LivingEntityRenderState, Modelzebra> {
+public class ZebraRenderer extends BabyMobRenderer<ZebraEntity, LivingEntityRenderState, Modelzebra> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/zebra.png");
 
 	public ZebraRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelzebra(context.bakeLayer(Modelzebra.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelzebra(context.bakeLayer(Modelzebra.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelzebra(context.bakeLayer(Modelzebra.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

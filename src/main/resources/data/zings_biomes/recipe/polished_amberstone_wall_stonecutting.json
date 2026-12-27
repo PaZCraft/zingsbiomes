@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:polished_amberstone",
+    "result":  {
+                   "id":  "zingsbiomes:polished_amberstone_wall",
+                   "count":  1
+               }
+}

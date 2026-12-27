@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelduck;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class DuckRenderer extends MobRenderer<DuckEntity, LivingEntityRenderState, Modelduck> {
+public class DuckRenderer extends BabyMobRenderer<DuckEntity, LivingEntityRenderState, Modelduck> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/duck.png");
 
 	public DuckRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelduck(context.bakeLayer(Modelduck.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelduck(context.bakeLayer(Modelduck.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelduck(context.bakeLayer(Modelduck.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

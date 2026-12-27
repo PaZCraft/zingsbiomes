@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "dusk_sandstone_slab",
+    "category":  "building",
+    "pattern":  [
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:dusk_sandstone"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:dusk_sandstone_slab",
+                   "count":  6
+               }
+}

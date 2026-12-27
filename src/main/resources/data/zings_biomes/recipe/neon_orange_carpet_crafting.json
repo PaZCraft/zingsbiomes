@@ -6,10 +6,10 @@
     "aa"
   ],
   "key": {
-    "a": "zings_biomes:neon_orange_wool"
+    "a": "zingsbiomes:neon_orange_wool"
   },
   "result": {
-    "id": "zings_biomes:neon_orange_carpet",
+    "id": "zingsbiomes:neon_orange_carpet",
     "count": 3
   }
 }

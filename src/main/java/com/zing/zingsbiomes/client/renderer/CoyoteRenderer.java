@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelcoyote;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class CoyoteRenderer extends MobRenderer<CoyoteEntity, LivingEntityRenderState, Modelcoyote> {
+public class CoyoteRenderer extends BabyMobRenderer<CoyoteEntity, LivingEntityRenderState, Modelcoyote> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/coyote.png");
 
 	public CoyoteRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelcoyote(context.bakeLayer(Modelcoyote.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelcoyote(context.bakeLayer(Modelcoyote.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelcoyote(context.bakeLayer(Modelcoyote.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

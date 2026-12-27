@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelfennec_fox;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class FennecFoxRenderer extends MobRenderer<FennecFoxEntity, LivingEntityRenderState, Modelfennec_fox> {
+public class FennecFoxRenderer extends BabyMobRenderer<FennecFoxEntity, LivingEntityRenderState, Modelfennec_fox> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/fennec_fox.png");
 
 	public FennecFoxRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelfennec_fox(context.bakeLayer(Modelfennec_fox.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelfennec_fox(context.bakeLayer(Modelfennec_fox.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelfennec_fox(context.bakeLayer(Modelfennec_fox.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

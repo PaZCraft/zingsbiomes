@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "zingsbiomes:red_spore_blossom"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "zingsbiomes:orange_spore_blossom"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "zingsbiomes:blue_spore_blossom"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "zingsbiomes:purple_spore_blossom"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

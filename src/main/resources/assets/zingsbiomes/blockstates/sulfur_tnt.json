@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "unstable=false": {
+      "model": "zingsbiomes:block/sulfur_tnt"
+    },
+    "unstable=true": {
+      "model": "zingsbiomes:block/sulfur_tnt"
+    }
+  }
+}

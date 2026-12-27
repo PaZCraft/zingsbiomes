@@ -4,8 +4,8 @@
   "category": "food",
   "experience": 1,
   "cookingtime": 200,
-  "ingredient": "zings_biomes:raw_shrimp",
+  "ingredient": "zingsbiomes:raw_shrimp",
   "result": {
-    "id": "zings_biomes:cooked_shrimp"
+    "id": "zingsbiomes:cooked_shrimp"
   }
 }

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:tnt",
+    "zingsbiomes:sulfur_powder",
+    "zingsbiomes:sulfur_powder",
+    "zingsbiomes:sulfur_powder",
+    "zingsbiomes:sulfur_powder"
+  ],
+  "result": {
+    "id": "zingsbiomes:sulfur_tnt",
+    "count": 1
+  }
+}

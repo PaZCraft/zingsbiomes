@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/fire_reefstone_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/fire_reefstone_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/fire_reefstone"
+                                     }
+                 }
+}

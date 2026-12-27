@@ -1,0 +1,18 @@
+{
+    "pools":  [
+                  {
+                      "entries":  [
+                                      {
+                                          "name":  "zingsbiomes:hoarfrost_shelf",
+                                          "type":  "minecraft:item"
+                                      }
+                                  ],
+                      "condition":  {
+                                        "type":  "minecraft:survives_explosion"
+                                    },
+                      "rolls":  1
+                  }
+              ],
+    "type":  "minecraft:block",
+    "random_sequence":  "zingsbiomes:blocks/hoarfrost_shelf"
+}

@@ -22,11 +22,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class SwanRenderer extends MobRenderer<SwanEntity, LivingEntityRenderState, Modelswan> {
+public class SwanRenderer extends BabyMobRenderer<SwanEntity, LivingEntityRenderState, Modelswan> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/swan.png");
 
 	public SwanRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelswan.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelswan.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelswan.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

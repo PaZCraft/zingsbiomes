@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "wool_slab",
+  "key": { "#": "zingsbiomes:pale_orange_wool" },
+  "pattern": ["###"],
+  "result": { "count": 6, "id": "zingsbiomes:pale_orange_wool_slab" }
+}

@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:brain_reefstone",
+    "result":  {
+                   "id":  "zingsbiomes:brain_reefstone_stairs",
+                   "count":  1
+               }
+}

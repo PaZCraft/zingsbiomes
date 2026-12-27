@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:noise_threshold",
+  "default_state": "minecraft:closed_eyeblossom",
+  "high_chance": 0.33333334,
+  "high_states": [
+    "zings_biomes:closed_ultrablossom",
+    "zings_biomes:closed_darkblossom",
+    "zings_biomes:closed_seablossom"
+  ],
+  "low_states": [
+    "zings_biomes:tall_closed_eyeblossom",
+    "zings_biomes:tall_big_closed_eyeblossom"
+  ],
+  "noise": {
+    "base_amplitude": 0.955388882960065,
+    "base_octave": 0
+  },
+  "scale": 0.005,
+  "seed": 2345,
+  "threshold": -0.8
+}

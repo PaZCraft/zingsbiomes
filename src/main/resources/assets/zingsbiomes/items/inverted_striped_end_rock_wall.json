@@ -1,0 +1,6 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "zingsbiomes:block/inverted_striped_end_rock_wall_inventory"
+              }
+}

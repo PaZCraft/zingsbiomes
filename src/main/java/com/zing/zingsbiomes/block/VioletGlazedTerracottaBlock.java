@@ -15,7 +15,7 @@ public class VioletGlazedTerracottaBlock extends Block {
 	public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
 
 	public VioletGlazedTerracottaBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(1f, 10f).requiresCorrectToolForDrops());
+		super(properties.strength(1.25f, 4.2f).requiresCorrectToolForDrops());
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
 	}
 

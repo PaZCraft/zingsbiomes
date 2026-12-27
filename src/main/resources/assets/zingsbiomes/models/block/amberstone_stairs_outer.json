@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/outer_stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/amberstone",
+                     "side":  "zingsbiomes:block/amberstone",
+                     "top":  "zingsbiomes:block/amberstone"
+                 }
+}

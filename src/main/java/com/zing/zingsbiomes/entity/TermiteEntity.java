@@ -3,6 +3,7 @@ package com.zing.zingsbiomes.entity;
 import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
 
 import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -91,6 +92,11 @@ public class TermiteEntity extends Animal {
 		event.register(ZingsBiomesModEntities.TERMITE.get(), SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
 				(entityType, world, reason, pos, random) -> world.getBlockState(pos.below()).is(BlockTags.ANIMALS_SPAWNABLE_ON) && (EntitySpawnReason.ignoresLightRequirements(reason) || world.getRawBrightness(pos, 0) > 8),
 				RegisterSpawnPlacementsEvent.Operation.REPLACE);
+	}
+
+	protected void addAdditionalSaveData(final ValueOutput output) {
+      super.addAdditionalSaveData(output);
+      output.storeNullable("nest_pos", BlockPos.CODEC, this.nestPos);
 	}
 
 	public static AttributeSupplier.Builder createAttributes() {

@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelgiraffe;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class GiraffeRenderer extends MobRenderer<GiraffeEntity, LivingEntityRenderState, Modelgiraffe> {
+public class GiraffeRenderer extends BabyMobRenderer<GiraffeEntity, LivingEntityRenderState, Modelgiraffe> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/giraffe.png");
 
 	public GiraffeRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelgiraffe(context.bakeLayer(Modelgiraffe.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelgiraffe(context.bakeLayer(Modelgiraffe.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelgiraffe(context.bakeLayer(Modelgiraffe.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

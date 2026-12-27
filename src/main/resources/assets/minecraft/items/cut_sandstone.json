@@ -1,0 +1,12 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "zingsbiomes:block/tinted/vanilla/cut_sandstone",
+                  "tints":  [
+                                {
+                                    "value":  16247203,
+                                    "type":  "minecraft:constant"
+                                }
+                            ]
+              }
+}

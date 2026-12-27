@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/amberstone_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/amberstone_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/amberstone"
+                                     }
+                 }
+}

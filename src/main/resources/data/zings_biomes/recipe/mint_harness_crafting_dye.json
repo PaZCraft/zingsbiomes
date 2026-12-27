@@ -7,10 +7,10 @@
   ],
   "key": {
     "a": "#zings_biomes:harnesses",
-    "b": "zings_biomes:mint_dye"
+    "b": "zingsbiomes:mint_dye"
   },
   "result": {
-    "id": "zings_biomes:mint_harness",
+    "id": "zingsbiomes:mint_harness",
     "count": 1
   }
 }

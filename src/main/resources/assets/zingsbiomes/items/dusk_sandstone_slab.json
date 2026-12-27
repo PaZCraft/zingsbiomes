@@ -1,0 +1,6 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "zingsbiomes:block/dusk_sandstone_slab"
+              }
+}

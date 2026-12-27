@@ -9,10 +9,10 @@
   ],
   "key": {
     "a": "minecraft:glass_pane",
-    "b": "zings_biomes:mint_dye"
+    "b": "zingsbiomes:mint_dye"
   },
   "result": {
-    "id": "zings_biomes:mint_stained_glass_pane",
+    "id": "zingsbiomes:mint_stained_glass_pane",
     "count": 8
   }
 }

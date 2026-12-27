@@ -16,11 +16,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class MeerkatRenderer extends MobRenderer<MeerkatEntity, LivingEntityRenderState, Modelmeerkat> {
+public class MeerkatRenderer extends BabyMobRenderer<MeerkatEntity, LivingEntityRenderState, Modelmeerkat> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/meerkat.png");
 
 	public MeerkatRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelmeerkat.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelmeerkat.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelmeerkat.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

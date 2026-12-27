@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/polished_amberstone",
+  "parent": "zingsbiomes:block/polished_amberstone",
   "display": {
     "thirdperson": {
       "rotation": [

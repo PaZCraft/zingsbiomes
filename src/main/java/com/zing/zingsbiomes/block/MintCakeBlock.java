@@ -21,7 +21,7 @@ public class MintCakeBlock extends Block {
 	private final Function<BlockState, VoxelShape> shapes = this.makeShapes();
 
 	public MintCakeBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOL).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.WOOL).strength(0.5f, 0.5f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(BITES, 0));
 	}
 

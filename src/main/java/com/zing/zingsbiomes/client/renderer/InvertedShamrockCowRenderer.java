@@ -11,11 +11,11 @@ import com.zing.zingsbiomes.entity.InvertedShamrockCowEntity;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class InvertedShamrockCowRenderer extends MobRenderer<InvertedShamrockCowEntity, LivingEntityRenderState, CowModel> {
+public class InvertedShamrockCowRenderer extends BabyMobRenderer<InvertedShamrockCowEntity, LivingEntityRenderState, CowModel> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/inverted_shamrock_cow.png");
 
 	public InvertedShamrockCowRenderer(EntityRendererProvider.Context context) {
-		super(context, new CowModel(context.bakeLayer(ModelLayers.COW)), 0.5f);
+		 super(context, new CowModel(context.bakeLayer(ModelLayers.COW)), BabyModelGeometry.makeBaby(new CowModel(context.bakeLayer(ModelLayers.COW))), 0.5f);
 	}
 
 	@Override

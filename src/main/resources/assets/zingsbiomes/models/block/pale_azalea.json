@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:custom/template_azalea",
+  "parent": "minecraft:block/template_azalea",
   "textures": {
     "all": "zings_biomes:block/pale_azalea_plant",
     "particle": "zings_biomes:block/pale_azalea_plant",

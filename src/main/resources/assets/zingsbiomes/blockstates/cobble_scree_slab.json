@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/cobble_scree_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/cobble_scree_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/cobble_scree"
+                                     }
+                 }
+}

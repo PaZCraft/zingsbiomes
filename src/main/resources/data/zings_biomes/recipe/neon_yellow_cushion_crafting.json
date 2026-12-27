@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "group": "cushion",
+  "key": { "#": "zingsbiomes:neon_yellow_wool_slab" },
+  "pattern": ["###"],
+  "result": { "id": "zingsbiomes:neon_yellow_cushion" }
+}

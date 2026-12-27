@@ -8,22 +8,9 @@
     "water_color": -8880896
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.underwater.loop",
-      "mood": {
-        "sound": "ambient.underwater.loop.additions.rare",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "ambient.underwater.loop.additions",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:sweet_ocean.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -115,7 +102,12 @@
     [],
     [],
     [
-      "minecraft:seagrass_deep"
+      "minecraft:seagrass_deep",
+      "zings_biomes:lemonsweet_coral",
+      "zings_biomes:limesweet_coral",
+      "zings_biomes:orange_sea_anemone",
+      "zings_biomes:coral_sand",
+      "zings_biomes:short_glowing_seagrass"
     ],
     []
   ]

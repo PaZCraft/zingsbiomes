@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/baobab_shelf",
+                     "all":  "zingsbiomes:block/baobab_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_unconnected"
+}

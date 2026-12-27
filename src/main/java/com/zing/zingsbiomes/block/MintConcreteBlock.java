@@ -5,6 +5,6 @@ import net.minecraft.world.level.block.Block;
 
 public class MintConcreteBlock extends Block {
 	public MintConcreteBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(1f, 10f).requiresCorrectToolForDrops());
+		super(properties.strength(1.8f, 1.8f).requiresCorrectToolForDrops());
 	}
 }

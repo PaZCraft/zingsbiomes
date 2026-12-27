@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "group": "cushion",
+  "key": { "#": "zingsbiomes:pale_light_blue_wool_slab" },
+  "pattern": ["###"],
+  "result": { "id": "zingsbiomes:pale_light_blue_cushion" }
+}

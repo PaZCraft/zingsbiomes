@@ -9,10 +9,10 @@
   ],
   "key": {
     "a": "minecraft:glass",
-    "b": "zings_biomes:neon_yellow_dye"
+    "b": "zingsbiomes:neon_yellow_dye"
   },
   "result": {
-    "id": "zings_biomes:neon_yellow_stained_glass",
+    "id": "zingsbiomes:neon_yellow_stained_glass",
     "count": 8
   }
 }

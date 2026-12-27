@@ -118,4 +118,11 @@ public class EndCubeEntity extends Monster {
 		builder = builder.add(Attributes.ATTACK_KNOCKBACK, 0.5);
 		return builder;
 	}
+
+	public void setSize(final int size, final boolean updateHealth) {
+      super.setSize(size, updateHealth);
+      int actualSize = (Integer)this.entityData.get(ID_SIZE);
+      this.getAttribute(Attributes.ATTACK_DAMAGE).setBaseValue((double)actualSize);
+      this.xpReward = actualSize;
+   }
 }

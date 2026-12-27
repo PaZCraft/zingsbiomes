@@ -22,11 +22,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class ThawedRenderer extends MobRenderer<ThawedEntity, LivingEntityRenderState, Modelzombie> {
+public class ThawedRenderer extends BabyMobRenderer<ThawedEntity, LivingEntityRenderState, Modelzombie> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/thawed_mob.png");
 
 	public ThawedRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelzombie.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelzombie.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelzombie.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

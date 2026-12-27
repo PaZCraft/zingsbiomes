@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "zingsbiomes:block/tinted/vanilla/tall_seagrass_bottom"
+    },
+    "half=upper": {
+      "model": "zingsbiomes:block/tinted/vanilla/tall_seagrass_top"
+    }
+  }
+}

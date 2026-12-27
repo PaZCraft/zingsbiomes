@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "zings_biomes:block/cobble_scree"
+      "model": "zingsbiomes:block/cobble_scree"
     }
   }
 }

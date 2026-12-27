@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/slab",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/pale_orange_concrete",
+                     "side":  "zingsbiomes:block/pale_orange_concrete",
+                     "top":  "zingsbiomes:block/pale_orange_concrete"
+                 }
+}

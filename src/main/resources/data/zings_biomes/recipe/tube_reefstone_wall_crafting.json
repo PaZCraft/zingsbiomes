@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "tube_reefstone_wall",
+    "category":  "building",
+    "pattern":  [
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:tube_reefstone"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:tube_reefstone_wall",
+                   "count":  6
+               }
+}

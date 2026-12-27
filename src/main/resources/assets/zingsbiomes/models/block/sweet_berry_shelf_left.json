@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/sweet_berry_shelf",
+                     "all":  "zingsbiomes:block/sweet_berry_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_left"
+}

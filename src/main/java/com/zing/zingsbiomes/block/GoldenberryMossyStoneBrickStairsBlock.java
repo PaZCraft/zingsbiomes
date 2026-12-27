@@ -6,7 +6,7 @@ import net.minecraft.world.level.block.Blocks;
 
 public class GoldenberryMossyStoneBrickStairsBlock extends StairBlock {
 	public GoldenberryMossyStoneBrickStairsBlock(BlockBehaviour.Properties properties) {
-		super(Blocks.AIR.defaultBlockState(), properties.strength(1f, 10f).requiresCorrectToolForDrops());
+		super(Blocks.AIR.defaultBlockState(), properties.strength(1.5f, 6f).requiresCorrectToolForDrops());
 	}
 
 	@Override

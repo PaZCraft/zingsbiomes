@@ -7,7 +7,7 @@ import net.minecraft.world.level.block.Blocks;
 
 public class GrazedSpruceStairsBlock extends StairBlock {
 	public GrazedSpruceStairsBlock(BlockBehaviour.Properties properties) {
-		super(Blocks.AIR.defaultBlockState(), properties.sound(SoundType.WOOD).strength(1f, 10f));
+		super(Blocks.AIR.defaultBlockState(), properties.sound(SoundType.WOOD).strength(2f, 3f));
 	}
 
 	@Override

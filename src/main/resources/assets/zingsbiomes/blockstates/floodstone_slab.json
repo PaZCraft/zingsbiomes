@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/floodstone_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/floodstone_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/floodstone"
+                                     }
+                 }
+}

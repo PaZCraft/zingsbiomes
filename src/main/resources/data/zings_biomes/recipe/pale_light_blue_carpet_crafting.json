@@ -6,10 +6,10 @@
     "aa"
   ],
   "key": {
-    "a": "zings_biomes:pale_light_blue_wool"
+    "a": "zingsbiomes:pale_light_blue_wool"
   },
   "result": {
-    "id": "zings_biomes:pale_light_blue_carpet",
+    "id": "zingsbiomes:pale_light_blue_carpet",
     "count": 3
   }
 }

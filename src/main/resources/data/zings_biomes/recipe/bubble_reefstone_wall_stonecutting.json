@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:bubble_reefstone",
+    "result":  {
+                   "id":  "zingsbiomes:bubble_reefstone_wall",
+                   "count":  1
+               }
+}

@@ -1,0 +1,12 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "zingsbiomes:block/tinted/vanilla/snow_height2",
+                  "tints":  [
+                                {
+                                    "value":  16777215,
+                                    "type":  "minecraft:constant"
+                                }
+                            ]
+              }
+}

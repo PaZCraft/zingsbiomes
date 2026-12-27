@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/strawberry_shelf",
+                     "all":  "zingsbiomes:block/strawberry_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_unconnected"
+}

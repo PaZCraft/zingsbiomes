@@ -8,22 +8,9 @@
     "water_color": -10092544
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.crimson_forest.loop",
-      "mood": {
-        "sound": "block.lever.click",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "entity.tnt.primed",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:redstone_mines.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -106,7 +93,14 @@
     ],
     [],
     [],
-    [],
+    [
+      "minecraft:glow_lichen",
+      "zings_biomes:red_glowshroom",
+      "zings_biomes:crimson_vein",
+      "zings_biomes:red_fern",
+      "zings_biomes:brown_glowshroom",
+      "zings_biomes:orange_glowshroom"
+    ],
     []
   ]
 }

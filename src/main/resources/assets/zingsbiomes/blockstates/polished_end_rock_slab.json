@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/polished_end_rock_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/polished_end_rock_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/polished_end_rock"
+                                     }
+                 }
+}

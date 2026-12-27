@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "group": "cooked_duck",
+  "category": "food",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": "zingsbiomes:raw_duck",
+  "result": {
+    "id": "zingsbiomes:cooked_duck"
+  }
+}

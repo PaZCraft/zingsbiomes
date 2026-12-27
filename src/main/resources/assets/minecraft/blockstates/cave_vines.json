@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "berries=false": {
+      "model": "zingsbiomes:block/layers/vanilla/cave_vines"
+    },
+    "berries=true": {
+      "model": "zingsbiomes:block/layers/vanilla/cave_vines_lit"
+    }
+  }
+}

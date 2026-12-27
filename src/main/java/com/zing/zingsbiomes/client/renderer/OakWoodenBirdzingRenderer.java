@@ -1,39 +1,29 @@
 package com.zing.zingsbiomes.client.renderer;
 
 import net.minecraft.resources.Identifier;
-import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
-import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.world.level.block.Blocks;
 
 import com.zing.zingsbiomes.entity.OakWoodenBirdzingEntity;
+import com.zing.zingsbiomes.entity.MobVariantCatalog;
 import com.zing.zingsbiomes.client.model.Modelwooden_birdzing_woodland;
+import com.zing.zingsbiomes.client.model.Modelwooden_birdzing_baby;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class OakWoodenBirdzingRenderer extends MobRenderer<OakWoodenBirdzingEntity, LivingEntityRenderState, Modelwooden_birdzing_woodland> {
-	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/wooden_birdzing_oak.png");
-
+public class OakWoodenBirdzingRenderer extends WoodenBirdzingRenderer<OakWoodenBirdzingEntity, Modelwooden_birdzing_woodland> {
 	public OakWoodenBirdzingRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelwooden_birdzing_woodland(context.bakeLayer(Modelwooden_birdzing_woodland.LAYER_LOCATION)), 0.5f);
+		super(context, new Modelwooden_birdzing_woodland(context.bakeLayer(Modelwooden_birdzing_woodland.LAYER_LOCATION)),
+				new Modelwooden_birdzing_baby(context.bakeLayer(Modelwooden_birdzing_baby.LAYER_LOCATION)), Blocks.OAK_SAPLING.defaultBlockState());
 	}
 
 	@Override
-	public LivingEntityRenderState createRenderState() {
-		return new LivingEntityRenderState();
+	public Identifier getTextureLocation(WoodenBirdzingRenderState state) {
+		return MobVariantCatalog.texture(state.variantClass, state.variantIndex, state.isBaby);
 	}
 
 	@Override
-	public void extractRenderState(OakWoodenBirdzingEntity entity, LivingEntityRenderState state, float partialTicks) {
-		super.extractRenderState(entity, state, partialTicks);
-	}
-
-	@Override
-	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		return entityTexture;
-	}
-
-	@Override
-	protected void scale(LivingEntityRenderState state, PoseStack poseStack) {
+	protected void scale(WoodenBirdzingRenderState state, PoseStack poseStack) {
 		poseStack.scale(state.ageScale, state.ageScale, state.ageScale);
 	}
 }

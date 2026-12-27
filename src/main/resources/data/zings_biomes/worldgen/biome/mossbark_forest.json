@@ -1,29 +1,16 @@
 {
   "has_precipitation": true,
-  "temperature": 0.5,
-  "downfall": 0.5,
+  "temperature": 0.25,
+  "downfall": 0.8,
   "effects": {
     "foliage_color": -16758980,
     "grass_color": -16751061,
     "water_color": -16757472
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.crimson_forest.additions",
-      "mood": {
-        "sound": "entity.frog.ambient",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "block.firefly_bush.idle",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:mossbark_forest.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -135,16 +122,13 @@
     [],
     [
       "zings_biomes:mossbark_forest_tree",
+      "zings_biomes:mossbark_leaf_litter",
+      "zings_biomes:mint_moss",
+      "zings_biomes:willow_tree",
       "minecraft:patch_grass_forest",
-      "minecraft:bamboo_light",
-      "minecraft:patch_grass_jungle",
-      "minecraft:lush_caves_ceiling_vegetation",
-      "minecraft:cave_vines",
-      "minecraft:lush_caves_clay",
-      "minecraft:lush_caves_vegetation",
-      "minecraft:rooted_azalea_tree",
-      "minecraft:spore_blossom",
-      "minecraft:classic_vines_cave_feature"
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "zings_biomes:glow_fern"
     ],
     []
   ]

@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/outer_stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/crimson_concrete",
+                     "side":  "zingsbiomes:block/crimson_concrete",
+                     "top":  "zingsbiomes:block/crimson_concrete"
+                 }
+}

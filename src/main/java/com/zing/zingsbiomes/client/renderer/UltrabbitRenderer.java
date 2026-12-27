@@ -29,11 +29,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class UltrabbitRenderer extends MobRenderer<UltrabbitEntity, LivingEntityRenderState, Modelultrabbit> {
+public class UltrabbitRenderer extends BabyMobRenderer<UltrabbitEntity, LivingEntityRenderState, Modelultrabbit> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/ultrabbit.png");
 
 	public UltrabbitRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelultrabbit.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelultrabbit.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelultrabbit.LAYER_LOCATION))), 0.5f);
 		this.addLayer(new RenderLayer<>(this) {
 			final Identifier LAYER_TEXTURE = Identifier.parse("zings_biomes:textures/entities/ultrabbit_glow.png");
 			final RenderType RENDER_TYPE = RenderTypes.eyes(LAYER_TEXTURE);

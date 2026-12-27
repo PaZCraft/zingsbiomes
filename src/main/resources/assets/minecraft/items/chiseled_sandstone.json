@@ -1,0 +1,12 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "zingsbiomes:block/tinted/vanilla/chiseled_sandstone",
+                  "tints":  [
+                                {
+                                    "value":  16247203,
+                                    "type":  "minecraft:constant"
+                                }
+                            ]
+              }
+}

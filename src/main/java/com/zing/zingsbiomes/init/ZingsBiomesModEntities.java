@@ -14,6 +14,7 @@ import net.neoforged.bus.api.EventPriority;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.decoration.Cushion;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.Registries;
@@ -464,7 +465,7 @@ public class ZingsBiomesModEntities {
 
 	);
 	public static final DeferredHolder<EntityType<?>, EntityType<DriftwoodSurfboardEntity>> DRIFTWOOD_SURFBOARD = register("driftwood_surfboard",
-			EntityType.Builder.<DriftwoodSurfboardEntity>of(DriftwoodSurfboardEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+			EntityType.Builder.<DriftwoodSurfboardEntity>of(DriftwoodSurfboardEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(0.6f, 0.5f)
 
@@ -495,6 +496,12 @@ public class ZingsBiomesModEntities {
 					.sized(0.6f, 0.5f)
 
 	);
+	public static final DeferredHolder<EntityType<?>, EntityType<SilkwormLarvaEntity>> SILKWORM_LARVA = register("silkworm_larva",
+			EntityType.Builder.<SilkwormLarvaEntity>of(SilkwormLarvaEntity::new, MobCategory.CREATURE).setShouldReceiveVelocityUpdates(true).setTrackingRange(32).setUpdateInterval(3)
+
+					.sized(0.35f, 0.25f)
+
+	);
 	public static final DeferredHolder<EntityType<?>, EntityType<BoarEntity>> BOAR = register("boar",
 			EntityType.Builder.<BoarEntity>of(BoarEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
@@ -511,6 +518,12 @@ public class ZingsBiomesModEntities {
 			EntityType.Builder.<ButterflyEntity>of(ButterflyEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(0.6f, 0.5f)
+
+	);
+	public static final DeferredHolder<EntityType<?>, EntityType<CaterpillarEntity>> CATERPILLAR = register("caterpillar",
+			EntityType.Builder.<CaterpillarEntity>of(CaterpillarEntity::new, MobCategory.CREATURE).setShouldReceiveVelocityUpdates(true).setTrackingRange(32).setUpdateInterval(3)
+
+					.sized(0.35f, 0.25f)
 
 	);
 	public static final DeferredHolder<EntityType<?>, EntityType<DeerEntity>> DEER = register("deer",
@@ -607,6 +620,12 @@ public class ZingsBiomesModEntities {
 			EntityType.Builder.<SculkTNTPrimedEntity>of(SculkTNTPrimedEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).fireImmune()
 
 					.sized(0.6f, 0.5f)
+
+	);
+	public static final DeferredHolder<EntityType<?>, EntityType<SulfurTNTPrimedEntity>> SULFUR_TNT_PRIMED = register("sulfur_tnt_primed",
+			EntityType.Builder.<SulfurTNTPrimedEntity>of(SulfurTNTPrimedEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(10).setUpdateInterval(10)
+
+					.noLootTable().sized(0.98f, 0.98f)
 
 	);
 	public static final DeferredHolder<EntityType<?>, EntityType<BomberryRedEntity>> BOMBERRY_RED = register("bomberry_red",
@@ -939,6 +958,9 @@ public class ZingsBiomesModEntities {
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
+	public static final DeferredHolder<EntityType<?>, EntityType<Cushion>> CUSTOM_CUSHION = register("custom_cushion",
+			EntityType.Builder.<Cushion>of(ColoredCushionEntity::new, MobCategory.MISC).setTrackingRange(10).setUpdateInterval(3).sized(1.0f, 0.25f));
+
 	private static <T extends Entity> DeferredHolder<EntityType<?>, EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
 		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(ResourceKey.create(Registries.ENTITY_TYPE, Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, registryname))));
 	}
@@ -1021,7 +1043,6 @@ public class ZingsBiomesModEntities {
 		MantaRayEntity.init(event);
 		PenguinEntity.init(event);
 		CastawayEntity.init(event);
-		DriftwoodSurfboardEntity.init(event);
 		RedPandaEntity.init(event);
 		LemurEntity.init(event);
 		CapybaraEntity.init(event);
@@ -1139,14 +1160,15 @@ public class ZingsBiomesModEntities {
 		event.put(MANTA_RAY.get(), MantaRayEntity.createAttributes().build());
 		event.put(PENGUIN.get(), PenguinEntity.createAttributes().build());
 		event.put(CASTAWAY.get(), CastawayEntity.createAttributes().build());
-		event.put(DRIFTWOOD_SURFBOARD.get(), DriftwoodSurfboardEntity.createAttributes().build());
 		event.put(RED_PANDA.get(), RedPandaEntity.createAttributes().build());
 		event.put(LEMUR.get(), LemurEntity.createAttributes().build());
 		event.put(CAPYBARA.get(), CapybaraEntity.createAttributes().build());
 		event.put(MOTH.get(), MothEntity.createAttributes().build());
+		event.put(SILKWORM_LARVA.get(), LepidopteranLarvaEntity.createAttributes().build());
 		event.put(BOAR.get(), BoarEntity.createAttributes().build());
 		event.put(MOOBLOOM.get(), MoobloomEntity.createAttributes().build());
 		event.put(BUTTERFLY.get(), ButterflyEntity.createAttributes().build());
+		event.put(CATERPILLAR.get(), LepidopteranLarvaEntity.createAttributes().build());
 		event.put(DEER.get(), DeerEntity.createAttributes().build());
 		event.put(ULTRAVIOLET_CREAKING.get(), UltravioletCreakingEntity.createAttributes().build());
 		event.put(LAVA_SQUID.get(), LavaSquidEntity.createAttributes().build());

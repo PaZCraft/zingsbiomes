@@ -1,7 +1,8 @@
 {
-  "parent": "block/cross",
+  "parent": "minecraft:block/cross_emissive",
   "textures": {
-    "cross": "zings_biomes:block/glowing_blue_orchid",
-    "particle": "zings_biomes:block/glowing_blue_orchid"
+    "cross": "zingsbiomes:block/glowing_blue_orchid",
+    "cross_emissive": "zingsbiomes:block/glowing_blue_orchid_overlay",
+    "particle": "zingsbiomes:block/glowing_blue_orchid"
   }
 }

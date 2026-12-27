@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:polished_end_rock",
+    "result":  {
+                   "id":  "zingsbiomes:polished_end_rock_slab",
+                   "count":  2
+               }
+}

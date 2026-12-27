@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/blackwood_shelf",
+                     "all":  "zingsbiomes:block/blackwood_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_inventory"
+}

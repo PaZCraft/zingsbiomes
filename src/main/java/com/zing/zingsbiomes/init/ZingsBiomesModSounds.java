@@ -88,7 +88,23 @@ public class ZingsBiomesModSounds {
 	public static final DeferredHolder<SoundEvent, SoundEvent> ENTITY_PENGUIN_EMPEROR_IDLE = REGISTRY.register("entity.penguin.emperor.idle",
 			() -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "entity.penguin.emperor.idle")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> ENTITY_RED_PANDA_IDLE = REGISTRY.register("entity.red_panda.idle", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "entity.red_panda.idle")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> MUSIC_ZINGS_BIOMES = REGISTRY.register("music.zings_biomes", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "music.zings_biomes")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> MUSIC_ZINGS_BIOMES = REGISTRY.register("music.zings_biomes", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "music.zings_biomes")));
+	static {
+		for (String biome : new String[] {
+				"amaranth_ocean", "berry_grove", "blossom_valley", "bogland", "deep_amaranth_ocean", "desert_oasis", "dusk_desert",
+				"dusty_peaks", "end_wilds", "fire_sand_valley", "flooded_caves", "frozegrove_swamp", "fungi_caves", "geode_clusters",
+				"grazed_taiga", "hoarfrost_timber", "icicle_caves", "kelp_forest", "lush_peaks", "mossbark_forest",
+				"old_growth_baobab_savanna", "quartz_sand_valley", "rangelands", "red_beach", "redstone_mines", "shamrock_glade",
+				"starlight_ocean", "sulfur_ocean", "sulfur_peaks", "sunshine_woods", "sweet_ocean", "tear_sand_valley",
+				"ultraviolet_garden", "volcanic_caves", "volcanic_peaks", "wither_forest", "yolked_forest"
+		})
+			registerBiomeMusic(biome);
+	}
+
+	private static void registerBiomeMusic(String biome) {
+		String name = biome + ".music";
+		REGISTRY.register(name, () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, name)));
+	}
 	public static final DeferredHolder<SoundEvent, SoundEvent> ITEM_BOMBGUN_SHOOT = REGISTRY.register("item.bombgun.shoot", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "item.bombgun.shoot")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> ITEM_BOMBGUN_SWAP = REGISTRY.register("item.bombgun.swap", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "item.bombgun.swap")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> ENTITY_BOMBERRY_EXPLODE = REGISTRY.register("entity.bomberry.explode",
@@ -132,14 +148,16 @@ public class ZingsBiomesModSounds {
 			() -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.tin_container.open")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_TIN_CONTAINER_CLOSE = REGISTRY.register("block.tin_container.close",
 			() -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.tin_container.close")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_BREAK = REGISTRY.register("block.palm.break", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.palm.break")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_PLACE = REGISTRY.register("block.palm.place", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.palm.place")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_STEP = REGISTRY.register("block.palm.step", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.palm.step")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_HIT = REGISTRY.register("block.palm.hit", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.palm.hit")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_PLACE = REGISTRY.register("block.driftwood.place", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.driftwood.place")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_STEP = REGISTRY.register("block.driftwood.step", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.driftwood.step")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_BREAK = REGISTRY.register("block.driftwood.break", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.driftwood.break")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_HIT = REGISTRY.register("block.driftwood.hit", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.driftwood.hit")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_BREAK = REGISTRY.register("block.palm.break", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.palm.break")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_PLACE = REGISTRY.register("block.palm.place", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.palm.place")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_STEP = REGISTRY.register("block.palm.step", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.palm.step")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_HIT = REGISTRY.register("block.palm.hit", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.palm.hit")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_PALM_AMBIENT = REGISTRY.register("block.palm.ambient", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.palm.ambient")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_PLACE = REGISTRY.register("block.driftwood.place", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.driftwood.place")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_STEP = REGISTRY.register("block.driftwood.step", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.driftwood.step")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_BREAK = REGISTRY.register("block.driftwood.break", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.driftwood.break")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_HIT = REGISTRY.register("block.driftwood.hit", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.driftwood.hit")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_DRIFTWOOD_AMBIENT = REGISTRY.register("block.driftwood.ambient", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(ZiNGsBiomes.MODID, "block.driftwood.ambient")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_CHORUS_STEP = REGISTRY.register("block.chorus.step", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.chorus.step")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_CHORUS_BREAK = REGISTRY.register("block.chorus.break", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.chorus.break")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BLOCK_CHORUS_HIT = REGISTRY.register("block.chorus.hit", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("zings_biomes", "block.chorus.hit")));

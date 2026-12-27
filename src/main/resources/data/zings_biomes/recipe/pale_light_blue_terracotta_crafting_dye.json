@@ -9,10 +9,10 @@
   ],
   "key": {
     "a": "minecraft:terracotta",
-    "b": "zings_biomes:pale_light_blue_dye"
+    "b": "zingsbiomes:pale_light_blue_dye"
   },
   "result": {
-    "id": "zings_biomes:pale_light_blue_terracotta",
+    "id": "zingsbiomes:pale_light_blue_terracotta",
     "count": 8
   }
 }

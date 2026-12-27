@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "zings_biomes:block/inverted_striped_end_rock",
-    "particle": "zings_biomes:block/inverted_striped_end_rock"
+    "all": "zingsbiomes:block/inverted_striped_end_rock",
+    "particle": "zingsbiomes:block/inverted_striped_end_rock"
   }
 }

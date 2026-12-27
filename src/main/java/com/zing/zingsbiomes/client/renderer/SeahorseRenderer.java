@@ -7,6 +7,7 @@ import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.util.context.ContextKey;
 import net.minecraft.resources.Identifier;
+import com.zing.zingsbiomes.client.renderer.BabyMobRenderer;
 import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
@@ -15,6 +16,8 @@ import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.client.animation.AnimationDefinition;
 
 import com.zing.zingsbiomes.entity.SeahorseEntity;
+import com.zing.zingsbiomes.entity.MobVariantCatalog;
+import com.zing.zingsbiomes.entity.MobVariantData;
 import com.zing.zingsbiomes.client.model.animations.seahorseAnimation;
 import com.zing.zingsbiomes.client.model.Modelseahorse;
 
@@ -22,30 +25,29 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class SeahorseRenderer extends MobRenderer<SeahorseEntity, LivingEntityRenderState, Modelseahorse> {
-	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/seahorse_yellow.png");
-
+public class SeahorseRenderer extends BabyMobRenderer<SeahorseEntity, MobVariantRenderState, Modelseahorse> {
 	public SeahorseRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelseahorse.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelseahorse.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelseahorse.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override
-	public LivingEntityRenderState createRenderState() {
-		return new LivingEntityRenderState();
+	public MobVariantRenderState createRenderState() {
+		return new MobVariantRenderState();
 	}
 
 	@Override
-	public void extractRenderState(SeahorseEntity entity, LivingEntityRenderState state, float partialTicks) {
+	public void extractRenderState(SeahorseEntity entity, MobVariantRenderState state, float partialTicks) {
 		super.extractRenderState(entity, state, partialTicks);
+		state.variantIndex = MobVariantData.get(entity);
 	}
 
 	@Override
-	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		return entityTexture;
+	public Identifier getTextureLocation(MobVariantRenderState state) {
+		return MobVariantCatalog.texture(SeahorseEntity.class, state.variantIndex, state.isBaby);
 	}
 
 	@Override
-	protected void scale(LivingEntityRenderState state, PoseStack poseStack) {
+	protected void scale(MobVariantRenderState state, PoseStack poseStack) {
 		poseStack.scale(state.ageScale, state.ageScale, state.ageScale);
 	}
 

@@ -9,6 +9,7 @@
                    "old_growth_spruce_taiga",
                    "swamp",
                    "jungle",
-                   "lush_caves"
+                   "lush_caves",
+                   "#minecraft:is_end"
                ]
 }

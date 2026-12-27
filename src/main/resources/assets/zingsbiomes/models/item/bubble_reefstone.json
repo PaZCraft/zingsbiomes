@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/bubble_reefstone",
+  "parent": "zingsbiomes:block/bubble_reefstone",
   "display": {
     "thirdperson": {
       "rotation": [

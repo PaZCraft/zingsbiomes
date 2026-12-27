@@ -16,11 +16,11 @@ import com.zing.zingsbiomes.entity.SunSpiderEntity;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class SunSpiderRenderer extends MobRenderer<SunSpiderEntity, LivingEntityRenderState, SpiderModel> {
+public class SunSpiderRenderer extends BabyMobRenderer<SunSpiderEntity, LivingEntityRenderState, SpiderModel> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/sun_spider.png");
 
 	public SunSpiderRenderer(EntityRendererProvider.Context context) {
-		super(context, new SpiderModel(context.bakeLayer(ModelLayers.SPIDER)), 0.5f);
+		 super(context, new SpiderModel(context.bakeLayer(ModelLayers.SPIDER)), BabyModelGeometry.makeBaby(new SpiderModel(context.bakeLayer(ModelLayers.SPIDER))), 0.5f);
 		this.addLayer(new RenderLayer<>(this) {
 			final Identifier LAYER_TEXTURE = Identifier.parse("zings_biomes:textures/entities/sun_spider_eyes.png");
 			final RenderType RENDER_TYPE = RenderTypes.eyes(LAYER_TEXTURE);

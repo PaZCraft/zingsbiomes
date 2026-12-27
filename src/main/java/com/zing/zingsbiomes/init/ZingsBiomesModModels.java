@@ -107,6 +107,7 @@ public class ZingsBiomesModModels {
 		event.registerLayerDefinition(Modelbleatshroom.LAYER_LOCATION, Modelbleatshroom::createBodyLayer);
 		event.registerLayerDefinition(Modelpenguin.LAYER_LOCATION, Modelpenguin::createBodyLayer);
 		event.registerLayerDefinition(Modelbutterfly.LAYER_LOCATION, Modelbutterfly::createBodyLayer);
+		event.registerLayerDefinition(ModelLepidopteranLarva.LAYER_LOCATION, ModelLepidopteranLarva::createBodyLayer);
 		event.registerLayerDefinition(Modeldrenched_spider.LAYER_LOCATION, Modeldrenched_spider::createBodyLayer);
 		event.registerLayerDefinition(Modelcreaking.LAYER_LOCATION, Modelcreaking::createBodyLayer);
 		event.registerLayerDefinition(Modelflytrap_sea_anemone_entity_model.LAYER_LOCATION, Modelflytrap_sea_anemone_entity_model::createBodyLayer);

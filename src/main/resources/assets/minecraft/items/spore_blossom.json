@@ -1,0 +1,13 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "zingsbiomes:block/layers/vanilla/spore_blossom",
+                  "tints":  [
+                                {
+                                    "downfall":  1,
+                                    "type":  "minecraft:grass",
+                                    "temperature":  0.5
+                                }
+                            ]
+              }
+}

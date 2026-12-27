@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/goldenberry_shelf",
+                     "all":  "zingsbiomes:block/goldenberry_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_left"
+}

@@ -23,6 +23,6 @@ public class IceCrystalTintedGlassBlock extends Block {
 	}
 
 	public static void blockColorLoad(RegisterColorHandlersEvent.BlockTintSources event) {
-		event.getBlockColors().register(List.of(BlockTintSources.water()), ZingsBiomesModBlocks.ICE_CRYSTAL_TINTED_GLASS.get());
+		event.getBlockColors().register(List.of(ZingsBiomesBlockTintSources.ICE_TINT), ZingsBiomesModBlocks.ICE_CRYSTAL_TINTED_GLASS.get());
 	}
 }

@@ -5,6 +5,6 @@ import net.minecraft.world.level.block.SlabBlock;
 
 public class EndPillarBrickSlabBlock extends SlabBlock {
 	public EndPillarBrickSlabBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(1f, 10f).requiresCorrectToolForDrops());
+		super(properties.strength(3f, 9f).requiresCorrectToolForDrops());
 	}
 }

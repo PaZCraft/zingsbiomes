@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "zings_biomes:grazed_taiga",
+    "zings_biomes:mossbark_forest",
+    "zings_biomes:shamrock_glade",
+    "zings_biomes:sunshine_woods",
+    "zings_biomes:hoarfrost_timber",
+    "zings_biomes:berry_grove",
+    "zings_biomes:fungi_caves",
+    "zings_biomes:red_beach",
+    "zings_biomes:redstone_mines",
+    "zings_biomes:ultraviolet_garden",
+    "zings_biomes:sulfur_ocean",
+    "zings_biomes:sweet_ocean",
+    "zings_biomes:starlight_ocean",
+    "zings_biomes:amaranth_ocean",
+    "zings_biomes:deep_amaranth_ocean",
+    "zings_biomes:sulfur_peaks",
+    "zings_biomes:dusk_desert",
+    "zings_biomes:lush_peaks"
+  ]
+}

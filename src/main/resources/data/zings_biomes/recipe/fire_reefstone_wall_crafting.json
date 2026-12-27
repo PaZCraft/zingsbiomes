@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "fire_reefstone_wall",
+    "category":  "building",
+    "pattern":  [
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:fire_reefstone"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:fire_reefstone_wall",
+                   "count":  6
+               }
+}

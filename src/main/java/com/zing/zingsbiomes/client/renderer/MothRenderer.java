@@ -16,11 +16,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class MothRenderer extends MobRenderer<MothEntity, LivingEntityRenderState, Modelmoth> {
+public class MothRenderer extends BabyMobRenderer<MothEntity, LivingEntityRenderState, Modelmoth> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/moth.png");
 
 	public MothRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelmoth.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelmoth.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelmoth.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

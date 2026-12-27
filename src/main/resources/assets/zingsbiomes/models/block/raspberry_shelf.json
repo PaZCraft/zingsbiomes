@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/raspberry_shelf",
+                     "all":  "zingsbiomes:block/raspberry_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_body"
+}

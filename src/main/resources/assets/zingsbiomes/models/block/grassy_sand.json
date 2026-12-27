@@ -1,12 +1,12 @@
 {
-  "parent": "block/cube",
+  "parent": "zingsbiomes:block/tinted_cube_faces",
   "textures": {
     "down": "minecraft:block/sand",
     "up": "minecraft:block/moss_block",
-    "north": "zings_biomes:block/grassy_sand_side",
-    "east": "zings_biomes:block/grassy_sand_side",
-    "south": "zings_biomes:block/grassy_sand_side",
-    "west": "zings_biomes:block/grassy_sand_side",
+    "north": "zingsbiomes:block/grassy_sand_side",
+    "east": "zingsbiomes:block/grassy_sand_side",
+    "south": "zingsbiomes:block/grassy_sand_side",
+    "west": "zingsbiomes:block/grassy_sand_side",
     "particle": "minecraft:block/sand"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/horn_reefstone",
+  "parent": "zingsbiomes:block/horn_reefstone",
   "display": {
     "thirdperson": {
       "rotation": [

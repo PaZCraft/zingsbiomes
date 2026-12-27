@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/gooseberry_shelf",
+                     "all":  "zingsbiomes:block/gooseberry_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_right"
+}

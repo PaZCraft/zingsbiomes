@@ -6,7 +6,7 @@ import net.minecraft.world.level.block.Blocks;
 
 public class EndPillarBrickStairsBlock extends StairBlock {
 	public EndPillarBrickStairsBlock(BlockBehaviour.Properties properties) {
-		super(Blocks.AIR.defaultBlockState(), properties.strength(1f, 10f).requiresCorrectToolForDrops());
+		super(Blocks.AIR.defaultBlockState(), properties.strength(3f, 9f).requiresCorrectToolForDrops());
 	}
 
 	@Override

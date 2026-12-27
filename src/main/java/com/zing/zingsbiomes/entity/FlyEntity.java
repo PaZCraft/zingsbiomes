@@ -63,7 +63,7 @@ public class FlyEntity extends TamableAnimal {
 		xpReward = 0;
 		setNoAi(false);
 		setPersistenceRequired();
-		this.moveControl = new FlyingMoveControl(this, 10, true);
+		this.moveControl = new FlyingMoveControl(this, 20, true);
 	}
 
 	@Override

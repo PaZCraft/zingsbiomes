@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/violet_wool",
+                     "side":  "zingsbiomes:block/violet_wool",
+                     "top":  "zingsbiomes:block/violet_wool"
+                 }
+}

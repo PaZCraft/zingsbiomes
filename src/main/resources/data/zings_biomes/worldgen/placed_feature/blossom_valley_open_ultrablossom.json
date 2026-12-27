@@ -2,6 +2,10 @@
   "feature": "zings_biomes:open_ultrablossom",
   "placement": [
     {
+      "type": "minecraft:rarity_filter",
+      "chance": 2
+    },
+    {
       "type": "minecraft:count",
       "count": 8
     },

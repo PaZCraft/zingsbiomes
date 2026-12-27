@@ -1,0 +1,30 @@
+{
+    "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 91231127,
+    "separation": 8,
+    "spacing": 37
+  },
+  "structures": [
+    {
+      "structure": "zings_biomes:abandoned_jungle_shack",
+      "weight": 1
+    },
+    {
+      "structure": "zings_biomes:abandoned_grazed_spruce_shack",
+      "weight": 1
+    },
+    {
+      "structure": "zings_biomes:abandoned_driftwood_shack",
+      "weight": 1
+    },
+    {
+      "structure": "zings_biomes:shamrock_willow_house",
+      "weight": 1
+    },
+    {
+      "structure": "zings_biomes:mossy_shamrock_willow_shack",
+      "weight": 1
+    }
+  ]
+}

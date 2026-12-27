@@ -2,6 +2,9 @@
   "replace": false,
   "values": [
     "zings_biomes:dusty_peaks",
-    "zings_biomes:berry_grove"
+    "zings_biomes:berry_grove",
+    "zings_biomes:sulfur_peaks",
+    "zings_biomes:lush_peaks",
+    "zings_biomes:volcanic_peaks"
   ]
 }

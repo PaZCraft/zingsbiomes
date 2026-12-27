@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:horn_reefstone",
+    "result":  {
+                   "id":  "zingsbiomes:horn_reefstone_wall",
+                   "count":  1
+               }
+}

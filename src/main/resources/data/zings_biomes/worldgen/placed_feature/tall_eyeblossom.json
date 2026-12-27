@@ -2,12 +2,12 @@
   "feature": "zings_biomes:tall_eyeblossom",
   "placement": [
     {
-      "type": "minecraft:count",
-      "count": 2
+      "type": "minecraft:rarity_filter",
+      "chance": 20
     },
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 32
+      "type": "minecraft:count",
+      "count": 2
     },
     {
       "type": "minecraft:in_square"

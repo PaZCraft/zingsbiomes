@@ -1,29 +1,16 @@
 {
   "has_precipitation": true,
-  "temperature": 0.5,
-  "downfall": 0.5,
+  "temperature": -0.2,
+  "downfall": 0.6,
   "effects": {
     "foliage_color": -16764008,
     "grass_color": -16719223,
     "water_color": -16731071
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.warped_forest.loop",
-      "mood": {
-        "sound": "block.firefly_bush.idle",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "block.pale_hanging_moss.idle",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:grazed_taiga.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -157,18 +144,13 @@
     [],
     [
       "zings_biomes:grazed_taiga_tree",
+      "zings_biomes:brown_grazed_spruce_tree",
+      "zings_biomes:grazed_grass",
+      "zings_biomes:grazed_spruce_bush",
       "minecraft:patch_large_fern",
       "minecraft:patch_grass_taiga_2",
       "minecraft:brown_mushroom_taiga",
-      "minecraft:red_mushroom_taiga",
-      "minecraft:trees_swamp",
-      "minecraft:flower_swamp",
-      "minecraft:patch_grass_normal",
-      "minecraft:patch_dead_bush",
-      "minecraft:patch_waterlily",
-      "minecraft:brown_mushroom_swamp",
-      "minecraft:red_mushroom_swamp",
-      "minecraft:patch_grass_jungle"
+      "minecraft:red_mushroom_taiga"
     ],
     []
   ]

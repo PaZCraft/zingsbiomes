@@ -1,29 +1,16 @@
 {
   "has_precipitation": true,
-  "temperature": 0.5,
-  "downfall": 0.5,
+  "temperature": -0.5,
+  "downfall": 0.05,
   "effects": {
     "foliage_color": -16737997,
     "grass_color": -16737946,
     "water_color": -3368449
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "block.deadbush.idle",
-      "mood": {
-        "sound": "block.sand.step",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "block.firefly_bush.idle",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:dusk_desert.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -150,7 +137,14 @@
     ],
     [],
     [],
-    [],
+    [
+      "zings_biomes:dusk_cactus",
+      "zings_biomes:dusk_cactus_flower",
+      "zings_biomes:dusk_dead_bush",
+      "zings_biomes:short_dusk_dry_grass",
+      "zings_biomes:tall_dusk_dry_grass",
+      "zings_biomes:leafy_dead_bush"
+    ],
     []
   ]
 }

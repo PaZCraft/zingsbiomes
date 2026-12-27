@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/willow_shelf",
+                     "all":  "zingsbiomes:block/willow_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_inventory"
+}

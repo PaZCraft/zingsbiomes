@@ -22,11 +22,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class FlyRenderer extends MobRenderer<FlyEntity, LivingEntityRenderState, Modelfly> {
+public class FlyRenderer extends BabyMobRenderer<FlyEntity, LivingEntityRenderState, Modelfly> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/fly.png");
 
 	public FlyRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelfly.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelfly.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelfly.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

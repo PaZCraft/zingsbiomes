@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/mossbark_shelf",
+                     "all":  "zingsbiomes:block/mossbark_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_body"
+}

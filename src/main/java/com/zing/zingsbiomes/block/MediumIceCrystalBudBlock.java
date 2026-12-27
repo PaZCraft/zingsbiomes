@@ -80,6 +80,6 @@ public class MediumIceCrystalBudBlock extends Block implements SimpleWaterlogged
 	}
 
 	public static void blockColorLoad(RegisterColorHandlersEvent.BlockTintSources event) {
-		event.getBlockColors().register(List.of(BlockTintSources.water()), ZingsBiomesModBlocks.MEDIUM_ICE_CRYSTAL_BUD.get());
+		event.getBlockColors().register(List.of(ZingsBiomesBlockTintSources.ICE_TINT), ZingsBiomesModBlocks.MEDIUM_ICE_CRYSTAL_BUD.get());
 	}
 }

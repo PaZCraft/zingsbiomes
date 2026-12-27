@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:fire_reefstone",
+    "result":  {
+                   "id":  "zingsbiomes:fire_reefstone_stairs",
+                   "count":  1
+               }
+}

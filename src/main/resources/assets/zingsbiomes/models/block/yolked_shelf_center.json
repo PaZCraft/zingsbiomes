@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/yolked_shelf",
+                     "all":  "zingsbiomes:block/yolked_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_center"
+}

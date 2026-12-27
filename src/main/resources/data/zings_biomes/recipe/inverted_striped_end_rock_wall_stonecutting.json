@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:inverted_striped_end_rock",
+    "result":  {
+                   "id":  "zingsbiomes:inverted_striped_end_rock_wall",
+                   "count":  1
+               }
+}

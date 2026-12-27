@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:floodstone",
+    "result":  {
+                   "id":  "zingsbiomes:floodstone_wall",
+                   "count":  1
+               }
+}

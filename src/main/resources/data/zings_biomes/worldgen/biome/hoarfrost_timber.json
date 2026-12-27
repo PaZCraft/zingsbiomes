@@ -1,29 +1,16 @@
 {
   "has_precipitation": true,
-  "temperature": 0,
-  "downfall": 0.5,
+  "temperature": -0.5,
+  "downfall": 0.7,
   "effects": {
     "foliage_color": -16042887,
     "grass_color": -14919491,
     "water_color": -13804931
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.soul_sand_valley.loop",
-      "mood": {
-        "sound": "entity.player.levelup",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "ambient.underwater.loop.additions",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:hoarfrost_timber.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -138,7 +125,12 @@
     [],
     [],
     [
-      "zings_biomes:hoarfrost_timber_tree"
+      "zings_biomes:hoarfrost_timber_tree",
+      "zings_biomes:snowy_spruce_needle_litter",
+      "zings_biomes:frost_grass",
+      "zings_biomes:frostvine",
+      "zings_biomes:edelweiss",
+      "zings_biomes:blue_permafrost"
     ],
     [
       "minecraft:freeze_top_layer"

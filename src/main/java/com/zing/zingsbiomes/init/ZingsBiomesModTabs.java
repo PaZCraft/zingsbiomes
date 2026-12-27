@@ -91,6 +91,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.BLUEBERRY_PLANKS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.FROZEGROVE_PLANKS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.GRAZED_SPRUCE_PLANKS.get().asItem());
+				ZingsBiomesModItems.WOOD_SHELVES.values().forEach(shelf -> tabData.accept(shelf.get()));
 				tabData.accept(ZingsBiomesModBlocks.MOSSBARK_STAIRS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.MOSSBARK_SLAB.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.MOSSBARK_BUTTON.get().asItem());
@@ -580,6 +581,9 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.INDIGO_MUSHROOM.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.INDIGO_MUSHROOM_BLOCK.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.DUSK_SANDSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.DUSK_SANDSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.DUSK_SANDSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.DUSK_SANDSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.DUSK_SAND.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.DUSK_CACTUS_FLOWER.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.TALL_DUSK_DRY_GRASS.get().asItem());
@@ -635,6 +639,37 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.FROZEN_MUD_BRICK_SLAB.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SAND_MAGMA.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.COBBLE_SCREE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.COBBLE_SCREE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.COBBLE_SCREE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.COBBLE_SCREE_WALL.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.CRIMSON_WOOL_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.CRIMSON_WOOL_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.VIOLET_WOOL_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.VIOLET_WOOL_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.MINT_WOOL_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.MINT_WOOL_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.PALE_ORANGE_WOOL_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.PALE_ORANGE_WOOL_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.PALE_LIGHT_BLUE_WOOL_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.PALE_LIGHT_BLUE_WOOL_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.NEON_YELLOW_WOOL_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.NEON_YELLOW_WOOL_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.NEON_ORANGE_WOOL_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.NEON_ORANGE_WOOL_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.CRIMSON_CONCRETE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.CRIMSON_CONCRETE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.VIOLET_CONCRETE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.VIOLET_CONCRETE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.MINT_CONCRETE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.MINT_CONCRETE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.PALE_ORANGE_CONCRETE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.PALE_ORANGE_CONCRETE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.PALE_LIGHT_BLUE_CONCRETE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.PALE_LIGHT_BLUE_CONCRETE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.NEON_YELLOW_CONCRETE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.NEON_YELLOW_CONCRETE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.NEON_ORANGE_CONCRETE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.NEON_ORANGE_CONCRETE_STAIRS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.HANGING_MOSS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SNOWY_SPRUCE_NEEDLE_LITTER.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.WILLOW_LEAF_LITTER.get().asItem());
@@ -767,6 +802,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.EYEBLOSSOM_STEW.get());
 				tabData.accept(ZingsBiomesModItems.KAPOK_PETAL.get());
 				tabData.accept(ZingsBiomesModItems.BLOWGUN.get());
+				tabData.accept(ZingsBiomesModItems.BLOWDART.get());
 				tabData.accept(ZingsBiomesModItems.TIPPED_DART.get());
 				tabData.accept(ZingsBiomesModItems.LIMEMADE_BOTTLE.get());
 				tabData.accept(ZingsBiomesModItems.LEMONADE_BOTTLE.get());
@@ -801,17 +837,35 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.GREEN_MILK_BUCKET.get());
 				tabData.accept(ZingsBiomesModBlocks.MINT_MOSS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.MINT_MOSS_CARPET.get().asItem());
-			}).withSearchBar().withTabsBefore(ZING_BIOMES_WOOD_SETS.getId()).build());
+			}).withSearchBar().withTabsAfter(ZING_BIOMES_WOOD_SETS.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ZING_BIOMES_OCEAN = REGISTRY.register("zing_biomes_ocean",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.zings_biomes.zing_biomes_ocean")).icon(() -> new ItemStack(Blocks.TUBE_CORAL)).displayItems((parameters, tabData) -> {
 				tabData.accept(ZingsBiomesModBlocks.CORAL_SAND.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.ORANGE_SEA_ANEMONE.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SALTSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.SALTSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.SALTSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.SALTSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.TUBE_REEFSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.TUBE_REEFSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.TUBE_REEFSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.TUBE_REEFSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.HORN_REEFSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.HORN_REEFSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.HORN_REEFSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.HORN_REEFSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.BUBBLE_REEFSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.BUBBLE_REEFSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.BUBBLE_REEFSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.BUBBLE_REEFSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.BRAIN_REEFSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.BRAIN_REEFSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.BRAIN_REEFSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.BRAIN_REEFSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.FIRE_REEFSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.FIRE_REEFSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.FIRE_REEFSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.FIRE_REEFSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.ICE_KELP.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SHORT_GLOWING_SEAGRASS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.TALL_GLOWING_SEAGRASS.get().asItem());
@@ -869,7 +923,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.DEAD_LEMONSWEET_CORAL_BLOCK.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.DEAD_STARLIGHT_CORAL_BLOCK.get().asItem());
 				tabData.accept(ZingsBiomesModItems.BUCKET_OF_KOI.get());
-			}).withSearchBar().withTabsBefore(ZING_BIOMES_OVERWORLD.getId()).build());
+			}).withSearchBar().withTabsAfter(ZING_BIOMES_OVERWORLD.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ZING_BIOMES_NETHER = REGISTRY.register("zing_biomes_nether",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.zings_biomes.zing_biomes_nether")).icon(() -> new ItemStack(Blocks.NETHER_WART)).displayItems((parameters, tabData) -> {
 				tabData.accept(ZingsBiomesModBlocks.SOUL_REEDS.get().asItem());
@@ -913,7 +967,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.WARPED_LEMON.get());
 				tabData.accept(ZingsBiomesModItems.BOTTLE_OF_WARPED_LEMONADE.get());
 				tabData.accept(ZingsBiomesModItems.CRIMSON_APPLE_PIE.get());
-			}).withSearchBar().withTabsBefore(ZING_BIOMES_OCEAN.getId()).build());
+			}).withSearchBar().withTabsAfter(ZING_BIOMES_OCEAN.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ZING_BIOMES_CAVES = REGISTRY.register("zing_biomes_caves",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.zings_biomes.zing_biomes_caves")).icon(() -> new ItemStack(Blocks.AMETHYST_CLUSTER)).displayItems((parameters, tabData) -> {
 				tabData.accept(ZingsBiomesModBlocks.GLOW_FERN.get().asItem());
@@ -938,6 +992,9 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.ICICLE_SPIKE.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SMALL_ICICLE.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.FLOODSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.FLOODSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.FLOODSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.FLOODSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.RED_FERN.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.GLOWING_CRYSTAL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.FLOODSTONE_GRASS_BLOCK.get().asItem());
@@ -993,6 +1050,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.FLOWERING_BUSH.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SCULK_JAW.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SCULK_TNT.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.SULFUR_TNT.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SCULK_MOSS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.SCULK_MOSS_CARPET.get().asItem());
 				tabData.accept(ZingsBiomesModItems.RED_BOMBERRY.get());
@@ -1021,7 +1079,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.INFESTED_SCULK.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.TUFF_GOLEM_STATUE.get().asItem());
 				tabData.accept(ZingsBiomesModItems.BUCKET_OF_SEABUNNY.get());
-			}).withSearchBar().withTabsBefore(ZING_BIOMES_NETHER.getId()).build());
+			}).withSearchBar().withTabsAfter(ZING_BIOMES_NETHER.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ZING_BIOMES_END = REGISTRY.register("zing_biomes_end",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.zings_biomes.zing_biomes_end")).icon(() -> new ItemStack(Items.CHORUS_FRUIT)).displayItems((parameters, tabData) -> {
 				tabData.accept(ZingsBiomesModBlocks.VOID_SHRUB.get().asItem());
@@ -1033,10 +1091,19 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.END_PILLAR.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.END_ROCK.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.POLISHED_END_ROCK.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.POLISHED_END_ROCK_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.POLISHED_END_ROCK_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.POLISHED_END_ROCK_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.PATCHED_END_SOIL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.CUT_END_ROCK.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.STRIPED_END_ROCK.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.STRIPED_END_ROCK_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.STRIPED_END_ROCK_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.STRIPED_END_ROCK_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.INVERTED_STRIPED_END_ROCK.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.INVERTED_STRIPED_END_ROCK_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.INVERTED_STRIPED_END_ROCK_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.INVERTED_STRIPED_END_ROCK_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.END_DEBRIS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.END_ROCK_SLAB.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.END_ROCK_STAIRS.get().asItem());
@@ -1050,7 +1117,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModBlocks.CUT_END_ROCK_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModItems.CHORUS_SHELL.get());
 				tabData.accept(ZingsBiomesModItems.END_TAR_PIT_BUCKET.get());
-			}).withSearchBar().withTabsBefore(ZING_BIOMES_CAVES.getId()).build());
+			}).withSearchBar().withTabsAfter(ZING_BIOMES_CAVES.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ZING_BIOMES_MOBS = REGISTRY.register("zing_biomes_mobs",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.zings_biomes.zing_biomes_mobs")).icon(() -> new ItemStack(ZingsBiomesModItems.ELK_ANTLER.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(ZingsBiomesModItems.SCORCHED_SPAWN_EGG.get());
@@ -1066,11 +1133,31 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.POISONED_SPIDER_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.ICY_SPIDER_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.SANDY_SPIDER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.CARIBOU_STRAY_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.ULTRAVIOLET_CREAKING_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.LAVA_SQUID_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.ASH_GUARDIAN_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SAND_WITCH_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SCORCHED_OSTRICH_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SEAGHAST_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.PIRANHA_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.EMBER_WITHER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.BONE_SPIDER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SPOREEPER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SHRIEKER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.CREAKER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SPIDERSHROOM_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.CREAK_SPIDER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SUN_SPIDER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.END_CUBE_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.WOODLAND_WOODEN_BIRDZING_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.NETHER_WOODEN_BIRDZING_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.BERRY_WOODEN_BIRDZING_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.WEEPING_WOODEN_BIRDZING_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.BAMBOO_WOODEN_BIRDZING_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.AZALEA_WOODEN_BIRDZING_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.END_WOODEN_BIRDZING_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.BALD_WOODEN_BIRDZING_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.INVERTED_SHAMROCK_COW_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.SHAMROCK_COW_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.FENNEC_FOX_SPAWN_EGG.get());
@@ -1086,7 +1173,6 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.OSTRICH_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.DRAGONFLY_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.BLACK_BEAR_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.PIRANHA_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.FLY_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.ELK_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.CARIBOU_SPAWN_EGG.get());
@@ -1097,10 +1183,32 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.LADYBUG_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.MOUNTAINEER_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.WATER_BUFFALO_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.CARIBOU_STRAY_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.PENGUIN_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.CASTAWAY_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.RED_PANDA_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.LEMUR_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.CAPYBARA_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.MOTH_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.BOAR_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.MOOBLOOM_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.BUTTERFLY_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.DEER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.FIRE_SALAMANDER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SEABUNNY_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.IGUANA_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.TUFF_GOLEM_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.GLARE_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.BLEATSHROOM_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.REDSTONE_BUG_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.ULTRABBIT_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.GRAZE_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.WAVES_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.BADGER_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.ENDER_MOTH_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.SPRINGTAIL_SPAWN_EGG.get());
+				tabData.accept(ZingsBiomesModItems.CHORUS_SNAIL_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.SARDINE_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.SEA_URCHIN_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SEAGHAST_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.STARFISH_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.SHRIMP_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.JELLYFISH_SPAWN_EGG.get());
@@ -1113,30 +1221,6 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.SUNFISH_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.TUNA_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.MANTA_RAY_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.PENGUIN_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.CASTAWAY_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.RED_PANDA_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.LEMUR_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.CAPYBARA_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.MOTH_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.BOAR_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.MOOBLOOM_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.BUTTERFLY_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.DEER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.ULTRAVIOLET_CREAKING_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.LAVA_SQUID_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.ASH_GUARDIAN_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.FIRE_SALAMANDER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SEABUNNY_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.IGUANA_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.TUFF_GOLEM_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.GLARE_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SAND_WITCH_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SCORCHED_OSTRICH_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.AZALEA_WOODEN_BIRDZING_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.END_WOODEN_BIRDZING_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.BALD_WOODEN_BIRDZING_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.REDSTONE_BUG_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.CRYSTALFISH_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.ICEFISH_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.LAVAFISH_SPAWN_EGG.get());
@@ -1145,26 +1229,9 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.SCULKFISH_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.MOSSIVERFISH_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.DRIPPERFISH_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.BLEATSHROOM_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SPOREEPER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SHRIEKER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.CREAKER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SPIDERSHROOM_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.EMBER_WITHER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.BONE_SPIDER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.WAVES_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.GRAZE_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.KOI_SPAWN_EGG.get());
 				tabData.accept(ZingsBiomesModItems.TROUT_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.ULTRABBIT_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.CREAK_SPIDER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SUN_SPIDER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.BADGER_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.ENDER_MOTH_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.SPRINGTAIL_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.CHORUS_SNAIL_SPAWN_EGG.get());
-				tabData.accept(ZingsBiomesModItems.END_CUBE_SPAWN_EGG.get());
-			}).withSearchBar().withTabsBefore(ZING_BIOMES_END.getId()).build());
+			}).withSearchBar().withTabsAfter(ZING_BIOMES_END.getId()).withTabsAfter(CreativeModeTabs.SPAWN_EGGS).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ZING_BIOMES_GEMSTONES = REGISTRY.register("zing_biomes_gemstones",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.zings_biomes.zing_biomes_gemstones")).icon(() -> new ItemStack(ZingsBiomesModItems.SILVER_INGOT.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(ZingsBiomesModItems.ULTRAVIOLET_RESIN_BRICK.get());
@@ -1177,7 +1244,13 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.SILVER_NUGGET.get());
 				tabData.accept(ZingsBiomesModItems.AMBER.get());
 				tabData.accept(ZingsBiomesModBlocks.AMBERSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.AMBERSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.AMBERSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.AMBERSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.POLISHED_AMBERSTONE.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.POLISHED_AMBERSTONE_SLAB.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.POLISHED_AMBERSTONE_STAIRS.get().asItem());
+				tabData.accept(ZingsBiomesModBlocks.POLISHED_AMBERSTONE_WALL.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.AMBERSTONE_BRICKS.get().asItem());
 				tabData.accept(ZingsBiomesModBlocks.CHISELED_AMBERSTONE_BRICKS.get().asItem());
 				tabData.accept(ZingsBiomesModItems.TIN_NUGGET.get());
@@ -1303,7 +1376,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.ENDERITE_SHOVEL.get());
 				tabData.accept(ZingsBiomesModItems.ENDERITE_HOE.get());
 				tabData.accept(ZingsBiomesModBlocks.BLOCK_OF_ENDERITE.get().asItem());
-			}).withSearchBar().withTabsBefore(ZING_BIOMES_MOBS.getId()).build());
+			}).withSearchBar().withTabsAfter(ZING_BIOMES_MOBS.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ZING_BIOMES_BERRY = REGISTRY.register("zing_biomes_berry",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.zings_biomes.zing_biomes_berry")).icon(() -> new ItemStack(ZingsBiomesModItems.BLUEBERRIES.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(ZingsBiomesModBlocks.BLUEBERRY_BUSH.get().asItem());
@@ -1367,7 +1440,7 @@ public class ZingsBiomesModTabs {
 				tabData.accept(ZingsBiomesModItems.GOLDENBERRY.get());
 				tabData.accept(ZingsBiomesModItems.GOOSEBERRY.get());
 				tabData.accept(ZingsBiomesModItems.CHERRY_SLED_WITH_CHEST.get());
-			}).withSearchBar().withTabsBefore(ZING_BIOMES_GEMSTONES.getId()).build());
+			}).withSearchBar().withTabsAfter(ZING_BIOMES_GEMSTONES.getId()).build());
 
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
@@ -1401,6 +1474,20 @@ public class ZingsBiomesModTabs {
 			tabData.accept(ZingsBiomesModBlocks.NEON_ORANGE_CARPET.get().asItem());
 			tabData.accept(ZingsBiomesModBlocks.PALE_LIGHT_BLUE_CARPET.get().asItem());
 			tabData.accept(ZingsBiomesModBlocks.PALE_ORANGE_CARPET.get().asItem());
+			tabData.accept(ZingsBiomesModItems.CRIMSON_CUSHION.get());
+			tabData.accept(ZingsBiomesModItems.VIOLET_CUSHION.get());
+			tabData.accept(ZingsBiomesModItems.MINT_CUSHION.get());
+			tabData.accept(ZingsBiomesModItems.PALE_ORANGE_CUSHION.get());
+			tabData.accept(ZingsBiomesModItems.PALE_LIGHT_BLUE_CUSHION.get());
+			tabData.accept(ZingsBiomesModItems.NEON_YELLOW_CUSHION.get());
+			tabData.accept(ZingsBiomesModItems.NEON_ORANGE_CUSHION.get());
+			tabData.accept(ZingsBiomesModBlocks.CRIMSON_SHULKER_BOX.get().asItem());
+			tabData.accept(ZingsBiomesModBlocks.VIOLET_SHULKER_BOX.get().asItem());
+			tabData.accept(ZingsBiomesModBlocks.MINT_SHULKER_BOX.get().asItem());
+			tabData.accept(ZingsBiomesModBlocks.PALE_ORANGE_SHULKER_BOX.get().asItem());
+			tabData.accept(ZingsBiomesModBlocks.PALE_LIGHT_BLUE_SHULKER_BOX.get().asItem());
+			tabData.accept(ZingsBiomesModBlocks.NEON_YELLOW_SHULKER_BOX.get().asItem());
+			tabData.accept(ZingsBiomesModBlocks.NEON_ORANGE_SHULKER_BOX.get().asItem());
 			tabData.accept(ZingsBiomesModBlocks.CRIMSON_TERRACOTTA.get().asItem());
 			tabData.accept(ZingsBiomesModBlocks.VIOLET_TERRACOTTA.get().asItem());
 			tabData.accept(ZingsBiomesModBlocks.MINT_TERRACOTTA.get().asItem());

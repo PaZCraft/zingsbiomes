@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelbleatshroom;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class BleatshroomRenderer extends MobRenderer<BleatshroomEntity, LivingEntityRenderState, Modelbleatshroom> {
+public class BleatshroomRenderer extends BabyMobRenderer<BleatshroomEntity, LivingEntityRenderState, Modelbleatshroom> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/bleatshroom_red.png");
 
 	public BleatshroomRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelbleatshroom(context.bakeLayer(Modelbleatshroom.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelbleatshroom(context.bakeLayer(Modelbleatshroom.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelbleatshroom(context.bakeLayer(Modelbleatshroom.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

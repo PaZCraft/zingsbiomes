@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "zings_biomes:item/cobble_scree"
+    "model": "zingsbiomes:item/cobble_scree"
   }
 }

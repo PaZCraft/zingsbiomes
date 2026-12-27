@@ -121,7 +121,7 @@ public class ButterflyEntity extends Animal {
 
 	@Override
 	public AgeableMob getBreedOffspring(ServerLevel serverWorld, AgeableMob ageable) {
-		return ZingsBiomesModEntities.BUTTERFLY.get().create(serverWorld, EntitySpawnReason.BREEDING);
+		return ZingsBiomesModEntities.CATERPILLAR.get().create(serverWorld, EntitySpawnReason.BREEDING);
 	}
 
 	@Override

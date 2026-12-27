@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.SlabBlock;
 
 public class ShamrockWillowSlabBlock extends SlabBlock {
 	public ShamrockWillowSlabBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOD).strength(1f, 10f));
+		super(properties.sound(SoundType.WOOD).strength(2f, 3f));
 	}
 }

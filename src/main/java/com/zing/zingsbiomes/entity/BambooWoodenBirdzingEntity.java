@@ -13,8 +13,10 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.animal.panda.Panda;
 import net.minecraft.world.entity.ai.goal.target.OwnerHurtTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.OwnerHurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
@@ -109,18 +111,21 @@ public class BambooWoodenBirdzingEntity extends TamableAnimal {
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {
-		
-		
-		
-		
-		
-		Entity sourceentity = damagesource.getEntity();
-		Entity immediatesourceentity = damagesource.getDirectEntity();
-
-		BambooWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
-		if (damagesource.is(DamageTypes.FALL))
+		if (damagesource.getEntity() instanceof Panda panda && this.random.nextBoolean()) {
+			float damage = this.getHealth() / 2.0F;
+			boolean damaged = super.hurtServer(level, new DamageSource(level.holderOrThrow(DamageTypes.MOB_ATTACK_NO_AGGRO), panda), damage);
+			if (damaged) {
+				this.spawnAtLocation(level, new ItemStack(Items.BAMBOO));
+				BambooWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
+			}
+			return damaged;
+		}
+		if (!WoodenBirdzingDamage.isAxeMeleeDamage(damagesource))
 			return false;
-		return super.hurtServer(level, damagesource, amount);
+		boolean damaged = super.hurtServer(level, damagesource, amount);
+		if (damaged)
+			BambooWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
+		return damaged;
 	}
 
 	@Override

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "zings_biomes:item/brain_reefstone"
+    "model": "zingsbiomes:item/brain_reefstone"
   }
 }

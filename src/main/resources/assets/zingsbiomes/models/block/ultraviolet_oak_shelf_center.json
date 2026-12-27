@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/ultraviolet_oak_shelf",
+                     "all":  "zingsbiomes:block/ultraviolet_oak_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_center"
+}

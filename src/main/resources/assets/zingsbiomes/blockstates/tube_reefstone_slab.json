@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/tube_reefstone_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/tube_reefstone_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/tube_reefstone"
+                                     }
+                 }
+}

@@ -135,7 +135,7 @@ public class MothEntity extends TamableAnimal {
 
 	@Override
 	public AgeableMob getBreedOffspring(ServerLevel serverWorld, AgeableMob ageable) {
-		return ZingsBiomesModEntities.MOTH.get().create(serverWorld, EntitySpawnReason.BREEDING);
+		return ZingsBiomesModEntities.SILKWORM_LARVA.get().create(serverWorld, EntitySpawnReason.BREEDING);
 	}
 
 	@Override

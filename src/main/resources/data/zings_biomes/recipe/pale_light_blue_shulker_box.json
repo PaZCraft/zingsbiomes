@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "group": "shulker_box_dye",
+  "input": "#minecraft:shulker_boxes",
+  "material": "zingsbiomes:pale_light_blue_dye",
+  "result": { "id": "zingsbiomes:pale_light_blue_shulker_box" }
+}

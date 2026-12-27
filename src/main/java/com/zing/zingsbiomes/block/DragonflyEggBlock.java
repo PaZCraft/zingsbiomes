@@ -26,7 +26,7 @@ public class DragonflyEggBlock extends Block implements SimpleWaterloggedBlock {
 	private static final VoxelShape SHAPE = box(6, 0, 6, 10, 3, 10);
 
 	public DragonflyEggBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.FROGSPAWN).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.FROGSPAWN).instabreak().noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}
 

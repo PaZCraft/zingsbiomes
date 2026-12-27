@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/slab",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/dusk_sandstone_bottom",
+                     "side":  "zingsbiomes:block/dusk_sandstone_side",
+                     "top":  "zingsbiomes:block/dusk_sandstone_top"
+                 }
+}

@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/fir_shelf",
+                     "all":  "zingsbiomes:block/fir_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_left"
+}

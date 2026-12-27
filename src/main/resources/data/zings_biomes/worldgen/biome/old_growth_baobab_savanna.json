@@ -8,22 +8,9 @@
     "water_color": -16750951
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "block.deadbush.idle",
-      "mood": {
-        "sound": "block.pointed_dripstone.drip_water",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "block.sand.idle",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "music.overworld.badlands",
+        "sound": "zingsbiomes:old_growth_baobab_savanna.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -132,12 +119,14 @@
     [],
     [],
     [
-      "minecraft:forest_flowers",
-      "minecraft:patch_large_fern",
+      "zings_biomes:baobab_tree",
+      "zings_biomes:baobab_leaf_litter",
+      "zings_biomes:acacia_leaf_litter",
+      "zings_biomes:savanna_blazing_star",
+      "zings_biomes:tall_red_dry_grass",
       "minecraft:trees_savanna",
-      "minecraft:patch_grass_plain",
-      "minecraft:flower_meadow",
-      "minecraft:trees_meadow"
+      "minecraft:patch_grass_savanna",
+      "minecraft:patch_dead_bush_2"
     ],
     []
   ]

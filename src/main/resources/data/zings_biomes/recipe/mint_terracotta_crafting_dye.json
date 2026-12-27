@@ -9,10 +9,10 @@
   ],
   "key": {
     "a": "minecraft:terracotta",
-    "b": "zings_biomes:mint_dye"
+    "b": "zingsbiomes:mint_dye"
   },
   "result": {
-    "id": "zings_biomes:mint_terracotta",
+    "id": "zingsbiomes:mint_terracotta",
     "count": 8
   }
 }

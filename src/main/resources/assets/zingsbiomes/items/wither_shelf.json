@@ -1,0 +1,6 @@
+{
+    "model":  {
+                  "model":  "zingsbiomes:block/wither_shelf_inventory",
+                  "type":  "minecraft:model"
+              }
+}

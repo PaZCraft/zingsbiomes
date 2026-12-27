@@ -3,6 +3,8 @@ package com.zing.zingsbiomes;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
+import com.zing.zingsbiomes.init.MobVariantEvents;
+import com.zing.zingsbiomes.init.ZingsBiomesModAttachments;
 
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -73,11 +75,13 @@ public class ZiNGsBiomes {
         ITEMS.register(modEventBus);
         // Register the Deferred Register to the mod event bus so tabs get registered
         CREATIVE_MODE_TABS.register(modEventBus);
+        ZingsBiomesModAttachments.REGISTRY.register(modEventBus);
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ZiNGsBiomes) to respond directly to events.
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
+        MobVariantEvents.register();
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

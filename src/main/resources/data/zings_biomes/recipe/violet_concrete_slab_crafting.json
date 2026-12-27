@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "concrete_slab",
+  "key": { "#": "zingsbiomes:violet_concrete" },
+  "pattern": ["###"],
+  "result": { "count": 6, "id": "zingsbiomes:violet_concrete_slab" }
+}

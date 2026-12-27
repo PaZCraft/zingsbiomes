@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/dusk_sandstone",
+  "parent": "zingsbiomes:block/dusk_sandstone",
   "display": {
     "thirdperson": {
       "rotation": [

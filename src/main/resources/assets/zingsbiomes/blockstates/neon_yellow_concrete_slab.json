@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/neon_yellow_concrete_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/neon_yellow_concrete_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/neon_yellow_concrete"
+                                     }
+                 }
+}

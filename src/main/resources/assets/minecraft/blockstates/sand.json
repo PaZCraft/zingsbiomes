@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "zingsbiomes:block/tinted/vanilla/sand"
+      },
+      {
+        "model": "zingsbiomes:block/tinted/vanilla/sand",
+        "y": 90
+      },
+      {
+        "model": "zingsbiomes:block/tinted/vanilla/sand",
+        "y": 180
+      },
+      {
+        "model": "zingsbiomes:block/tinted/vanilla/sand",
+        "y": 270
+      }
+    ]
+  }
+}

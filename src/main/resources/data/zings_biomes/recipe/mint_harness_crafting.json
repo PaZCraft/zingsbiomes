@@ -9,10 +9,10 @@
   "key": {
     "a": "minecraft:leather",
     "b": "minecraft:glass",
-    "c": "zings_biomes:mint_wool"
+    "c": "zingsbiomes:mint_wool"
   },
   "result": {
-    "id": "zings_biomes:mint_harness",
+    "id": "zingsbiomes:mint_harness",
     "count": 1
   }
 }

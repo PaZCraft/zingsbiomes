@@ -10,10 +10,10 @@
   "key": {
     "a": "minecraft:sand",
     "b": "minecraft:gravel",
-    "c": "zings_biomes:mint_dye"
+    "c": "zingsbiomes:mint_dye"
   },
   "result": {
-    "id": "zings_biomes:mint_concrete_powder",
+    "id": "zingsbiomes:mint_concrete_powder",
     "count": 8
   }
 }

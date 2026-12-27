@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "zings_biomes:block/polished_end_rock"
+      "model": "zingsbiomes:block/polished_end_rock"
     }
   }
 }

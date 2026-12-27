@@ -7,6 +7,6 @@ import net.minecraft.world.level.block.Block;
 
 public class FrozenMudBricksBlock extends Block {
 	public FrozenMudBricksBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.COLOR_LIGHT_BLUE).sound(SoundType.MUD_BRICKS).strength(1f, 10f).friction(0.7f));
+		super(properties.mapColor(MapColor.COLOR_LIGHT_BLUE).sound(SoundType.MUD_BRICKS).strength(1.5f, 3f).friction(0.7f));
 	}
 }

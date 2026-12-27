@@ -11,11 +11,11 @@ import com.zing.zingsbiomes.entity.ShamrockCowEntity;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class ShamrockCowRenderer extends MobRenderer<ShamrockCowEntity, LivingEntityRenderState, CowModel> {
+public class ShamrockCowRenderer extends BabyMobRenderer<ShamrockCowEntity, LivingEntityRenderState, CowModel> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/shamrock_cow.png");
 
 	public ShamrockCowRenderer(EntityRendererProvider.Context context) {
-		super(context, new CowModel(context.bakeLayer(ModelLayers.COW)), 0.5f);
+		 super(context, new CowModel(context.bakeLayer(ModelLayers.COW)), BabyModelGeometry.makeBaby(new CowModel(context.bakeLayer(ModelLayers.COW))), 0.5f);
 	}
 
 	@Override

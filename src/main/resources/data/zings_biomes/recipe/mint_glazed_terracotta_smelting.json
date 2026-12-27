@@ -4,8 +4,8 @@
   "category": "blocks",
   "experience": 0.1,
   "cookingtime": 200,
-  "ingredient": "zings_biomes:mint_terracotta",
+  "ingredient": "zingsbiomes:mint_terracotta",
   "result": {
-    "id": "zings_biomes:mint_glazed_terracotta"
+    "id": "zingsbiomes:mint_glazed_terracotta"
   }
 }

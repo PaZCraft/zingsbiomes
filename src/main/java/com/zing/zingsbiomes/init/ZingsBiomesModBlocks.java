@@ -14,12 +14,23 @@ import net.neoforged.api.distmarker.Dist;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.entity.BlockEntityTypes;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.WallBlock;
+import net.minecraft.world.item.DyeColor;
 
 import com.zing.zingsbiomes.block.*;
 import com.zing.zingsbiomes.ZiNGsBiomes;
+import com.zing.zingsbiomes.util.ZingsBiomesBlockMapColors;
+import com.zing.zingsbiomes.util.ZingsBiomesBlockSoundTypes;
 
 
 import java.util.function.Function;
+import java.util.Collections;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 
 @EventBusSubscriber
 public class ZingsBiomesModBlocks {
@@ -894,6 +905,13 @@ public class ZingsBiomesModBlocks {
 	public static final DeferredBlock<Block> NEON_ORANGE_CONCRETE;
 	public static final DeferredBlock<Block> PALE_LIGHT_BLUE_CONCRETE;
 	public static final DeferredBlock<Block> PALE_ORANGE_CONCRETE;
+	public static final DeferredBlock<Block> CRIMSON_SHULKER_BOX;
+	public static final DeferredBlock<Block> VIOLET_SHULKER_BOX;
+	public static final DeferredBlock<Block> MINT_SHULKER_BOX;
+	public static final DeferredBlock<Block> PALE_ORANGE_SHULKER_BOX;
+	public static final DeferredBlock<Block> PALE_LIGHT_BLUE_SHULKER_BOX;
+	public static final DeferredBlock<Block> NEON_YELLOW_SHULKER_BOX;
+	public static final DeferredBlock<Block> NEON_ORANGE_SHULKER_BOX;
 	public static final DeferredBlock<Block> CRIMSON_STAINED_GLASS_PANE;
 	public static final DeferredBlock<Block> CRIMSON_CANDLE;
 	public static final DeferredBlock<Block> CRIMSON_GLAZED_TERRACOTTA;
@@ -1091,6 +1109,77 @@ public class ZingsBiomesModBlocks {
 	public static final DeferredBlock<Block> FLOWERING_BUSH;
 	public static final DeferredBlock<Block> SCULK_JAW;
 	public static final DeferredBlock<Block> SCULK_TNT;
+	public static final DeferredBlock<Block> SULFUR_TNT;
+	public static final DeferredBlock<Block> SALTSTONE_SLAB;
+	public static final DeferredBlock<Block> SALTSTONE_STAIRS;
+	public static final DeferredBlock<Block> SALTSTONE_WALL;
+	public static final DeferredBlock<Block> TUBE_REEFSTONE_SLAB;
+	public static final DeferredBlock<Block> TUBE_REEFSTONE_STAIRS;
+	public static final DeferredBlock<Block> TUBE_REEFSTONE_WALL;
+	public static final DeferredBlock<Block> HORN_REEFSTONE_SLAB;
+	public static final DeferredBlock<Block> HORN_REEFSTONE_STAIRS;
+	public static final DeferredBlock<Block> HORN_REEFSTONE_WALL;
+	public static final DeferredBlock<Block> BUBBLE_REEFSTONE_SLAB;
+	public static final DeferredBlock<Block> BUBBLE_REEFSTONE_STAIRS;
+	public static final DeferredBlock<Block> BUBBLE_REEFSTONE_WALL;
+	public static final DeferredBlock<Block> BRAIN_REEFSTONE_SLAB;
+	public static final DeferredBlock<Block> BRAIN_REEFSTONE_STAIRS;
+	public static final DeferredBlock<Block> BRAIN_REEFSTONE_WALL;
+	public static final DeferredBlock<Block> FIRE_REEFSTONE_SLAB;
+	public static final DeferredBlock<Block> FIRE_REEFSTONE_STAIRS;
+	public static final DeferredBlock<Block> FIRE_REEFSTONE_WALL;
+	public static final DeferredBlock<Block> POLISHED_END_ROCK_SLAB;
+	public static final DeferredBlock<Block> POLISHED_END_ROCK_STAIRS;
+	public static final DeferredBlock<Block> POLISHED_END_ROCK_WALL;
+	public static final DeferredBlock<Block> STRIPED_END_ROCK_SLAB;
+	public static final DeferredBlock<Block> STRIPED_END_ROCK_STAIRS;
+	public static final DeferredBlock<Block> STRIPED_END_ROCK_WALL;
+	public static final DeferredBlock<Block> INVERTED_STRIPED_END_ROCK_SLAB;
+	public static final DeferredBlock<Block> INVERTED_STRIPED_END_ROCK_STAIRS;
+	public static final DeferredBlock<Block> INVERTED_STRIPED_END_ROCK_WALL;
+	public static final DeferredBlock<Block> DUSK_SANDSTONE_SLAB;
+	public static final DeferredBlock<Block> DUSK_SANDSTONE_STAIRS;
+	public static final DeferredBlock<Block> DUSK_SANDSTONE_WALL;
+	public static final DeferredBlock<Block> AMBERSTONE_SLAB;
+	public static final DeferredBlock<Block> AMBERSTONE_STAIRS;
+	public static final DeferredBlock<Block> AMBERSTONE_WALL;
+	public static final DeferredBlock<Block> POLISHED_AMBERSTONE_SLAB;
+	public static final DeferredBlock<Block> POLISHED_AMBERSTONE_STAIRS;
+	public static final DeferredBlock<Block> POLISHED_AMBERSTONE_WALL;
+	public static final DeferredBlock<Block> COBBLE_SCREE_SLAB;
+	public static final DeferredBlock<Block> COBBLE_SCREE_STAIRS;
+	public static final DeferredBlock<Block> COBBLE_SCREE_WALL;
+	public static final DeferredBlock<Block> FLOODSTONE_SLAB;
+	public static final DeferredBlock<Block> FLOODSTONE_STAIRS;
+	public static final DeferredBlock<Block> FLOODSTONE_WALL;
+	public static final DeferredBlock<Block> CRIMSON_WOOL_SLAB;
+	public static final DeferredBlock<Block> CRIMSON_WOOL_STAIRS;
+	public static final DeferredBlock<Block> VIOLET_WOOL_SLAB;
+	public static final DeferredBlock<Block> VIOLET_WOOL_STAIRS;
+	public static final DeferredBlock<Block> MINT_WOOL_SLAB;
+	public static final DeferredBlock<Block> MINT_WOOL_STAIRS;
+	public static final DeferredBlock<Block> PALE_ORANGE_WOOL_SLAB;
+	public static final DeferredBlock<Block> PALE_ORANGE_WOOL_STAIRS;
+	public static final DeferredBlock<Block> PALE_LIGHT_BLUE_WOOL_SLAB;
+	public static final DeferredBlock<Block> PALE_LIGHT_BLUE_WOOL_STAIRS;
+	public static final DeferredBlock<Block> NEON_YELLOW_WOOL_SLAB;
+	public static final DeferredBlock<Block> NEON_YELLOW_WOOL_STAIRS;
+	public static final DeferredBlock<Block> NEON_ORANGE_WOOL_SLAB;
+	public static final DeferredBlock<Block> NEON_ORANGE_WOOL_STAIRS;
+	public static final DeferredBlock<Block> CRIMSON_CONCRETE_SLAB;
+	public static final DeferredBlock<Block> CRIMSON_CONCRETE_STAIRS;
+	public static final DeferredBlock<Block> VIOLET_CONCRETE_SLAB;
+	public static final DeferredBlock<Block> VIOLET_CONCRETE_STAIRS;
+	public static final DeferredBlock<Block> MINT_CONCRETE_SLAB;
+	public static final DeferredBlock<Block> MINT_CONCRETE_STAIRS;
+	public static final DeferredBlock<Block> PALE_ORANGE_CONCRETE_SLAB;
+	public static final DeferredBlock<Block> PALE_ORANGE_CONCRETE_STAIRS;
+	public static final DeferredBlock<Block> PALE_LIGHT_BLUE_CONCRETE_SLAB;
+	public static final DeferredBlock<Block> PALE_LIGHT_BLUE_CONCRETE_STAIRS;
+	public static final DeferredBlock<Block> NEON_YELLOW_CONCRETE_SLAB;
+	public static final DeferredBlock<Block> NEON_YELLOW_CONCRETE_STAIRS;
+	public static final DeferredBlock<Block> NEON_ORANGE_CONCRETE_SLAB;
+	public static final DeferredBlock<Block> NEON_ORANGE_CONCRETE_STAIRS;
 	public static final DeferredBlock<Block> SCULK_MOSS;
 	public static final DeferredBlock<Block> SCULK_MOSS_CARPET;
 	public static final DeferredBlock<Block> THERMAL_SPIKE;
@@ -1168,6 +1257,12 @@ public class ZingsBiomesModBlocks {
 	public static final DeferredBlock<Block> ENDERITE_ORE;
 	public static final DeferredBlock<Block> BLOCK_OF_ENDERITE;
 	public static final DeferredBlock<Block> END_TAR_PIT;
+	public static final List<String> WOOD_SHELF_NAMES = List.of(
+			"yolked", "fir", "baobab", "palm", "blackwood", "ultraviolet_oak", "driftwood", "red_driftwood", "kapok", "mossbark",
+			"blueberry", "frozegrove", "grazed_spruce", "shamrock_willow", "willow", "heartwood", "glow_berry", "sweet_berry",
+			"goldenberry", "gooseberry", "strawberry", "raspberry", "blackberry", "hoarfrost", "sunshine", "blue_driftwood", "wither",
+			"chorus", "end_spruce");
+	public static final Map<String, DeferredBlock<Block>> WOOD_SHELVES = registerWoodShelves();
 	static {
 		CORAL_SAND = register("coral_sand", CoralSandBlock::new);
 		BUTTERCUP = register("buttercup", ButtercupBlock::new);
@@ -2039,6 +2134,13 @@ public class ZingsBiomesModBlocks {
 		NEON_ORANGE_CONCRETE = register("neon_orange_concrete", NeonOrangeConcreteBlock::new);
 		PALE_LIGHT_BLUE_CONCRETE = register("pale_light_blue_concrete", PaleLightBlueConcreteBlock::new);
 		PALE_ORANGE_CONCRETE = register("pale_orange_concrete", PaleOrangeConcreteBlock::new);
+		CRIMSON_SHULKER_BOX = registerShulkerBox("crimson_shulker_box", DyeColor.valueOf("ZINGS_BIOMES_CRIMSON"));
+		VIOLET_SHULKER_BOX = registerShulkerBox("violet_shulker_box", DyeColor.valueOf("ZINGS_BIOMES_VIOLET"));
+		MINT_SHULKER_BOX = registerShulkerBox("mint_shulker_box", DyeColor.valueOf("ZINGS_BIOMES_MINT"));
+		PALE_ORANGE_SHULKER_BOX = registerShulkerBox("pale_orange_shulker_box", DyeColor.valueOf("ZINGS_BIOMES_PALE_ORANGE"));
+		PALE_LIGHT_BLUE_SHULKER_BOX = registerShulkerBox("pale_light_blue_shulker_box", DyeColor.valueOf("ZINGS_BIOMES_PALE_LIGHT_BLUE"));
+		NEON_YELLOW_SHULKER_BOX = registerShulkerBox("neon_yellow_shulker_box", DyeColor.valueOf("ZINGS_BIOMES_NEON_YELLOW"));
+		NEON_ORANGE_SHULKER_BOX = registerShulkerBox("neon_orange_shulker_box", DyeColor.valueOf("ZINGS_BIOMES_NEON_ORANGE"));
 		CRIMSON_STAINED_GLASS_PANE = register("crimson_stained_glass_pane", CrimsonStainedGlassPaneBlock::new);
 		CRIMSON_CANDLE = register("crimson_candle", CrimsonCandleBlock::new);
 		CRIMSON_GLAZED_TERRACOTTA = register("crimson_glazed_terracotta", CrimsonGlazedTerracottaBlock::new);
@@ -2236,6 +2338,7 @@ public class ZingsBiomesModBlocks {
 		FLOWERING_BUSH = register("flowering_bush", FloweringBushBlock::new);
 		SCULK_JAW = register("sculk_jaw", SculkJawBlock::new);
 		SCULK_TNT = register("sculk_tnt", SculkTNTBlock::new);
+		SULFUR_TNT = register("sulfur_tnt", SulfurTNTBlock::new);
 		SCULK_MOSS = register("sculk_moss", SculkMossBlock::new);
 		SCULK_MOSS_CARPET = register("sculk_moss_carpet", SculkMossCarpetBlock::new);
 		THERMAL_SPIKE = register("thermal_spike", ThermalSpikeBlock::new);
@@ -2313,18 +2416,122 @@ public class ZingsBiomesModBlocks {
 		ENDERITE_ORE = register("enderite_ore", EnderiteOreBlock::new);
 		BLOCK_OF_ENDERITE = register("block_of_enderite", BlockOfEnderiteBlock::new);
 		END_TAR_PIT = register("end_tar_pit", EndTarPitBlock::new);
+		SALTSTONE_SLAB = registerSlab("saltstone_slab", SALTSTONE);
+		SALTSTONE_STAIRS = registerStairs("saltstone_stairs", SALTSTONE);
+		SALTSTONE_WALL = registerWall("saltstone_wall", SALTSTONE);
+		TUBE_REEFSTONE_SLAB = registerSlab("tube_reefstone_slab", TUBE_REEFSTONE);
+		TUBE_REEFSTONE_STAIRS = registerStairs("tube_reefstone_stairs", TUBE_REEFSTONE);
+		TUBE_REEFSTONE_WALL = registerWall("tube_reefstone_wall", TUBE_REEFSTONE);
+		HORN_REEFSTONE_SLAB = registerSlab("horn_reefstone_slab", HORN_REEFSTONE);
+		HORN_REEFSTONE_STAIRS = registerStairs("horn_reefstone_stairs", HORN_REEFSTONE);
+		HORN_REEFSTONE_WALL = registerWall("horn_reefstone_wall", HORN_REEFSTONE);
+		BUBBLE_REEFSTONE_SLAB = registerSlab("bubble_reefstone_slab", BUBBLE_REEFSTONE);
+		BUBBLE_REEFSTONE_STAIRS = registerStairs("bubble_reefstone_stairs", BUBBLE_REEFSTONE);
+		BUBBLE_REEFSTONE_WALL = registerWall("bubble_reefstone_wall", BUBBLE_REEFSTONE);
+		BRAIN_REEFSTONE_SLAB = registerSlab("brain_reefstone_slab", BRAIN_REEFSTONE);
+		BRAIN_REEFSTONE_STAIRS = registerStairs("brain_reefstone_stairs", BRAIN_REEFSTONE);
+		BRAIN_REEFSTONE_WALL = registerWall("brain_reefstone_wall", BRAIN_REEFSTONE);
+		FIRE_REEFSTONE_SLAB = registerSlab("fire_reefstone_slab", FIRE_REEFSTONE);
+		FIRE_REEFSTONE_STAIRS = registerStairs("fire_reefstone_stairs", FIRE_REEFSTONE);
+		FIRE_REEFSTONE_WALL = registerWall("fire_reefstone_wall", FIRE_REEFSTONE);
+		POLISHED_END_ROCK_SLAB = registerSlab("polished_end_rock_slab", POLISHED_END_ROCK);
+		POLISHED_END_ROCK_STAIRS = registerStairs("polished_end_rock_stairs", POLISHED_END_ROCK);
+		POLISHED_END_ROCK_WALL = registerWall("polished_end_rock_wall", POLISHED_END_ROCK);
+		STRIPED_END_ROCK_SLAB = registerSlab("striped_end_rock_slab", STRIPED_END_ROCK);
+		STRIPED_END_ROCK_STAIRS = registerStairs("striped_end_rock_stairs", STRIPED_END_ROCK);
+		STRIPED_END_ROCK_WALL = registerWall("striped_end_rock_wall", STRIPED_END_ROCK);
+		INVERTED_STRIPED_END_ROCK_SLAB = registerSlab("inverted_striped_end_rock_slab", INVERTED_STRIPED_END_ROCK);
+		INVERTED_STRIPED_END_ROCK_STAIRS = registerStairs("inverted_striped_end_rock_stairs", INVERTED_STRIPED_END_ROCK);
+		INVERTED_STRIPED_END_ROCK_WALL = registerWall("inverted_striped_end_rock_wall", INVERTED_STRIPED_END_ROCK);
+		DUSK_SANDSTONE_SLAB = registerSlab("dusk_sandstone_slab", DUSK_SANDSTONE);
+		DUSK_SANDSTONE_STAIRS = registerStairs("dusk_sandstone_stairs", DUSK_SANDSTONE);
+		DUSK_SANDSTONE_WALL = registerWall("dusk_sandstone_wall", DUSK_SANDSTONE);
+		AMBERSTONE_SLAB = registerSlab("amberstone_slab", AMBERSTONE);
+		AMBERSTONE_STAIRS = registerStairs("amberstone_stairs", AMBERSTONE);
+		AMBERSTONE_WALL = registerWall("amberstone_wall", AMBERSTONE);
+		POLISHED_AMBERSTONE_SLAB = registerSlab("polished_amberstone_slab", POLISHED_AMBERSTONE);
+		POLISHED_AMBERSTONE_STAIRS = registerStairs("polished_amberstone_stairs", POLISHED_AMBERSTONE);
+		POLISHED_AMBERSTONE_WALL = registerWall("polished_amberstone_wall", POLISHED_AMBERSTONE);
+		COBBLE_SCREE_SLAB = registerSlab("cobble_scree_slab", COBBLE_SCREE);
+		COBBLE_SCREE_STAIRS = registerStairs("cobble_scree_stairs", COBBLE_SCREE);
+		COBBLE_SCREE_WALL = registerWall("cobble_scree_wall", COBBLE_SCREE);
+		FLOODSTONE_SLAB = registerSlab("floodstone_slab", FLOODSTONE);
+		FLOODSTONE_STAIRS = registerStairs("floodstone_stairs", FLOODSTONE);
+		FLOODSTONE_WALL = registerWall("floodstone_wall", FLOODSTONE);
+		CRIMSON_WOOL_SLAB = registerSlab("crimson_wool_slab", CRIMSON_WOOL);
+		CRIMSON_WOOL_STAIRS = registerStairs("crimson_wool_stairs", CRIMSON_WOOL);
+		VIOLET_WOOL_SLAB = registerSlab("violet_wool_slab", VIOLET_WOOL);
+		VIOLET_WOOL_STAIRS = registerStairs("violet_wool_stairs", VIOLET_WOOL);
+		MINT_WOOL_SLAB = registerSlab("mint_wool_slab", MINT_WOOL);
+		MINT_WOOL_STAIRS = registerStairs("mint_wool_stairs", MINT_WOOL);
+		PALE_ORANGE_WOOL_SLAB = registerSlab("pale_orange_wool_slab", PALE_ORANGE_WOOL);
+		PALE_ORANGE_WOOL_STAIRS = registerStairs("pale_orange_wool_stairs", PALE_ORANGE_WOOL);
+		PALE_LIGHT_BLUE_WOOL_SLAB = registerSlab("pale_light_blue_wool_slab", PALE_LIGHT_BLUE_WOOL);
+		PALE_LIGHT_BLUE_WOOL_STAIRS = registerStairs("pale_light_blue_wool_stairs", PALE_LIGHT_BLUE_WOOL);
+		NEON_YELLOW_WOOL_SLAB = registerSlab("neon_yellow_wool_slab", NEON_YELLOW_WOOL);
+		NEON_YELLOW_WOOL_STAIRS = registerStairs("neon_yellow_wool_stairs", NEON_YELLOW_WOOL);
+		NEON_ORANGE_WOOL_SLAB = registerSlab("neon_orange_wool_slab", NEON_ORANGE_WOOL);
+		NEON_ORANGE_WOOL_STAIRS = registerStairs("neon_orange_wool_stairs", NEON_ORANGE_WOOL);
+		CRIMSON_CONCRETE_SLAB = registerSlab("crimson_concrete_slab", CRIMSON_CONCRETE);
+		CRIMSON_CONCRETE_STAIRS = registerStairs("crimson_concrete_stairs", CRIMSON_CONCRETE);
+		VIOLET_CONCRETE_SLAB = registerSlab("violet_concrete_slab", VIOLET_CONCRETE);
+		VIOLET_CONCRETE_STAIRS = registerStairs("violet_concrete_stairs", VIOLET_CONCRETE);
+		MINT_CONCRETE_SLAB = registerSlab("mint_concrete_slab", MINT_CONCRETE);
+		MINT_CONCRETE_STAIRS = registerStairs("mint_concrete_stairs", MINT_CONCRETE);
+		PALE_ORANGE_CONCRETE_SLAB = registerSlab("pale_orange_concrete_slab", PALE_ORANGE_CONCRETE);
+		PALE_ORANGE_CONCRETE_STAIRS = registerStairs("pale_orange_concrete_stairs", PALE_ORANGE_CONCRETE);
+		PALE_LIGHT_BLUE_CONCRETE_SLAB = registerSlab("pale_light_blue_concrete_slab", PALE_LIGHT_BLUE_CONCRETE);
+		PALE_LIGHT_BLUE_CONCRETE_STAIRS = registerStairs("pale_light_blue_concrete_stairs", PALE_LIGHT_BLUE_CONCRETE);
+		NEON_YELLOW_CONCRETE_SLAB = registerSlab("neon_yellow_concrete_slab", NEON_YELLOW_CONCRETE);
+		NEON_YELLOW_CONCRETE_STAIRS = registerStairs("neon_yellow_concrete_stairs", NEON_YELLOW_CONCRETE);
+		NEON_ORANGE_CONCRETE_SLAB = registerSlab("neon_orange_concrete_slab", NEON_ORANGE_CONCRETE);
+		NEON_ORANGE_CONCRETE_STAIRS = registerStairs("neon_orange_concrete_stairs", NEON_ORANGE_CONCRETE);
 	}
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks
 	private static <B extends Block> DeferredBlock<B> register(String name, Function<BlockBehaviour.Properties, ? extends B> supplier) {
-		return REGISTRY.registerBlock(name, supplier);
+		return REGISTRY.registerBlock(name, properties -> supplier.apply(properties.mapColor(ZingsBiomesBlockMapColors.forBlockName(name))
+				.sound(ZingsBiomesBlockSoundTypes.forBlockName(name))));
+	}
+
+	private static Map<String, DeferredBlock<Block>> registerWoodShelves() {
+		Map<String, DeferredBlock<Block>> shelves = new LinkedHashMap<>();
+		for (String wood : WOOD_SHELF_NAMES)
+			shelves.put(wood, register(wood + "_shelf", properties -> new WoodenShelfBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SHELF))));
+		return Collections.unmodifiableMap(shelves);
+	}
+
+	private static DeferredBlock<Block> registerSlab(String name, DeferredBlock<Block> base) {
+		return register(name, properties -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(base.get())));
+	}
+
+	private static DeferredBlock<Block> registerStairs(String name, DeferredBlock<Block> base) {
+		return register(name, properties -> new StairBlock(base.get().defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(base.get())));
+	}
+
+	private static DeferredBlock<Block> registerSlab(String name, Block base) {
+		return register(name, properties -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(base)));
+	}
+
+	private static DeferredBlock<Block> registerStairs(String name, Block base) {
+		return register(name, properties -> new StairBlock(base.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(base)));
+	}
+
+	private static DeferredBlock<Block> registerWall(String name, DeferredBlock<Block> base) {
+		return register(name, properties -> new WallBlock(BlockBehaviour.Properties.ofFullCopy(base.get())));
+	}
+
+	private static DeferredBlock<Block> registerShulkerBox(String name, DyeColor color) {
+		return REGISTRY.registerBlock(name, properties -> new ColoredShulkerBoxBlock(color,
+				BlockBehaviour.Properties.ofFullCopy(Blocks.SHULKER_BOX).mapColor(color.getMapColor())));
 	}
 
 	@EventBusSubscriber(Dist.CLIENT)
 	public static class BlocksClientSideHandler {
 		@SubscribeEvent
 		public static void blockColorLoad(RegisterColorHandlersEvent.BlockTintSources event) {
+			ZingsBiomesBlockTintSources.registerVanillaBlocks(event);
 			DyeableShroomlightBlock.blockColorLoad(event);
 			DyeableGlowshroomBlock.blockColorLoad(event);
 			CloverBlock.blockColorLoad(event);

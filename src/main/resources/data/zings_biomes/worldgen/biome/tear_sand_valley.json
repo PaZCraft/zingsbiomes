@@ -1,29 +1,16 @@
 {
   "has_precipitation": true,
   "temperature": 2,
-  "downfall": 0.5,
+  "downfall": 0.05,
   "effects": {
     "foliage_color": -16777165,
     "grass_color": -16764058,
     "water_color": -16777114
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.soul_sand_valley.loop",
-      "mood": {
-        "sound": "ambient.soul_sand_valley.mood",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "ambient.soul_sand_valley.additions",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:tear_sand_valley.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -117,7 +104,16 @@
     [],
     [],
     [],
-    [],
+    [
+      "zings_biomes:tear_fire_patch",
+      "zings_biomes:tear_soil",
+      "zings_biomes:short_dusk_dry_grass",
+      "zings_biomes:tall_dusk_dry_grass",
+      "zings_biomes:pale_leafy_dead_bush",
+      "zings_biomes:white_cactus_flower",
+      "zings_biomes:quartz_magma_block",
+      "zings_biomes:quicksand"
+    ],
     []
   ]
 }

@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "zings_biomes:block/dusk_sandstone"
+      "model": "zingsbiomes:block/dusk_sandstone"
     }
   }
 }

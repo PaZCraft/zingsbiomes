@@ -1,8 +1,9 @@
 package com.zing.zingsbiomes.entity;
 
 import net.minecraft.world.phys.Vec3;
-import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.level.Level;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.world.item.alchemy.PotionContents;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
@@ -17,14 +18,13 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.core.registries.BuiltInRegistries;
 
-import com.zing.zingsbiomes.procedures.BlowdartProjectileHitsLivingEntityProcedure;
 import com.zing.zingsbiomes.init.ZingsBiomesModItems;
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 
 import javax.annotation.Nullable;
 
 public class BlowdartEntity extends AbstractArrow implements ItemSupplier {
-	public static final ItemStack PROJECTILE_ITEM = new ItemStack(ZingsBiomesModItems.TIPPED_DART.get());
+	public static final ItemStack PROJECTILE_ITEM = new ItemStack(ZingsBiomesModItems.BLOWDART.get());
 	private int knockback = 0;
 
 	public BlowdartEntity(EntityType<? extends BlowdartEntity> type, Level world) {
@@ -43,20 +43,29 @@ public class BlowdartEntity extends AbstractArrow implements ItemSupplier {
 			setKnockback(firedFromWeapon.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.KNOCKBACK)));
 	}
 
+	public BlowdartEntity(EntityType<? extends BlowdartEntity> type, LivingEntity entity, Level world, ItemStack ammunition, @Nullable ItemStack firedFromWeapon) {
+		super(type, entity, world, ammunition.copyWithCount(1), firedFromWeapon);
+		if (firedFromWeapon != null)
+			setKnockback(firedFromWeapon.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.KNOCKBACK)));
+	}
+
 	@Override
 	public ItemStack getItem() {
-		return PROJECTILE_ITEM;
+		return getPickupItemStackOrigin();
 	}
 
 	@Override
 	protected ItemStack getDefaultPickupItem() {
-		return new ItemStack(ZingsBiomesModItems.TIPPED_DART.get());
+		return new ItemStack(ZingsBiomesModItems.BLOWDART.get());
 	}
 
 	@Override
 	protected void doPostHurtEffects(LivingEntity entity) {
 		super.doPostHurtEffects(entity);
 		entity.setArrowCount(entity.getArrowCount() - 1);
+		PotionContents potionContents = getPickupItemStackOrigin().getOrDefault(DataComponents.POTION_CONTENTS, PotionContents.EMPTY);
+		float durationScale = getPickupItemStackOrigin().getOrDefault(DataComponents.POTION_DURATION_SCALE, 1.0F);
+		potionContents.forEachEffect(effect -> entity.addEffect(effect, getEffectSource()), durationScale);
 	}
 
 	public void setKnockback(int knockback) {
@@ -77,12 +86,6 @@ public class BlowdartEntity extends AbstractArrow implements ItemSupplier {
 	}
 
 	@Override
-	public void onHitEntity(EntityHitResult entityHitResult) {
-		super.onHitEntity(entityHitResult);
-		BlowdartProjectileHitsLivingEntityProcedure.execute(entityHitResult.getEntity());
-	}
-
-	@Override
 	public void tick() {
 		super.tick();
 	}
@@ -96,7 +99,11 @@ public class BlowdartEntity extends AbstractArrow implements ItemSupplier {
 	}
 
 	public static BlowdartEntity shoot(Level world, LivingEntity entity, RandomSource random, float power, double damage, int knockback) {
-		BlowdartEntity entityarrow = new BlowdartEntity(ZingsBiomesModEntities.BLOWDART.get(), entity, world, null);
+		return shoot(world, entity, random, power, damage, knockback, PROJECTILE_ITEM);
+	}
+
+	public static BlowdartEntity shoot(Level world, LivingEntity entity, RandomSource random, float power, double damage, int knockback, ItemStack ammunition) {
+		BlowdartEntity entityarrow = new BlowdartEntity(ZingsBiomesModEntities.BLOWDART.get(), entity, world, ammunition, null);
 		entityarrow.shoot(entity.getViewVector(1).x, entity.getViewVector(1).y, entity.getViewVector(1).z, power * 2, 0);
 		entityarrow.setSilent(true);
 		entityarrow.setCritArrow(false);
@@ -108,7 +115,7 @@ public class BlowdartEntity extends AbstractArrow implements ItemSupplier {
 	}
 
 	public static BlowdartEntity shoot(LivingEntity entity, LivingEntity target) {
-		BlowdartEntity entityarrow = new BlowdartEntity(ZingsBiomesModEntities.BLOWDART.get(), entity, entity.level(), null);
+		BlowdartEntity entityarrow = new BlowdartEntity(ZingsBiomesModEntities.BLOWDART.get(), entity, entity.level(), PROJECTILE_ITEM, null);
 		double dx = target.getX() - entity.getX();
 		double dy = target.getY() + target.getEyeHeight() - 1.1;
 		double dz = target.getZ() - entity.getZ();

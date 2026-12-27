@@ -10,7 +10,7 @@ import net.minecraft.core.BlockPos;
 
 public class PaleLightBlueStainedGlassBlock extends Block {
 	public PaleLightBlueStainedGlassBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.GLASS).strength(1f, 10f));
+		super(properties.sound(SoundType.GLASS).strength(0.3f, 0.3f));
 	}
 
 	@Override

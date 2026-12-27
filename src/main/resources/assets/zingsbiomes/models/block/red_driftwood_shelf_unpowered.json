@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/red_driftwood_shelf",
+                     "all":  "zingsbiomes:block/red_driftwood_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_unpowered"
+}

@@ -1,0 +1,80 @@
+{
+    "parent":  "minecraft:block/block",
+    "ambientocclusion":  false,
+    "textures":  {
+                     "particle":  "minecraft:block/fire_0"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      0,
+                                      16,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    16
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         16,
+                                                         16
+                                                     ],
+                                          "axis":  "x",
+                                          "angle":  -22.5,
+                                          "rescale":  true
+                                      },
+                         "shade_direction_override":  "up",
+                         "faces":  {
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "minecraft:block/fire_0",
+                                                    "rotation":  180,
+                                                    "tintindex":  0
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      0,
+                                      16,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    16
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         16,
+                                                         0
+                                                     ],
+                                          "axis":  "x",
+                                          "angle":  22.5,
+                                          "rescale":  true
+                                      },
+                         "shade_direction_override":  "up",
+                         "faces":  {
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "minecraft:block/fire_0",
+                                                    "tintindex":  0
+                                                }
+                                   }
+                     }
+                 ]
+}

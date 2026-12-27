@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "zingsbiomes:block/saltstone_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "zingsbiomes:block/saltstone_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "zingsbiomes:block/saltstone"
+                                     }
+                 }
+}

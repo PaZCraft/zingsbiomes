@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:amberstone",
+    "result":  {
+                   "id":  "zingsbiomes:amberstone_slab",
+                   "count":  2
+               }
+}

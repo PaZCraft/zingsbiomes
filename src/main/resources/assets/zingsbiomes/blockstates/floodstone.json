@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "zings_biomes:block/floodstone"
+      "model": "zingsbiomes:block/floodstone"
     }
   }
 }

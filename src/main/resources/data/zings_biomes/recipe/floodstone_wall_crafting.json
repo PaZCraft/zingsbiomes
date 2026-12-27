@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "floodstone_wall",
+    "category":  "building",
+    "pattern":  [
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:floodstone"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:floodstone_wall",
+                   "count":  6
+               }
+}

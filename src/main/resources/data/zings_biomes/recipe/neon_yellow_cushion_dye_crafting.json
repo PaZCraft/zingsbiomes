@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "cushion_dye",
+  "ingredients": ["zingsbiomes:neon_yellow_dye", "#minecraft:cushions"],
+  "result": { "id": "zingsbiomes:neon_yellow_cushion" }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "concrete_stairs",
+  "key": { "#": "zingsbiomes:neon_orange_concrete" },
+  "pattern": ["#  ", "## ", "###"],
+  "result": { "count": 4, "id": "zingsbiomes:neon_orange_concrete_stairs" }
+}

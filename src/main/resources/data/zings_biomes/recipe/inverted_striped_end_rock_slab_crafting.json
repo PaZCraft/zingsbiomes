@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "inverted_striped_end_rock_slab",
+    "category":  "building",
+    "pattern":  [
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:inverted_striped_end_rock"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:inverted_striped_end_rock_slab",
+                   "count":  6
+               }
+}

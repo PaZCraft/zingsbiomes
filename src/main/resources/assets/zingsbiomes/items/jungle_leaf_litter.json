@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "zings_biomes:item/jungle_leaf_litter"
+    "model": "zingsbiomes:item/jungle_leaf_litter"
   }
 }

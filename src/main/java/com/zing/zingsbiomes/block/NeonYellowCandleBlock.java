@@ -14,7 +14,7 @@ public class NeonYellowCandleBlock extends Block {
 	private static final VoxelShape SHAPE = box(7, 0, 7, 9, 6, 9);
 
 	public NeonYellowCandleBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.CANDLE).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.CANDLE).strength(0.1f, 0.1f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override

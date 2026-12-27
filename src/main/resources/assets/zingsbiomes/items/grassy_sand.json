@@ -1,6 +1,17 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "zings_biomes:item/grassy_sand"
+    "model": "zingsbiomes:item/grassy_sand",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16247203
+      },
+      {
+        "type": "minecraft:grass",
+        "temperature": 0.5,
+        "downfall": 1.0
+      }
+    ]
   }
 }

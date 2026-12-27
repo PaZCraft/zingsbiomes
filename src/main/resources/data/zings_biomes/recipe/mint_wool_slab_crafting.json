@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "wool_slab",
+  "key": { "#": "zingsbiomes:mint_wool" },
+  "pattern": ["###"],
+  "result": { "count": 6, "id": "zingsbiomes:mint_wool_slab" }
+}

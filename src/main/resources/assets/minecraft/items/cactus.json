@@ -1,0 +1,12 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "zingsbiomes:block/tinted/vanilla/cactus",
+                  "tints":  [
+                                {
+                                    "value":  31744,
+                                    "type":  "minecraft:constant"
+                                }
+                            ]
+              }
+}

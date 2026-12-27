@@ -7,6 +7,6 @@ import net.minecraft.core.component.DataComponents;
 
 public class MintDyeItem extends DyeItem {
 	public MintDyeItem(Item.Properties properties) {
-		super(properties.component(DataComponents.DYE, DyeColor.MINT));
+		super(properties.component(DataComponents.DYE, DyeColor.valueOf("ZINGS_BIOMES_MINT")));
 	}
 }

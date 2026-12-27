@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/inner_stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/tube_reefstone",
+                     "side":  "zingsbiomes:block/tube_reefstone",
+                     "top":  "zingsbiomes:block/tube_reefstone"
+                 }
+}

@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/striped_end_rock",
+                     "side":  "zingsbiomes:block/striped_end_rock",
+                     "top":  "zingsbiomes:block/striped_end_rock"
+                 }
+}

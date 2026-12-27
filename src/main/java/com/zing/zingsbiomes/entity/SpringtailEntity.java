@@ -15,6 +15,7 @@ import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.*;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.Difficulty;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.server.level.ServerLevel;
@@ -72,7 +73,26 @@ public class SpringtailEntity extends PathfinderMob {
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {
 		if (damagesource.is(DamageTypes.FALL))
 			return false;
-		return super.hurtServer(level, damagesource, amount);
+		boolean hurt = super.hurtServer(level, damagesource, amount);
+		if (hurt)
+			teleportRandomly(level);
+		return hurt;
+	}
+
+	private void teleportRandomly(ServerLevel level) {
+		for (int attempt = 0; attempt < 16; attempt++) {
+			double targetX = this.getX() + (this.getRandom().nextDouble() - 0.5D) * 16.0D;
+			double targetY = this.getY() + this.getRandom().nextInt(9) - 4;
+			double targetZ = this.getZ() + (this.getRandom().nextDouble() - 0.5D) * 16.0D;
+			double offsetX = targetX - this.getX();
+			double offsetY = targetY - this.getY();
+			double offsetZ = targetZ - this.getZ();
+			AABB destination = this.getBoundingBox().move(offsetX, offsetY, offsetZ);
+			if (level.noCollision(this, destination)) {
+				this.teleportTo(targetX, targetY, targetZ);
+				return;
+			}
+		}
 	}
 
 	public static void init(RegisterSpawnPlacementsEvent event) {

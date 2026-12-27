@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/striped_end_rock",
+  "parent": "zingsbiomes:block/striped_end_rock",
   "display": {
     "thirdperson": {
       "rotation": [

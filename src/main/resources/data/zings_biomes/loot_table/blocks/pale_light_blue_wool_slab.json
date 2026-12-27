@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:block",
+    "pools":  [
+                  {
+                      "rolls":  1,
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "zingsbiomes:pale_light_blue_wool_slab_slab"
+                                      }
+                                  ]
+                  }
+              ]
+}

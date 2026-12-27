@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "zings_biomes:block/fire_reefstone"
+      "model": "zingsbiomes:block/fire_reefstone"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "zings_biomes:block/tube_reefstone"
+      "model": "zingsbiomes:block/tube_reefstone"
     }
   }
 }

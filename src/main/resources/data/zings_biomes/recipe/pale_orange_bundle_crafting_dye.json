@@ -7,10 +7,10 @@
   ],
   "key": {
     "a": "#zings_biomes:bundles",
-    "b": "zings_biomes:pale_orange_dye"
+    "b": "zingsbiomes:pale_orange_dye"
   },
   "result": {
-    "id": "zings_biomes:pale_orange_bundle",
+    "id": "zingsbiomes:pale_orange_bundle",
     "count": 1
   }
 }

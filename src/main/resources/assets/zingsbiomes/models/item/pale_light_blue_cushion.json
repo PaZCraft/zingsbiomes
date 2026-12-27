@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "zingsbiomes:item/pale_light_blue_cushion_item"
+  }
+}

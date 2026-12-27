@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.Block;
 
 public class InvertedStripedEndRockBlock extends Block {
 	public InvertedStripedEndRockBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).strength(1f, 10f).requiresCorrectToolForDrops());
+		super(properties.mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).strength(3f, 9f).requiresCorrectToolForDrops());
 	}
 }

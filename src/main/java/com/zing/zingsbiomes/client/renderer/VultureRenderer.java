@@ -22,11 +22,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class VultureRenderer extends MobRenderer<VultureEntity, LivingEntityRenderState, Modelvulture> {
+public class VultureRenderer extends BabyMobRenderer<VultureEntity, LivingEntityRenderState, Modelvulture> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/vulture.png");
 
 	public VultureRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelvulture.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelvulture.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelvulture.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

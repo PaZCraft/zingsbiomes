@@ -7,6 +7,7 @@ import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.util.context.ContextKey;
 import net.minecraft.resources.Identifier;
+import com.zing.zingsbiomes.client.renderer.BabyMobRenderer;
 import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
@@ -15,6 +16,8 @@ import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.client.animation.AnimationDefinition;
 
 import com.zing.zingsbiomes.entity.DragonflyEntity;
+import com.zing.zingsbiomes.entity.MobVariantCatalog;
+import com.zing.zingsbiomes.entity.MobVariantData;
 import com.zing.zingsbiomes.client.model.animations.dragonflyAnimation;
 import com.zing.zingsbiomes.client.model.Modeldragonfly;
 
@@ -22,30 +25,29 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class DragonflyRenderer extends MobRenderer<DragonflyEntity, LivingEntityRenderState, Modeldragonfly> {
-	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/dragonfly_green.png");
-
+public class DragonflyRenderer extends BabyMobRenderer<DragonflyEntity, MobVariantRenderState, Modeldragonfly> {
 	public DragonflyRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modeldragonfly.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modeldragonfly.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modeldragonfly.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override
-	public LivingEntityRenderState createRenderState() {
-		return new LivingEntityRenderState();
+	public MobVariantRenderState createRenderState() {
+		return new MobVariantRenderState();
 	}
 
 	@Override
-	public void extractRenderState(DragonflyEntity entity, LivingEntityRenderState state, float partialTicks) {
+	public void extractRenderState(DragonflyEntity entity, MobVariantRenderState state, float partialTicks) {
 		super.extractRenderState(entity, state, partialTicks);
+		state.variantIndex = MobVariantData.get(entity);
 	}
 
 	@Override
-	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		return entityTexture;
+	public Identifier getTextureLocation(MobVariantRenderState state) {
+		return MobVariantCatalog.texture(DragonflyEntity.class, state.variantIndex, state.isBaby);
 	}
 
 	@Override
-	protected void scale(LivingEntityRenderState state, PoseStack poseStack) {
+	protected void scale(MobVariantRenderState state, PoseStack poseStack) {
 		poseStack.scale(0.8f, 0.8f, 0.8f);
 		poseStack.scale(state.ageScale, state.ageScale, state.ageScale);
 	}

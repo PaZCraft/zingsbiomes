@@ -99,6 +99,6 @@ public class CryocrystalClusterBlock extends Block implements SimpleWaterloggedB
 	}
 
 	public static void blockColorLoad(RegisterColorHandlersEvent.BlockTintSources event) {
-		event.getBlockColors().register(List.of(BlockTintSources.water()), ZingsBiomesModBlocks.ICE_CRYSTAL_CLUSTER.get());
+		event.getBlockColors().register(List.of(ZingsBiomesBlockTintSources.ICE_TINT), ZingsBiomesModBlocks.ICE_CRYSTAL_CLUSTER.get());
 	}
 }

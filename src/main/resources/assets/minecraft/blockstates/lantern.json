@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "zingsbiomes:block/tinted/vanilla/lantern"
+    },
+    "hanging=true": {
+      "model": "zingsbiomes:block/tinted/vanilla/lantern_hanging"
+    }
+  }
+}

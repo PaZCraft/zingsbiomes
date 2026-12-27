@@ -12,7 +12,7 @@
       "feature": "flower_pale_garden",
       "placement": []
     },
-    "vegetation_chance": 0.25,
+    "vegetation_chance": 1.0,
     "ground_state": {
       "type": "minecraft:simple_state_provider",
       "state": {

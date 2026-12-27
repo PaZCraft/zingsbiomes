@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "amberstone_wall",
+    "category":  "building",
+    "pattern":  [
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:amberstone"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:amberstone_wall",
+                   "count":  6
+               }
+}

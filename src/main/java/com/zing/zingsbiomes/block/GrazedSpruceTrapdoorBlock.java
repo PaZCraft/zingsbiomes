@@ -7,6 +7,6 @@ import net.minecraft.world.level.block.SoundType;
 
 public class GrazedSpruceTrapdoorBlock extends TrapDoorBlock {
 	public GrazedSpruceTrapdoorBlock(BlockBehaviour.Properties properties) {
-		super(BlockSetType.OAK, properties.sound(SoundType.WOOD).strength(1f, 10f));
+		super(BlockSetType.OAK, properties.sound(SoundType.WOOD).strength(3f, 3f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 	}
 }

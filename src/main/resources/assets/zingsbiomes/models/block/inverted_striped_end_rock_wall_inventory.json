@@ -1,0 +1,6 @@
+{
+    "parent":  "minecraft:block/wall_inventory",
+    "textures":  {
+                     "wall":  "zingsbiomes:block/inverted_striped_end_rock"
+                 }
+}

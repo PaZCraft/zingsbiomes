@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "group": "cooked_trout",
+  "category": "food",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": "zingsbiomes:raw_trout",
+  "result": {
+    "id": "zingsbiomes:cooked_trout"
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/mint_concrete",
+                     "side":  "zingsbiomes:block/mint_concrete",
+                     "top":  "zingsbiomes:block/mint_concrete"
+                 }
+}

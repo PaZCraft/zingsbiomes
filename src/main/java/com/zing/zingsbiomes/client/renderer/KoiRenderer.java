@@ -15,31 +15,32 @@ import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.client.animation.AnimationDefinition;
 
 import com.zing.zingsbiomes.entity.KoiEntity;
+import com.zing.zingsbiomes.entity.MobVariantCatalog;
+import com.zing.zingsbiomes.entity.MobVariantData;
 import com.zing.zingsbiomes.client.model.animations.koiAnimation;
 import com.zing.zingsbiomes.client.model.Modelkoi;
 
 import java.util.Map;
 
-public class KoiRenderer extends MobRenderer<KoiEntity, LivingEntityRenderState, Modelkoi> {
-	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/koi_asagi.png");
-
+public class KoiRenderer extends MobRenderer<KoiEntity, MobVariantRenderState, Modelkoi> {
 	public KoiRenderer(EntityRendererProvider.Context context) {
 		super(context, new AnimatedModel(context.bakeLayer(Modelkoi.LAYER_LOCATION)), 0.5f);
 	}
 
 	@Override
-	public LivingEntityRenderState createRenderState() {
-		return new LivingEntityRenderState();
+	public MobVariantRenderState createRenderState() {
+		return new MobVariantRenderState();
 	}
 
 	@Override
-	public void extractRenderState(KoiEntity entity, LivingEntityRenderState state, float partialTicks) {
+	public void extractRenderState(KoiEntity entity, MobVariantRenderState state, float partialTicks) {
 		super.extractRenderState(entity, state, partialTicks);
+		state.variantIndex = MobVariantData.get(entity);
 	}
 
 	@Override
-	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		return entityTexture;
+	public Identifier getTextureLocation(MobVariantRenderState state) {
+		return MobVariantCatalog.texture(KoiEntity.class, state.variantIndex, state.isBaby);
 	}
 
 	private static final class AnimatedModel extends Modelkoi {

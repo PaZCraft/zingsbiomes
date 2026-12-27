@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/hoarfrost_shelf",
+                     "all":  "zingsbiomes:block/hoarfrost_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_unconnected"
+}

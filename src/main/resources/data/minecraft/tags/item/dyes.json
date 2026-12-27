@@ -1,12 +1,12 @@
 {
   "replace": false,
   "values": [
-    "zings_biomes:pale_orange_dye",
-    "zings_biomes:neon_orange_dye",
-    "zings_biomes:pale_light_blue_dye",
-    "zings_biomes:mint_dye",
-    "zings_biomes:violet_dye",
-    "zings_biomes:crimson_dye",
-    "zings_biomes:neon_yellow_dye"
+    "zingsbiomes:pale_orange_dye",
+    "zingsbiomes:neon_orange_dye",
+    "zingsbiomes:pale_light_blue_dye",
+    "zingsbiomes:mint_dye",
+    "zingsbiomes:violet_dye",
+    "zingsbiomes:crimson_dye",
+    "zingsbiomes:neon_yellow_dye"
   ]
 }

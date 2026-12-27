@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "group":  "brain_reefstone_wall",
+    "category":  "building",
+    "pattern":  [
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "zingsbiomes:brain_reefstone"
+            },
+    "result":  {
+                   "id":  "zingsbiomes:brain_reefstone_wall",
+                   "count":  6
+               }
+}

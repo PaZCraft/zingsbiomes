@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_imbue",
+  "material": "zingsbiomes:blowdart",
+  "result": {
+    "count": 8,
+    "id": "zingsbiomes:tipped_dart"
+  },
+  "source": "minecraft:lingering_potion"
+}

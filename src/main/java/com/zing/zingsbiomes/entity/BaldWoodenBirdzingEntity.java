@@ -105,7 +105,7 @@ public class BaldWoodenBirdzingEntity extends TamableAnimal {
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {
-		if (damagesource.is(DamageTypes.FALL))
+		if (!WoodenBirdzingDamage.isAxeMeleeDamage(damagesource))
 			return false;
 		return super.hurtServer(level, damagesource, amount);
 	}

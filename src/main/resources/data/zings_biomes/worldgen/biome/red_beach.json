@@ -8,22 +8,9 @@
     "water_color": -16737895
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "block.sand.idle",
-      "mood": {
-        "sound": "entity.parrot.ambient",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "block.water.ambient",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:red_beach.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -102,7 +89,13 @@
     [],
     [],
     [
-      "minecraft:patch_grass_jungle"
+      "zings_biomes:grassy_red_sand",
+      "zings_biomes:red_fern",
+      "zings_biomes:short_red_dry_grass",
+      "zings_biomes:coral_sand",
+      "zings_biomes:cactus_mangrove",
+      "minecraft:patch_sugar_cane_swamp",
+      "zings_biomes:orange_sea_anemone"
     ],
     []
   ]

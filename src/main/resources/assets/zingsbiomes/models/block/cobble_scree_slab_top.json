@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/slab_top",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/cobble_scree",
+                     "side":  "zingsbiomes:block/cobble_scree",
+                     "top":  "zingsbiomes:block/cobble_scree"
+                 }
+}

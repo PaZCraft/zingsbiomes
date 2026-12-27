@@ -7,6 +7,6 @@ import net.minecraft.world.level.block.Block;
 
 public class EndRockBlock extends Block {
 	public EndRockBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.TERRACOTTA_CYAN).strength(1f, 10f).requiresCorrectToolForDrops().instrument(NoteBlockInstrument.BASEDRUM));
+		super(properties.mapColor(MapColor.TERRACOTTA_CYAN).strength(3f, 9f).requiresCorrectToolForDrops().instrument(NoteBlockInstrument.BASEDRUM));
 	}
 }

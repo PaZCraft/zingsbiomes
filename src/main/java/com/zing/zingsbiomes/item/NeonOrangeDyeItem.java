@@ -7,6 +7,6 @@ import net.minecraft.core.component.DataComponents;
 
 public class NeonOrangeDyeItem extends DyeItem {
 	public NeonOrangeDyeItem(Item.Properties properties) {
-		super(properties.component(DataComponents.DYE, DyeColor.NEON_ORANGE));
+		super(properties.component(DataComponents.DYE, DyeColor.valueOf("ZINGS_BIOMES_NEON_ORANGE")));
 	}
 }

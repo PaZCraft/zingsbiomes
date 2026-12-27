@@ -1,0 +1,91 @@
+{
+    "parent":  "minecraft:block/block",
+    "gui_light":  "side",
+    "textures":  {
+                     "particle":  "minecraft:block/mossy_stone_bricks"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    16
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "minecraft:block/mossy_stone_bricks_main",
+                                                    "cullface":  "down"
+                                                },
+                                       "up":  {
+                                                  "texture":  "minecraft:block/mossy_stone_bricks_main",
+                                                  "cullface":  "up"
+                                              },
+                                       "north":  {
+                                                     "texture":  "minecraft:block/mossy_stone_bricks_main",
+                                                     "cullface":  "north"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "minecraft:block/mossy_stone_bricks_main",
+                                                     "cullface":  "south"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "minecraft:block/mossy_stone_bricks_main",
+                                                    "cullface":  "west"
+                                                },
+                                       "east":  {
+                                                    "texture":  "minecraft:block/mossy_stone_bricks_main",
+                                                    "cullface":  "east"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    16
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "minecraft:block/mossy_stone_bricks_stem_layer",
+                                                    "cullface":  "down",
+                                                    "tintindex":  0
+                                                },
+                                       "up":  {
+                                                  "texture":  "minecraft:block/mossy_stone_bricks_stem_layer",
+                                                  "cullface":  "up",
+                                                  "tintindex":  0
+                                              },
+                                       "north":  {
+                                                     "texture":  "minecraft:block/mossy_stone_bricks_stem_layer",
+                                                     "cullface":  "north",
+                                                     "tintindex":  0
+                                                 },
+                                       "south":  {
+                                                     "texture":  "minecraft:block/mossy_stone_bricks_stem_layer",
+                                                     "cullface":  "south",
+                                                     "tintindex":  0
+                                                 },
+                                       "west":  {
+                                                    "texture":  "minecraft:block/mossy_stone_bricks_stem_layer",
+                                                    "cullface":  "west",
+                                                    "tintindex":  0
+                                                },
+                                       "east":  {
+                                                    "texture":  "minecraft:block/mossy_stone_bricks_stem_layer",
+                                                    "cullface":  "east",
+                                                    "tintindex":  0
+                                                }
+                                   }
+                     }
+                 ]
+}

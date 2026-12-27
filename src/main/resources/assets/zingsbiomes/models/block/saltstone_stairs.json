@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/saltstone",
+                     "side":  "zingsbiomes:block/saltstone",
+                     "top":  "zingsbiomes:block/saltstone"
+                 }
+}

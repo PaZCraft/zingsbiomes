@@ -7,10 +7,10 @@
   ],
   "key": {
     "a": "#zings_biomes:wool",
-    "b": "zings_biomes:pale_light_blue_dye"
+    "b": "zingsbiomes:pale_light_blue_dye"
   },
   "result": {
-    "id": "zings_biomes:pale_light_blue_wool",
+    "id": "zingsbiomes:pale_light_blue_wool",
     "count": 1
   }
 }

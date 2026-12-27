@@ -41,6 +41,7 @@ import net.minecraft.core.BlockPos;
 import com.zing.zingsbiomes.procedures.WoodenBirdzingUponDeathTriggerProcedure;
 import com.zing.zingsbiomes.procedures.WoodenBirdzingShearingProcedure;
 import com.zing.zingsbiomes.procedures.OakWoodenBirdzingEntityIsHurtProcedure;
+import com.zing.zingsbiomes.ai.PollinatorAttractionGoal;
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 
 public class AzaleaWoodenBirdzingEntity extends TamableAnimal {
@@ -67,7 +68,8 @@ public class AzaleaWoodenBirdzingEntity extends TamableAnimal {
 				return this.isTimeToAttack() && this.mob.distanceToSqr(entity) < (this.mob.getBbWidth() * this.mob.getBbWidth() + entity.getBbWidth()) && this.mob.getSensing().hasLineOfSight(entity);
 			}
 		});
-		this.goalSelector.addGoal(2, new RandomStrollGoal(this, 1));
+		this.goalSelector.addGoal(2, new PollinatorAttractionGoal(this, 1.0));
+		this.goalSelector.addGoal(3, new RandomStrollGoal(this, 1));
 		this.targetSelector.addGoal(3, new HurtByTargetGoal(this).setAlertOthers());
 		this.goalSelector.addGoal(4, new RandomLookAroundGoal(this));
 		this.goalSelector.addGoal(5, new FloatGoal(this));
@@ -109,18 +111,12 @@ public class AzaleaWoodenBirdzingEntity extends TamableAnimal {
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {
-		
-		
-		
-		
-		
-		Entity sourceentity = damagesource.getEntity();
-		Entity immediatesourceentity = damagesource.getDirectEntity();
-
-		OakWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
-		if (damagesource.is(DamageTypes.FALL))
+		if (!WoodenBirdzingDamage.isAxeMeleeDamage(damagesource))
 			return false;
-		return super.hurtServer(level, damagesource, amount);
+		boolean damaged = super.hurtServer(level, damagesource, amount);
+		if (damaged)
+			OakWoodenBirdzingEntityIsHurtProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ());
+		return damaged;
 	}
 
 	@Override

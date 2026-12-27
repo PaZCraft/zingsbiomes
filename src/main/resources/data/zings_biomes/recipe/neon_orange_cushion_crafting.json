@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "group": "cushion",
+  "key": { "#": "zingsbiomes:neon_orange_wool_slab" },
+  "pattern": ["###"],
+  "result": { "id": "zingsbiomes:neon_orange_cushion" }
+}

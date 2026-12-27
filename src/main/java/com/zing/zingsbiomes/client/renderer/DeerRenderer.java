@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modeldeer;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class DeerRenderer extends MobRenderer<DeerEntity, LivingEntityRenderState, Modeldeer> {
+public class DeerRenderer extends BabyMobRenderer<DeerEntity, LivingEntityRenderState, Modeldeer> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/deer.png");
 
 	public DeerRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modeldeer(context.bakeLayer(Modeldeer.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modeldeer(context.bakeLayer(Modeldeer.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modeldeer(context.bakeLayer(Modeldeer.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

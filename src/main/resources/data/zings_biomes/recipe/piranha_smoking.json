@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "group": "cooked_piranha",
+  "category": "food",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": "zingsbiomes:raw_piranha",
+  "result": {
+    "id": "zingsbiomes:cooked_piranha"
+  }
+}

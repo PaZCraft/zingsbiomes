@@ -8,12 +8,12 @@
     "c  "
   ],
   "key": {
-    "a": "zings_biomes:kapok_petal",
+    "a": "zingsbiomes:kapok_petal",
     "b": "minecraft:string",
     "c": "minecraft:bamboo"
   },
   "result": {
-    "id": "zings_biomes:tipped_dart",
+    "id": "zingsbiomes:blowdart",
     "count": 4
   }
 }

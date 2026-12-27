@@ -5,6 +5,7 @@ import net.minecraft.core.Direction;
 import net.neoforged.neoforge.transfer.fluid.BucketResourceHandler;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.capabilities.Capabilities;
@@ -18,6 +19,9 @@ import com.zing.zingsbiomes.item.*;
 
 
 import java.util.function.Function;
+import java.util.Collections;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
 @EventBusSubscriber
 public class ZingsBiomesModItems {
@@ -476,6 +480,7 @@ public class ZingsBiomesModItems {
 	public static final DeferredItem<Item> DRIFTWOOD_HANGING_SIGN;
 	public static final DeferredItem<Item> DRIFTWOOD_SURFBOARD_SPAWN_EGG;
 	public static final DeferredItem<Item> TIPPED_DART;
+	public static final DeferredItem<Item> BLOWDART;
 	public static final DeferredItem<Item> BLOWGUN;
 	public static final DeferredItem<Item> POISON_IVY;
 	public static final DeferredItem<Item> POISON_IVY_VINE;
@@ -1010,6 +1015,13 @@ public class ZingsBiomesModItems {
 	public static final DeferredItem<Item> NEON_ORANGE_DYE;
 	public static final DeferredItem<Item> PALE_LIGHT_BLUE_DYE;
 	public static final DeferredItem<Item> MINT_DYE;
+	public static final DeferredItem<Item> CRIMSON_CUSHION;
+	public static final DeferredItem<Item> VIOLET_CUSHION;
+	public static final DeferredItem<Item> MINT_CUSHION;
+	public static final DeferredItem<Item> PALE_ORANGE_CUSHION;
+	public static final DeferredItem<Item> PALE_LIGHT_BLUE_CUSHION;
+	public static final DeferredItem<Item> NEON_YELLOW_CUSHION;
+	public static final DeferredItem<Item> NEON_ORANGE_CUSHION;
 	public static final DeferredItem<Item> PALE_LIGHT_BLUE_STAINED_GLASS;
 	public static final DeferredItem<Item> NEON_YELLOW_STAINED_GLASS;
 	public static final DeferredItem<Item> NEON_ORANGE_STAINED_GLASS;
@@ -1282,6 +1294,49 @@ public class ZingsBiomesModItems {
 	public static final DeferredItem<Item> SCULK_JAW;
 	public static final DeferredItem<Item> SCULK_TNT_PRIMED_SPAWN_EGG;
 	public static final DeferredItem<Item> SCULK_TNT;
+	public static final DeferredItem<Item> SULFUR_TNT;
+	public static final DeferredItem<Item> SALTSTONE_SLAB;
+	public static final DeferredItem<Item> SALTSTONE_STAIRS;
+	public static final DeferredItem<Item> SALTSTONE_WALL;
+	public static final DeferredItem<Item> TUBE_REEFSTONE_SLAB;
+	public static final DeferredItem<Item> TUBE_REEFSTONE_STAIRS;
+	public static final DeferredItem<Item> TUBE_REEFSTONE_WALL;
+	public static final DeferredItem<Item> HORN_REEFSTONE_SLAB;
+	public static final DeferredItem<Item> HORN_REEFSTONE_STAIRS;
+	public static final DeferredItem<Item> HORN_REEFSTONE_WALL;
+	public static final DeferredItem<Item> BUBBLE_REEFSTONE_SLAB;
+	public static final DeferredItem<Item> BUBBLE_REEFSTONE_STAIRS;
+	public static final DeferredItem<Item> BUBBLE_REEFSTONE_WALL;
+	public static final DeferredItem<Item> BRAIN_REEFSTONE_SLAB;
+	public static final DeferredItem<Item> BRAIN_REEFSTONE_STAIRS;
+	public static final DeferredItem<Item> BRAIN_REEFSTONE_WALL;
+	public static final DeferredItem<Item> FIRE_REEFSTONE_SLAB;
+	public static final DeferredItem<Item> FIRE_REEFSTONE_STAIRS;
+	public static final DeferredItem<Item> FIRE_REEFSTONE_WALL;
+	public static final DeferredItem<Item> POLISHED_END_ROCK_SLAB;
+	public static final DeferredItem<Item> POLISHED_END_ROCK_STAIRS;
+	public static final DeferredItem<Item> POLISHED_END_ROCK_WALL;
+	public static final DeferredItem<Item> STRIPED_END_ROCK_SLAB;
+	public static final DeferredItem<Item> STRIPED_END_ROCK_STAIRS;
+	public static final DeferredItem<Item> STRIPED_END_ROCK_WALL;
+	public static final DeferredItem<Item> INVERTED_STRIPED_END_ROCK_SLAB;
+	public static final DeferredItem<Item> INVERTED_STRIPED_END_ROCK_STAIRS;
+	public static final DeferredItem<Item> INVERTED_STRIPED_END_ROCK_WALL;
+	public static final DeferredItem<Item> DUSK_SANDSTONE_SLAB;
+	public static final DeferredItem<Item> DUSK_SANDSTONE_STAIRS;
+	public static final DeferredItem<Item> DUSK_SANDSTONE_WALL;
+	public static final DeferredItem<Item> AMBERSTONE_SLAB;
+	public static final DeferredItem<Item> AMBERSTONE_STAIRS;
+	public static final DeferredItem<Item> AMBERSTONE_WALL;
+	public static final DeferredItem<Item> POLISHED_AMBERSTONE_SLAB;
+	public static final DeferredItem<Item> POLISHED_AMBERSTONE_STAIRS;
+	public static final DeferredItem<Item> POLISHED_AMBERSTONE_WALL;
+	public static final DeferredItem<Item> COBBLE_SCREE_SLAB;
+	public static final DeferredItem<Item> COBBLE_SCREE_STAIRS;
+	public static final DeferredItem<Item> COBBLE_SCREE_WALL;
+	public static final DeferredItem<Item> FLOODSTONE_SLAB;
+	public static final DeferredItem<Item> FLOODSTONE_STAIRS;
+	public static final DeferredItem<Item> FLOODSTONE_WALL;
 	public static final DeferredItem<Item> SCULK_MOSS;
 	public static final DeferredItem<Item> SCULK_MOSS_CARPET;
 	public static final DeferredItem<Item> RED_BOMBERRY;
@@ -1505,6 +1560,7 @@ public class ZingsBiomesModItems {
 	public static final DeferredItem<Item> CHORUS_SNAIL_SPAWN_EGG;
 	public static final DeferredItem<Item> END_CUBE_SPAWN_EGG;
 	public static final DeferredItem<Item> END_TAR_PIT_BUCKET;
+	public static final Map<String, DeferredItem<Item>> WOOD_SHELVES = registerWoodShelves();
 	static {
 		CORAL_SAND = block(ZingsBiomesModBlocks.CORAL_SAND);
 		BUTTERCUP = block(ZingsBiomesModBlocks.BUTTERCUP);
@@ -1835,8 +1891,8 @@ public class ZingsBiomesModItems {
 		HANGING_MOSS = doubleBlock(ZingsBiomesModBlocks.HANGING_MOSS);
 		SNOWY_SPRUCE_NEEDLE_LITTER = block(ZingsBiomesModBlocks.SNOWY_SPRUCE_NEEDLE_LITTER);
 		MUSKOXEN_HORN = register("muskoxen_horn", MuskoxenHornItem::new);
-		SPRUCE_LOG_FLUME = register("spruce_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.SPRUCE_LOG_FLUME.get(), properties.stacksTo(1)));
-	SPRUCE_LOG_FLUME_SPAWN_EGG = register("spruce_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.SPRUCE_LOG_FLUME.get(), properties.stacksTo(1)));
+		SPRUCE_LOG_FLUME = register("spruce_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.SPRUCE_LOG_FLUME.get(), properties.stacksTo(1)));
+	SPRUCE_LOG_FLUME_SPAWN_EGG = register("spruce_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.SPRUCE_LOG_FLUME.get(), properties.stacksTo(1)));
 	SPRUCE_SLED = register("spruce_sled", properties -> new GroundSledItem(ZingsBiomesModEntities.SPRUCE_SLED.get(), properties));
 	SPRUCE_SLED_SPAWN_EGG = register("spruce_sled_spawn_egg", properties -> new GroundSledItem(ZingsBiomesModEntities.SPRUCE_SLED.get(), properties));
 		HEARTWOOD_LOG = block(ZingsBiomesModBlocks.HEARTWOOD_LOG);
@@ -1960,6 +2016,7 @@ public class ZingsBiomesModItems {
 		DRIFTWOOD_HANGING_SIGN = hangingSignBlock(ZingsBiomesModBlocks.DRIFTWOOD_HANGING_SIGN, ZingsBiomesModBlocks.DRIFTWOOD_WALL_HANGING_SIGN);
 		DRIFTWOOD_SURFBOARD_SPAWN_EGG = register("driftwood_surfboard_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(ZingsBiomesModEntities.DRIFTWOOD_SURFBOARD.get())));
 		TIPPED_DART = register("tipped_dart", TippedDartItem::new);
+		BLOWDART = register("blowdart", Item::new);
 		BLOWGUN = register("blowgun", BlowgunItem::new);
 		POISON_IVY = block(ZingsBiomesModBlocks.POISON_IVY);
 		POISON_IVY_VINE = block(ZingsBiomesModBlocks.POISON_IVY_VINE);
@@ -2494,6 +2551,13 @@ public class ZingsBiomesModItems {
 		NEON_ORANGE_DYE = register("neon_orange_dye", NeonOrangeDyeItem::new);
 		PALE_LIGHT_BLUE_DYE = register("pale_light_blue_dye", PaleLightBlueDyeItem::new);
 		MINT_DYE = register("mint_dye", MintDyeItem::new);
+		CRIMSON_CUSHION = register("crimson_cushion", properties -> new ColoredCushionItem(properties.stacksTo(16), CustomCushionColor.CRIMSON));
+		VIOLET_CUSHION = register("violet_cushion", properties -> new ColoredCushionItem(properties.stacksTo(16), CustomCushionColor.VIOLET));
+		MINT_CUSHION = register("mint_cushion", properties -> new ColoredCushionItem(properties.stacksTo(16), CustomCushionColor.MINT));
+		PALE_ORANGE_CUSHION = register("pale_orange_cushion", properties -> new ColoredCushionItem(properties.stacksTo(16), CustomCushionColor.PALE_ORANGE));
+		PALE_LIGHT_BLUE_CUSHION = register("pale_light_blue_cushion", properties -> new ColoredCushionItem(properties.stacksTo(16), CustomCushionColor.PALE_LIGHT_BLUE));
+		NEON_YELLOW_CUSHION = register("neon_yellow_cushion", properties -> new ColoredCushionItem(properties.stacksTo(16), CustomCushionColor.NEON_YELLOW));
+		NEON_ORANGE_CUSHION = register("neon_orange_cushion", properties -> new ColoredCushionItem(properties.stacksTo(16), CustomCushionColor.NEON_ORANGE));
 		PALE_LIGHT_BLUE_STAINED_GLASS = block(ZingsBiomesModBlocks.PALE_LIGHT_BLUE_STAINED_GLASS);
 		NEON_YELLOW_STAINED_GLASS = block(ZingsBiomesModBlocks.NEON_YELLOW_STAINED_GLASS);
 		NEON_ORANGE_STAINED_GLASS = block(ZingsBiomesModBlocks.NEON_ORANGE_STAINED_GLASS);
@@ -2766,6 +2830,49 @@ public class ZingsBiomesModItems {
 		SCULK_JAW = block(ZingsBiomesModBlocks.SCULK_JAW);
 		SCULK_TNT_PRIMED_SPAWN_EGG = register("sculk_tnt_primed_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(ZingsBiomesModEntities.SCULK_TNT_PRIMED.get())));
 		SCULK_TNT = block(ZingsBiomesModBlocks.SCULK_TNT);
+		SULFUR_TNT = block(ZingsBiomesModBlocks.SULFUR_TNT);
+		SALTSTONE_SLAB = block(ZingsBiomesModBlocks.SALTSTONE_SLAB);
+		SALTSTONE_STAIRS = block(ZingsBiomesModBlocks.SALTSTONE_STAIRS);
+		SALTSTONE_WALL = block(ZingsBiomesModBlocks.SALTSTONE_WALL);
+		TUBE_REEFSTONE_SLAB = block(ZingsBiomesModBlocks.TUBE_REEFSTONE_SLAB);
+		TUBE_REEFSTONE_STAIRS = block(ZingsBiomesModBlocks.TUBE_REEFSTONE_STAIRS);
+		TUBE_REEFSTONE_WALL = block(ZingsBiomesModBlocks.TUBE_REEFSTONE_WALL);
+		HORN_REEFSTONE_SLAB = block(ZingsBiomesModBlocks.HORN_REEFSTONE_SLAB);
+		HORN_REEFSTONE_STAIRS = block(ZingsBiomesModBlocks.HORN_REEFSTONE_STAIRS);
+		HORN_REEFSTONE_WALL = block(ZingsBiomesModBlocks.HORN_REEFSTONE_WALL);
+		BUBBLE_REEFSTONE_SLAB = block(ZingsBiomesModBlocks.BUBBLE_REEFSTONE_SLAB);
+		BUBBLE_REEFSTONE_STAIRS = block(ZingsBiomesModBlocks.BUBBLE_REEFSTONE_STAIRS);
+		BUBBLE_REEFSTONE_WALL = block(ZingsBiomesModBlocks.BUBBLE_REEFSTONE_WALL);
+		BRAIN_REEFSTONE_SLAB = block(ZingsBiomesModBlocks.BRAIN_REEFSTONE_SLAB);
+		BRAIN_REEFSTONE_STAIRS = block(ZingsBiomesModBlocks.BRAIN_REEFSTONE_STAIRS);
+		BRAIN_REEFSTONE_WALL = block(ZingsBiomesModBlocks.BRAIN_REEFSTONE_WALL);
+		FIRE_REEFSTONE_SLAB = block(ZingsBiomesModBlocks.FIRE_REEFSTONE_SLAB);
+		FIRE_REEFSTONE_STAIRS = block(ZingsBiomesModBlocks.FIRE_REEFSTONE_STAIRS);
+		FIRE_REEFSTONE_WALL = block(ZingsBiomesModBlocks.FIRE_REEFSTONE_WALL);
+		POLISHED_END_ROCK_SLAB = block(ZingsBiomesModBlocks.POLISHED_END_ROCK_SLAB);
+		POLISHED_END_ROCK_STAIRS = block(ZingsBiomesModBlocks.POLISHED_END_ROCK_STAIRS);
+		POLISHED_END_ROCK_WALL = block(ZingsBiomesModBlocks.POLISHED_END_ROCK_WALL);
+		STRIPED_END_ROCK_SLAB = block(ZingsBiomesModBlocks.STRIPED_END_ROCK_SLAB);
+		STRIPED_END_ROCK_STAIRS = block(ZingsBiomesModBlocks.STRIPED_END_ROCK_STAIRS);
+		STRIPED_END_ROCK_WALL = block(ZingsBiomesModBlocks.STRIPED_END_ROCK_WALL);
+		INVERTED_STRIPED_END_ROCK_SLAB = block(ZingsBiomesModBlocks.INVERTED_STRIPED_END_ROCK_SLAB);
+		INVERTED_STRIPED_END_ROCK_STAIRS = block(ZingsBiomesModBlocks.INVERTED_STRIPED_END_ROCK_STAIRS);
+		INVERTED_STRIPED_END_ROCK_WALL = block(ZingsBiomesModBlocks.INVERTED_STRIPED_END_ROCK_WALL);
+		DUSK_SANDSTONE_SLAB = block(ZingsBiomesModBlocks.DUSK_SANDSTONE_SLAB);
+		DUSK_SANDSTONE_STAIRS = block(ZingsBiomesModBlocks.DUSK_SANDSTONE_STAIRS);
+		DUSK_SANDSTONE_WALL = block(ZingsBiomesModBlocks.DUSK_SANDSTONE_WALL);
+		AMBERSTONE_SLAB = block(ZingsBiomesModBlocks.AMBERSTONE_SLAB);
+		AMBERSTONE_STAIRS = block(ZingsBiomesModBlocks.AMBERSTONE_STAIRS);
+		AMBERSTONE_WALL = block(ZingsBiomesModBlocks.AMBERSTONE_WALL);
+		POLISHED_AMBERSTONE_SLAB = block(ZingsBiomesModBlocks.POLISHED_AMBERSTONE_SLAB);
+		POLISHED_AMBERSTONE_STAIRS = block(ZingsBiomesModBlocks.POLISHED_AMBERSTONE_STAIRS);
+		POLISHED_AMBERSTONE_WALL = block(ZingsBiomesModBlocks.POLISHED_AMBERSTONE_WALL);
+		COBBLE_SCREE_SLAB = block(ZingsBiomesModBlocks.COBBLE_SCREE_SLAB);
+		COBBLE_SCREE_STAIRS = block(ZingsBiomesModBlocks.COBBLE_SCREE_STAIRS);
+		COBBLE_SCREE_WALL = block(ZingsBiomesModBlocks.COBBLE_SCREE_WALL);
+		FLOODSTONE_SLAB = block(ZingsBiomesModBlocks.FLOODSTONE_SLAB);
+		FLOODSTONE_STAIRS = block(ZingsBiomesModBlocks.FLOODSTONE_STAIRS);
+		FLOODSTONE_WALL = block(ZingsBiomesModBlocks.FLOODSTONE_WALL);
 		SCULK_MOSS = block(ZingsBiomesModBlocks.SCULK_MOSS);
 		SCULK_MOSS_CARPET = block(ZingsBiomesModBlocks.SCULK_MOSS_CARPET);
 		RED_BOMBERRY = register("red_bomberry", RedBomberryItem::new);
@@ -2815,22 +2922,22 @@ public class ZingsBiomesModItems {
 	CHERRY_SLED_WITH_CHEST_SPAWN_EGG = register("cherry_sled_with_chest_spawn_egg", properties -> new GroundSledItem(ZingsBiomesModEntities.CHERRY_SLED_WITH_CHEST.get(), properties));
 	PALE_OAK_SLED_WITH_CHEST = register("pale_oak_sled_with_chest", properties -> new GroundSledItem(ZingsBiomesModEntities.PALE_OAK_SLED_WITH_CHEST.get(), properties));
 	PALE_OAK_SLED_WITH_CHEST_SPAWN_EGG = register("pale_oak_sled_with_chest_spawn_egg", properties -> new GroundSledItem(ZingsBiomesModEntities.PALE_OAK_SLED_WITH_CHEST.get(), properties));
-		OAK_LOG_FLUME = register("oak_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.OAK_LOG_FLUME.get(), properties.stacksTo(1)));
-	OAK_LOG_FLUME_SPAWN_EGG = register("oak_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.OAK_LOG_FLUME.get(), properties.stacksTo(1)));
-		BIRCH_LOG_FLUME = register("birch_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.BIRCH_LOG_FLUME.get(), properties.stacksTo(1)));
-	BIRCH_LOG_FLUME_SPAWN_EGG = register("birch_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.BIRCH_LOG_FLUME.get(), properties.stacksTo(1)));
-		JUNGLE_LOG_FLUME = register("jungle_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.JUNGLE_LOG_FLUME.get(), properties.stacksTo(1)));
-	JUNGLE_LOG_FLUME_SPAWN_EGG = register("jungle_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.JUNGLE_LOG_FLUME.get(), properties.stacksTo(1)));
-		ACACIA_LOG_FLUME = register("acacia_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.ACACIA_LOG_FLUME.get(), properties.stacksTo(1)));
-	ACACIA_LOG_FLUME_SPAWN_EGG = register("acacia_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.ACACIA_LOG_FLUME.get(), properties.stacksTo(1)));
-		DARK_OAK_LOG_FLUME = register("dark_oak_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.DARK_OAK_LOG_FLUME.get(), properties.stacksTo(1)));
-	DARK_OAK_LOG_FLUME_SPAWN_EGG = register("dark_oak_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.DARK_OAK_LOG_FLUME.get(), properties.stacksTo(1)));
-		MANGROVE_LOG_FLUME = register("mangrove_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.MANGROVE_LOG_FLUME.get(), properties.stacksTo(1)));
-	MANGROVE_LOG_FLUME_SPAWN_EGG = register("mangrove_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.MANGROVE_LOG_FLUME.get(), properties.stacksTo(1)));
-		CHERRY_LOG_FLUME = register("cherry_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.CHERRY_LOG_FLUME.get(), properties.stacksTo(1)));
-	CHERRY_LOG_FLUME_SPAWN_EGG = register("cherry_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.CHERRY_LOG_FLUME.get(), properties.stacksTo(1)));
-		PALE_OAK_LOG_FLUME = register("pale_oak_log_flume", properties -> new BoatItem(ZingsBiomesModEntities.PALE_OAK_LOG_FLUME.get(), properties.stacksTo(1)));
-	PALE_OAK_LOG_FLUME_SPAWN_EGG = register("pale_oak_log_flume_spawn_egg", properties -> new BoatItem(ZingsBiomesModEntities.PALE_OAK_LOG_FLUME.get(), properties.stacksTo(1)));
+		OAK_LOG_FLUME = register("oak_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.OAK_LOG_FLUME.get(), properties.stacksTo(1)));
+	OAK_LOG_FLUME_SPAWN_EGG = register("oak_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.OAK_LOG_FLUME.get(), properties.stacksTo(1)));
+		BIRCH_LOG_FLUME = register("birch_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.BIRCH_LOG_FLUME.get(), properties.stacksTo(1)));
+	BIRCH_LOG_FLUME_SPAWN_EGG = register("birch_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.BIRCH_LOG_FLUME.get(), properties.stacksTo(1)));
+		JUNGLE_LOG_FLUME = register("jungle_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.JUNGLE_LOG_FLUME.get(), properties.stacksTo(1)));
+	JUNGLE_LOG_FLUME_SPAWN_EGG = register("jungle_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.JUNGLE_LOG_FLUME.get(), properties.stacksTo(1)));
+		ACACIA_LOG_FLUME = register("acacia_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.ACACIA_LOG_FLUME.get(), properties.stacksTo(1)));
+	ACACIA_LOG_FLUME_SPAWN_EGG = register("acacia_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.ACACIA_LOG_FLUME.get(), properties.stacksTo(1)));
+		DARK_OAK_LOG_FLUME = register("dark_oak_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.DARK_OAK_LOG_FLUME.get(), properties.stacksTo(1)));
+	DARK_OAK_LOG_FLUME_SPAWN_EGG = register("dark_oak_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.DARK_OAK_LOG_FLUME.get(), properties.stacksTo(1)));
+		MANGROVE_LOG_FLUME = register("mangrove_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.MANGROVE_LOG_FLUME.get(), properties.stacksTo(1)));
+	MANGROVE_LOG_FLUME_SPAWN_EGG = register("mangrove_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.MANGROVE_LOG_FLUME.get(), properties.stacksTo(1)));
+		CHERRY_LOG_FLUME = register("cherry_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.CHERRY_LOG_FLUME.get(), properties.stacksTo(1)));
+	CHERRY_LOG_FLUME_SPAWN_EGG = register("cherry_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.CHERRY_LOG_FLUME.get(), properties.stacksTo(1)));
+		PALE_OAK_LOG_FLUME = register("pale_oak_log_flume", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.PALE_OAK_LOG_FLUME.get(), properties.stacksTo(1)));
+	PALE_OAK_LOG_FLUME_SPAWN_EGG = register("pale_oak_log_flume_spawn_egg", properties -> new WaterOnlyBoatItem(ZingsBiomesModEntities.PALE_OAK_LOG_FLUME.get(), properties.stacksTo(1)));
 		SILVER_CARIBOU_ARMOR = register("silver_caribou_armor", SilverCaribouArmorItem::new);
 		IRON_CARIBOU_ARMOR = register("iron_caribou_armor", IronCaribouArmorItem::new);
 		COPPER_CARIBOU_ARMOR = register("copper_caribou_armor", CopperCaribouArmorItem::new);
@@ -2989,6 +3096,13 @@ public class ZingsBiomesModItems {
 		CHORUS_SNAIL_SPAWN_EGG = register("chorus_snail_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(ZingsBiomesModEntities.CHORUS_SNAIL.get())));
 		END_CUBE_SPAWN_EGG = register("end_cube_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(ZingsBiomesModEntities.END_CUBE.get())));
 		END_TAR_PIT_BUCKET = register("end_tar_pit_bucket", EndTarPitItem::new);
+	}
+
+	private static Map<String, DeferredItem<Item>> registerWoodShelves() {
+		Map<String, DeferredItem<Item>> shelves = new LinkedHashMap<>();
+		for (Map.Entry<String, DeferredBlock<Block>> entry : ZingsBiomesModBlocks.WOOD_SHELVES.entrySet())
+			shelves.put(entry.getKey(), block(entry.getValue()));
+		return Collections.unmodifiableMap(shelves);
 	}
 
 	// Start of user code block custom items

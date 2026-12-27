@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/wither_shelf",
+                     "all":  "zingsbiomes:block/wither_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_left"
+}

@@ -7,10 +7,10 @@
   ],
   "key": {
     "a": "minecraft:candle",
-    "b": "zings_biomes:pale_orange_dye"
+    "b": "zingsbiomes:pale_orange_dye"
   },
   "result": {
-    "id": "zings_biomes:pale_orange_candle",
+    "id": "zingsbiomes:pale_orange_candle",
     "count": 1
   }
 }

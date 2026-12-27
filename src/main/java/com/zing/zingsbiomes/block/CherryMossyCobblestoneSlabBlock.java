@@ -5,6 +5,6 @@ import net.minecraft.world.level.block.SlabBlock;
 
 public class CherryMossyCobblestoneSlabBlock extends SlabBlock {
 	public CherryMossyCobblestoneSlabBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(1f, 10f).requiresCorrectToolForDrops());
+		super(properties.strength(1.5f, 6f).requiresCorrectToolForDrops());
 	}
 }

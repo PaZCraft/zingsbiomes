@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "group": "cooked_shrimp",
+  "category": "food",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": "zingsbiomes:raw_shrimp",
+  "result": {
+    "id": "zingsbiomes:cooked_shrimp"
+  }
+}

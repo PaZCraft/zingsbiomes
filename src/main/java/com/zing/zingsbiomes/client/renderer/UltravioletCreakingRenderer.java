@@ -32,11 +32,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class UltravioletCreakingRenderer extends MobRenderer<UltravioletCreakingEntity, LivingEntityRenderState, Modelcreaking> {
+public class UltravioletCreakingRenderer extends BabyMobRenderer<UltravioletCreakingEntity, LivingEntityRenderState, Modelcreaking> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/creaking_ultraviolet.png");
 
 	public UltravioletCreakingRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelcreaking.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelcreaking.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelcreaking.LAYER_LOCATION))), 0.5f);
 		this.addLayer(new RenderLayer<>(this) {
 			final Identifier LAYER_TEXTURE = Identifier.parse("zings_biomes:textures/entities/creaking_ultraviolet_glow.png");
 			final RenderType RENDER_TYPE = RenderTypes.eyes(LAYER_TEXTURE);

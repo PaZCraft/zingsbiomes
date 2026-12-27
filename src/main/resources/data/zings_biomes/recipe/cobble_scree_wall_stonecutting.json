@@ -1,0 +1,8 @@
+{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "zingsbiomes:cobble_scree",
+    "result":  {
+                   "id":  "zingsbiomes:cobble_scree_wall",
+                   "count":  1
+               }
+}

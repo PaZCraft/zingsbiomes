@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelblack_bear;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class BlackBearRenderer extends MobRenderer<BlackBearEntity, LivingEntityRenderState, Modelblack_bear> {
+public class BlackBearRenderer extends BabyMobRenderer<BlackBearEntity, LivingEntityRenderState, Modelblack_bear> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/bear_black.png");
 
 	public BlackBearRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelblack_bear(context.bakeLayer(Modelblack_bear.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelblack_bear(context.bakeLayer(Modelblack_bear.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelblack_bear(context.bakeLayer(Modelblack_bear.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

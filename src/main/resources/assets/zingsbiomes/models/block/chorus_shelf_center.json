@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "particle":  "zingsbiomes:block/chorus_shelf",
+                     "all":  "zingsbiomes:block/chorus_shelf"
+                 },
+    "parent":  "minecraft:block/template_shelf_center"
+}

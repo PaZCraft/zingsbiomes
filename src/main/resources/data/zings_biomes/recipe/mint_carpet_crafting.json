@@ -6,10 +6,10 @@
     "aa"
   ],
   "key": {
-    "a": "zings_biomes:mint_wool"
+    "a": "zingsbiomes:mint_wool"
   },
   "result": {
-    "id": "zings_biomes:mint_carpet",
+    "id": "zingsbiomes:mint_carpet",
     "count": 3
   }
 }

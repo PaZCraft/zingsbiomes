@@ -1,6 +1,9 @@
 {
   "variants": {
-    "": {
+    "mature=false": {
+      "model": "zings_biomes:block/moth_ball"
+    },
+    "mature=true": {
       "model": "zings_biomes:block/moth_ball"
     }
   }

@@ -7,11 +7,11 @@
     "bbb"
   ],
   "key": {
-    "a": "zings_biomes:pale_light_blue_wool",
+    "a": "zingsbiomes:pale_light_blue_wool",
     "b": "#minecraft:planks"
   },
   "result": {
-    "id": "zings_biomes:pale_light_blue_bed",
+    "id": "zingsbiomes:pale_light_blue_bed",
     "count": 1
   }
 }

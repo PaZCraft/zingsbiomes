@@ -1,29 +1,16 @@
 {
   "has_precipitation": true,
   "temperature": 0.8,
-  "downfall": 0.5,
+  "downfall": 0.7,
   "effects": {
     "foliage_color": -10053376,
     "grass_color": -6697984,
     "water_color": -16737844
   },
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "loop": "ambient.warped_forest.loop",
-      "mood": {
-        "sound": "block.cherry_sapling.break",
-        "tick_delay": 6000,
-        "block_search_extent": 8,
-        "offset": 2
-      },
-      "additions": {
-        "sound": "ambient.underwater.loop.additions",
-        "tick_chance": 0.0111
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "music.overworld.cherry_grove",
+        "sound": "zingsbiomes:berry_grove.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true
@@ -136,7 +123,15 @@
     [],
     [],
     [],
-    [],
+    [
+      "zings_biomes:blackberry_tree",
+      "zings_biomes:blueberry_bush",
+      "zings_biomes:blueberry_tree",
+      "zings_biomes:gooseberry_tree",
+      "zings_biomes:raspberry_tree",
+      "zings_biomes:strawberry_tree",
+      "zings_biomes:sweet_berry_tree"
+    ],
     []
   ]
 }

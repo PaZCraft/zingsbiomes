@@ -1,0 +1,6 @@
+{
+    "parent":  "minecraft:block/template_wall_post",
+    "textures":  {
+                     "wall":  "zingsbiomes:block/inverted_striped_end_rock"
+                 }
+}

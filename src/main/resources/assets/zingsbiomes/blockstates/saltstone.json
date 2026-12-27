@@ -1,15 +1,15 @@
 {
   "variants": {
     "axis=x": {
-      "model": "zings_biomes:block/saltstone",
+      "model": "zingsbiomes:block/saltstone",
       "x": 90,
       "y": 90
     },
     "axis=y": {
-      "model": "zings_biomes:block/saltstone"
+      "model": "zingsbiomes:block/saltstone"
     },
     "axis=z": {
-      "model": "zings_biomes:block/saltstone",
+      "model": "zingsbiomes:block/saltstone",
       "x": 90
     }
   }

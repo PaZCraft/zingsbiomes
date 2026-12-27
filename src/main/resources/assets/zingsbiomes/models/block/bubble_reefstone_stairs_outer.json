@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/outer_stairs",
+    "textures":  {
+                     "bottom":  "zingsbiomes:block/bubble_reefstone",
+                     "side":  "zingsbiomes:block/bubble_reefstone",
+                     "top":  "zingsbiomes:block/bubble_reefstone"
+                 }
+}

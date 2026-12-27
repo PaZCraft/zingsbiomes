@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "zings_biomes:scorched_head"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "zings_biomes:charged_creeper/scorched"
+}

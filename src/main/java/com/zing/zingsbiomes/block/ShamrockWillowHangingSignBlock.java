@@ -8,6 +8,6 @@ import com.zing.zingsbiomes.init.ZingsBiomesModWoodTypes;
 
 public class ShamrockWillowHangingSignBlock extends CeilingHangingSignBlock {
 	public ShamrockWillowHangingSignBlock(BlockBehaviour.Properties properties) {
-		super(ZingsBiomesModWoodTypes.SHAMROCK_WILLOW_HANGING_SIGN_WOOD_TYPE, properties.sound(SoundType.HANGING_SIGN).strength(1f, 10f).noCollision().isRedstoneConductor((bs, br, bp) -> false).forceSolidOn());
+		super(ZingsBiomesModWoodTypes.SHAMROCK_WILLOW_HANGING_SIGN_WOOD_TYPE, properties.sound(SoundType.HANGING_SIGN).strength(1f, 5f).noCollision().isRedstoneConductor((bs, br, bp) -> false).forceSolidOn());
 	}
 }

@@ -10,11 +10,11 @@ import com.zing.zingsbiomes.client.model.Modelostrich;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class OstrichRenderer extends MobRenderer<OstrichEntity, LivingEntityRenderState, Modelostrich> {
+public class OstrichRenderer extends BabyMobRenderer<OstrichEntity, LivingEntityRenderState, Modelostrich> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/ostrich.png");
 
 	public OstrichRenderer(EntityRendererProvider.Context context) {
-		super(context, new Modelostrich(context.bakeLayer(Modelostrich.LAYER_LOCATION)), 0.5f);
+		 super(context, new Modelostrich(context.bakeLayer(Modelostrich.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new Modelostrich(context.bakeLayer(Modelostrich.LAYER_LOCATION))), 0.5f);
 	}
 
 	@Override

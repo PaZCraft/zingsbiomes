@@ -23,7 +23,7 @@
     },
     "minecraft:audio/background_music": {
       "default": {
-        "sound": "zings_biomes:music.zings_biomes",
+        "sound": "zingsbiomes:fire_sand_valley.music",
         "min_delay": 12000,
         "max_delay": 24000,
         "replace_current_music": true

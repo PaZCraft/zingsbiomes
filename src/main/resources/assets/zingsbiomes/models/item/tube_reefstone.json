@@ -1,5 +1,5 @@
 {
-  "parent": "zings_biomes:block/tube_reefstone",
+  "parent": "zingsbiomes:block/tube_reefstone",
   "display": {
     "thirdperson": {
       "rotation": [

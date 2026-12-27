@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.SlabBlock;
 
 public class EndRockSlabBlock extends SlabBlock {
 	public EndRockSlabBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.TERRACOTTA_CYAN).strength(1f, 10f).requiresCorrectToolForDrops());
+		super(properties.mapColor(MapColor.TERRACOTTA_CYAN).strength(3f, 9f).requiresCorrectToolForDrops());
 	}
 }

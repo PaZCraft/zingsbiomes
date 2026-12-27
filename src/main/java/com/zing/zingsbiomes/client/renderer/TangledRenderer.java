@@ -29,11 +29,11 @@ import java.util.Map;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 
-public class TangledRenderer extends MobRenderer<TangledEntity, LivingEntityRenderState, Modelzombie> {
+public class TangledRenderer extends BabyMobRenderer<TangledEntity, LivingEntityRenderState, Modelzombie> {
 	private final Identifier entityTexture = Identifier.parse("zings_biomes:textures/entities/tangled_mob.png");
 
 	public TangledRenderer(EntityRendererProvider.Context context) {
-		super(context, new AnimatedModel(context.bakeLayer(Modelzombie.LAYER_LOCATION)), 0.5f);
+		 super(context, new AnimatedModel(context.bakeLayer(Modelzombie.LAYER_LOCATION)), BabyModelGeometry.makeBaby(new AnimatedModel(context.bakeLayer(Modelzombie.LAYER_LOCATION))), 0.5f);
 		this.addLayer(new RenderLayer<>(this) {
 			final Identifier LAYER_TEXTURE = Identifier.parse("zings_biomes:textures/entities/tangled_glow.png");
 			final RenderType RENDER_TYPE = RenderTypes.eyes(LAYER_TEXTURE);

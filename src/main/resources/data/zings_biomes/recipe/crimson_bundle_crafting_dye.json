@@ -7,10 +7,10 @@
   ],
   "key": {
     "a": "#zings_biomes:bundles",
-    "b": "zings_biomes:crimson_dye"
+    "b": "zingsbiomes:crimson_dye"
   },
   "result": {
-    "id": "zings_biomes:crimson_bundle",
+    "id": "zingsbiomes:crimson_bundle",
     "count": 1
   }
 }

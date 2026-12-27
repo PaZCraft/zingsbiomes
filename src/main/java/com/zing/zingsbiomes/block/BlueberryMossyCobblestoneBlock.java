@@ -5,6 +5,6 @@ import net.minecraft.world.level.block.Block;
 
 public class BlueberryMossyCobblestoneBlock extends Block {
 	public BlueberryMossyCobblestoneBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(1f, 10f).requiresCorrectToolForDrops());
+		super(properties.strength(1.5f, 6f).requiresCorrectToolForDrops());
 	}
 }
