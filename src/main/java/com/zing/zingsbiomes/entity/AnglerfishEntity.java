@@ -31,7 +31,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 
-public class AnglerfishEntity extends WaterAnimal implements WaterCreature, Monster {
+public class AnglerfishEntity extends WaterAnimal {
 	public final AnimationState animationState0 = new AnimationState();
 
 	public AnglerfishEntity(EntityType<AnglerfishEntity> type, Level world) {

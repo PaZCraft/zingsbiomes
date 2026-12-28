@@ -35,6 +35,14 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.ServerLevelAccessor;
+import net.minecraft.world.level.block.LevelEvent.Value;
+import org.jspecify.annotations.Nullable;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.DifficultyInstance;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 
 import com.zing.zingsbiomes.procedures.ZombieAggroPlaybackConditionProcedure;
 import com.zing.zingsbiomes.procedures.ScorchedOnEntityTickUpdateProcedure;
@@ -42,14 +50,17 @@ import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 import com.zing.zingsbiomes.init.ZingsBiomesModBlocks;
 
 public class ScorchedEntity extends Zombie {
-	public final AnimationState animationState0 = new AnimationState();
-	public final AnimationState animationState1 = new AnimationState();
+	private static final EntityDimensions BABY_DIMENSIONS;
 
-	public ScorchedEntity(EntityType<ScorchedEntity> type, Level world) {
-		super(type, world);
+	public ScorchedEntity(EntityType<? extends ScorchedEntity> type, Level level) {
+		super(type, level);
 		xpReward = 3;
 		setNoAi(false);
 	}
+
+	protected boolean isSunSensitive() {
+      return false;
+   }
 
 	@Override
 	protected void registerGoals() {
@@ -103,6 +114,16 @@ public class ScorchedEntity extends Zombie {
 		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.zombie.death"));
 	}
 
+	public boolean doHurtTarget(final ServerLevel level, final Entity target) {
+      boolean result = super.doHurtTarget(level, target);
+      if (result && this.getMainHandItem().isEmpty() && target instanceof LivingEntity livingEntity) {
+         float difficulty = level.getCurrentDifficultyAt(this.blockPosition()).getEffectiveDifficulty();
+         livingEntity.addEffect(new MobEffectInstance(MobEffects.HUNGER, 140 * (int)difficulty), this);
+      }
+
+      return result;
+   }
+
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {
 		if (damagesource.is(DamageTypes.IN_FIRE))
@@ -114,14 +135,10 @@ public class ScorchedEntity extends Zombie {
 		return super.hurtServer(level, damagesource, amount);
 	}
 
-	@Override
-	public void tick() {
-		super.tick();
-		if (this.level().isClientSide()) {
-			this.animationState0.animateWhen(true, this.tickCount);
-			this.animationState1.animateWhen(ZombieAggroPlaybackConditionProcedure.execute(this), this.tickCount);
-		}
-	}
+	protected boolean convertsInWater() {
+      return false;
+   }
+
 
 	@Override
 	public void baseTick() {
@@ -130,14 +147,14 @@ public class ScorchedEntity extends Zombie {
 	}
 
 	@Override
-	public AgeableMob getBreedOffspring(ServerLevel serverLevel, AgeableMob ageable) {
-		return ZingsBiomesModEntities.SCORCHED.get().create(serverLevel);
-	}
+	public EntityDimensions getDefaultDimensions(final Pose pose) {
+      return this.isBaby() ? BABY_DIMENSIONS : super.getDefaultDimensions(pose);
+   }
 
-	@Override
-	public boolean isFood(ItemStack stack) {
-		return Ingredient.of(ZingsBiomesModBlocks.ORANGE_FIRE_MUSHROOM.get().asItem()).test(stack);
-	}
+   static {
+      BABY_DIMENSIONS = EntityDimensions.scalable(0.49F, 0.98F).withEyeHeight(0.825F).withAttachments(EntityAttachments.builder().attach(EntityAttachment.VEHICLE, 0.0F, 0.1875F, 0.0F));
+   }
+
 
 	@Override
 	public boolean checkSpawnRules(LevelAccessor level, EntitySpawnReason reason) {
