@@ -10,6 +10,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.monster.Monster;
+import net.minecraft.world.entity.monster.cubemob.AbstractCubeMob;
 import net.minecraft.world.entity.animal.golem.IronGolem;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
@@ -33,54 +34,66 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.particles.ParticleOptions;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.BiomeTags;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.DifficultyInstance;
+import net.minecraft.world.attribute.EnvironmentAttributes;
+import net.minecraft.world.entity.AgeableMob;
+import net.minecraft.world.entity.SpawnGroupData;
+import net.minecraft.world.entity.monster.Enemy;
+import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.ServerLevelAccessor;
+import net.minecraft.world.level.WorldGenLevel;
+import net.minecraft.world.level.levelgen.WorldgenRandom;
+import org.jspecify.annotations.Nullable;
 
 import com.zing.zingsbiomes.procedures.EndCubePlayerCollidesWithThisEntityProcedure;
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 
-public class EndCubeEntity extends Monster {
-	public EndCubeEntity(EntityType<EndCubeEntity> type, Level world) {
-		super(type, world);
+public class EndCubeEntity extends AbstractCubeMob implements Enemy {
+	public EndCubeEntity(final EntityType<? extends EndCubeEntity> type, Level level) {
+		super(type, level);
 		xpReward = 10;
 		setNoAi(false);
 	}
 
 	@Override
-	protected void registerGoals() {
-		super.registerGoals();
-		this.goalSelector.addGoal(1, new MeleeAttackGoal(this, 1.2, true) {
-			@Override
-			protected boolean canPerformAttack(LivingEntity entity) {
-				return this.isTimeToAttack() && this.mob.distanceToSqr(entity) < (this.mob.getBbWidth() * this.mob.getBbWidth() + entity.getBbWidth()) && this.mob.getSensing().hasLineOfSight(entity);
-			}
-		});
-		this.goalSelector.addGoal(2, new LeapAtTargetGoal(this, (float) 0.5));
-		this.targetSelector.addGoal(3, new HurtByTargetGoal(this).setAlertOthers());
-		this.goalSelector.addGoal(4, new RandomLookAroundGoal(this));
-		this.goalSelector.addGoal(5, new FloatGoal(this));
-		this.goalSelector.addGoal(6, new LookAtPlayerGoal(this, LivingEntity.class, (float) 6));
-		this.targetSelector.addGoal(7, new NearestAttackableTargetGoal(this, Player.class, false, true));
-		this.targetSelector.addGoal(8, new NearestAttackableTargetGoal(this, IronGolem.class, false, true));
-	}
+	   protected void addBehaviourGoals() {
+      this.goalSelector.addGoal(2, new AbstractCubeMob.CubeMobAttackGoal(this));
+   }
+
+   protected void addTargetingGoals() {
+      this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, Player.class, 10, true, false, (target, level) -> Math.abs(target.getY() - this.getY()) <= (double)4.0F));
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, IronGolem.class, true));
+   }
 
 	protected void dropCustomDeathLoot(ServerLevel serverLevel, DamageSource source, boolean recentlyHitIn) {
 		super.dropCustomDeathLoot(serverLevel, source, recentlyHitIn);
 		this.spawnAtLocation(serverLevel, new ItemStack(Items.ENDER_EYE));
 	}
 
-	@Override
-	public void playStepSound(BlockPos pos, BlockState blockIn) {
-		this.playSound(BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.slime_block.step")), 0.15f, 1);
-	}
+	protected SoundEvent getHurtSound(final DamageSource source) {
+      return this.isTiny() ? SoundEvents.SLIME_HURT_SMALL : SoundEvents.SLIME_HURT;
+   }
 
-	@Override
-	public SoundEvent getHurtSound(DamageSource ds) {
-		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.slime.hurt"));
-	}
+   protected SoundEvent getDeathSound() {
+      return this.isTiny() ? SoundEvents.SLIME_DEATH_SMALL : SoundEvents.SLIME_DEATH;
+   }
 
-	@Override
-	public SoundEvent getDeathSound() {
-		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.slime.death"));
-	}
+   protected ParticleOptions getParticleType() {
+      return ParticleTypes.PORTAL;
+   }
+
+   protected SoundEvent getSquishSound() {
+      return this.isTiny() ? SoundEvents.SLIME_SQUISH_SMALL : SoundEvents.SLIME_SQUISH;
+   }
+
+   protected SoundEvent getJumpSound() {
+      return this.isTiny() ? SoundEvents.SLIME_JUMP_SMALL : SoundEvents.SLIME_JUMP;
+   }
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource damagesource, float amount) {

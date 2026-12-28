@@ -30,8 +30,8 @@ import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 import com.zing.zingsbiomes.init.ZingsBiomesModBlocks;
 
 public class ShamrockCowEntity extends Cow {
-	public ShamrockCowEntity(EntityType<ShamrockCowEntity> type, Level world) {
-		super(type, world);
+	public ShamrockCowEntity(EntityType<? extends ShamrockCowEntity> type, Level level) {
+		super(type, level);
 		xpReward = 5;
 		setNoAi(false);
 		setPersistenceRequired();
@@ -98,8 +98,8 @@ public class ShamrockCowEntity extends Cow {
 	}
 
 	@Override
-	public AgeableMob getBreedOffspring(ServerLevel serverWorld, AgeableMob ageable) {
-		return ZingsBiomesModEntities.SHAMROCK_COW.get().create(serverWorld, EntitySpawnReason.BREEDING);
+	public ShamrockCowEntity getBreedOffspring(ServerLevel level, AgeableMob partner) {
+		return ZingsBiomesModEntities.SHAMROCK_COW.get().create(level, EntitySpawnReason.BREEDING);
 	}
 
 	@Override

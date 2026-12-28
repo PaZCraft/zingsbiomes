@@ -24,6 +24,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.BuiltInRegistries;
 
+
 import com.zing.zingsbiomes.init.ZingsBiomesModEntities;
 import com.zing.zingsbiomes.init.ZingsBiomesModBlocks;
 
@@ -96,7 +97,7 @@ public class TermiteEntity extends Animal {
 
 	protected void addAdditionalSaveData(final ValueOutput output) {
       super.addAdditionalSaveData(output);
-      output.storeNullable("nest_pos", BlockPos.CODEC, this.nestPos);
+      output.storeNullable("nest_pos", Blocks.ACACIA_LOG, this.nestPos);
 	}
 
 	public static AttributeSupplier.Builder createAttributes() {
